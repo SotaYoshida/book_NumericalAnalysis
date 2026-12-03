@@ -27,34 +27,34 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=a3416100" />
-    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=8c577342" />
   
   <!-- So that users can add custom icons -->
-  <script src="../_static/scripts/fontawesome.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf" />
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
 
     <script src="../_static/documentation_options.js?v=1cf7f4d9"></script>
     <script src="../_static/doctools.js?v=9a2dae69"></script>
     <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../_static/copybutton.js?v=f281be69"></script>
-    <script src="../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
-    <script>let toggleHintShow = 'Click to show';</script>
-    <script>let toggleHintHide = 'Click to hide';</script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'クリックして表示';</script>
+    <script>let toggleHintHide = 'クリックして非表示';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="../_static/togglebutton.js?v=4a39c7ea"></script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
     <script src="../_static/translations.js?v=91613774"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script src="../_static/design-tabs.js?v=f930bc37"></script>
@@ -65,6 +65,7 @@
     <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'notebooks/Chap_QRLeastSquares';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="索引" href="../genindex.html" />
     <link rel="search" title="検索" href="../search.html" />
     <link rel="next" title="7. 非線形方程式" href="Chap_NonlinearEquations.html" />
@@ -72,20 +73,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="ja"/>
   <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
   </head>
-  
-  
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
-
+  <body data-default-mode="">
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">本文へスキップ</a></div>
+
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
     <i class="fa-solid fa-arrow-up"></i>トップに戻る</button>
-
+  
+  
+  
   
   <dialog id="pst-search-dialog">
     
@@ -111,7 +118,7 @@
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
     </header>
   
 
@@ -289,7 +296,7 @@
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
   title="全画面モード"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -313,7 +320,7 @@
 <button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="検索" aria-label="検索" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
 </button>
-<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
 </button>
 </div></div>
@@ -335,18 +342,18 @@
                 <h2> 目次 </h2>
             </div>
             <nav aria-label="Page">
-                <ul class="visible nav section-nav flex-column">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id1">6.1. この章の目標</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id2">6.2. 直線をデータに当てはめる</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id3">6.3. 最小二乗解の幾何学</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id4">6.4. 正規方程式</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id5">6.5. QR分解で解く</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id6">6.6. QR分解が威力を発揮する場面</a><ul class="visible nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id7">6.6.1. QR分解を手で読む：直線近似の場合</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id5">6.5. QR分解で解く</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id6">6.5.1. QR分解を手で読む：直線近似の場合</a></li>
 </ul>
 </li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id7">6.6. QR分解が威力を発揮する場面</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id8">6.7. 2次式へ拡張する</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#clubsuit-qr">6.8. <span class="math notranslate nohighlight">\(\clubsuit\)</span> 発展的な話題：QR分解の構成</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#clubsuit-qr">6.8. <span class="math notranslate nohighlight">\(\clubsuit\)</span> 発展的な話題：QR分解の構成</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#gram-schmidt">6.8.1. Gram-Schmidt直交化</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#householder">6.8.2. Householder変換</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#givens-2">6.8.3. Givens回転：2行だけを動かす</a></li>
@@ -416,6 +423,12 @@ y\approx c_0+c_1t
 \end{align}
 \end{split}\]</div>
 <p>となる。左の行列を<strong>設計行列</strong> <span class="math notranslate nohighlight">\(A\)</span>、係数を <span class="math notranslate nohighlight">\(c\)</span>、観測値を <span class="math notranslate nohighlight">\(y\)</span> とすれば <span class="math notranslate nohighlight">\(Ac\approx y\)</span> である。1行が1件の観測、1列がモデルに使う一つの項に対応する。切片も未知数なので、1を並べた列が必要になる。</p>
+<p>係数 <span class="math notranslate nohighlight">\(c=(c_0,c_1)^T\)</span> を決めると、<span class="math notranslate nohighlight">\(i\)</span> 番目の予測値は <span class="math notranslate nohighlight">\((Ac)_i=c_0+c_1t_i\)</span> になる。観測値との差 <span class="math notranslate nohighlight">\(y_i-(Ac)_i\)</span> を<strong>残差</strong>と呼ぶ。<strong>最小二乗法</strong>では、残差の二乗和</p>
+<div class="math notranslate nohighlight">
+\[
+\|y-Ac\|_2^2=\sum_{i=1}^m \bigl(y_i-(c_0+c_1t_i)\bigr)^2
+\]</div>
+<p>を最小にする係数 <span class="math notranslate nohighlight">\(\hat c\)</span> を求める。次の5点の例では、<code class="docutils literal notranslate"><span class="pre">A</span> <span class="pre">\</span> <span class="pre">y</span></code> が返す係数 <span class="math notranslate nohighlight">\(\hat c\)</span> を使って、各点での予測値と残差を計算する。</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="k">using</span><span class="w"> </span><span class="n">LinearAlgebra</span><span class="p">,</span><span class="w"> </span><span class="n">Statistics</span>
@@ -428,10 +441,10 @@ y\approx c_0+c_1t
 <span class="n">yhat</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">A</span><span class="o">*</span><span class="n">c</span>
 <span class="n">r</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">y</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">yhat</span>
 
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;切片 c₀ = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="p">(</span><span class="n">c</span><span class="p">[</span><span class="mi">1</span><span class="p">],</span><span class="w"> </span><span class="n">digits</span><span class="o">=</span><span class="mi">3</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;傾き c₁ = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="p">(</span><span class="n">c</span><span class="p">[</span><span class="mi">2</span><span class="p">],</span><span class="w"> </span><span class="n">digits</span><span class="o">=</span><span class="mi">3</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;予測値 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="o">.</span><span class="p">(</span><span class="n">yhat</span><span class="p">,</span><span class="w"> </span><span class="n">digits</span><span class="o">=</span><span class="mi">3</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;残差 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="o">.</span><span class="p">(</span><span class="n">r</span><span class="p">,</span><span class="w"> </span><span class="n">digits</span><span class="o">=</span><span class="mi">3</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"切片 c₀ = "</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="p">(</span><span class="n">c</span><span class="p">[</span><span class="mi">1</span><span class="p">],</span><span class="w"> </span><span class="n">digits</span><span class="o">=</span><span class="mi">3</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"傾き c₁ = "</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="p">(</span><span class="n">c</span><span class="p">[</span><span class="mi">2</span><span class="p">],</span><span class="w"> </span><span class="n">digits</span><span class="o">=</span><span class="mi">3</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"予測値 = "</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="o">.</span><span class="p">(</span><span class="n">yhat</span><span class="p">,</span><span class="w"> </span><span class="n">digits</span><span class="o">=</span><span class="mi">3</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"残差 = "</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="o">.</span><span class="p">(</span><span class="n">r</span><span class="p">,</span><span class="w"> </span><span class="n">digits</span><span class="o">=</span><span class="mi">3</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -444,127 +457,78 @@ y\approx c_0+c_1t
 </div>
 </div>
 </div>
-<p>方程式が5本、未知数が2個なので、一般にはすべてを同時にぴったり満たせない。そこで、残差</p>
-<div class="math notranslate nohighlight">
-\[
-\begin{align}
-r=y-Ac
-\end{align}
-\]</div>
-<p>の二乗和</p>
-<div class="math notranslate nohighlight">
-\[
-\begin{align}
-\|r\|_2^2=\sum_{i=1}^m (y_i-\hat{y}_i)^2
-\end{align}
-\]</div>
-<p>が最小になる <span class="math notranslate nohighlight">\(c\)</span> を選ぶ。これが<strong>最小二乗法</strong>である。正と負のずれをそのまま足すと打ち消し合うため、二乗してから足す。</p>
 </section>
 <section id="id3">
 <h2><span class="section-number">6.3. </span>最小二乗解の幾何学<a class="headerlink" href="#id3" title="Link to this heading">#</a></h2>
-<p><span class="math notranslate nohighlight">\(Ac\)</span> は、<span class="math notranslate nohighlight">\(A\)</span> の2本の列の線形結合である。これらの線形結合全体が作る部分空間を <span class="math notranslate nohighlight">\(A\)</span> の<strong>列空間</strong>という。最小二乗法は、列空間の中から <span class="math notranslate nohighlight">\(y\)</span> に最も近いベクトル <span class="math notranslate nohighlight">\(A\hat{c}\)</span> を探す問題とみなせる。</p>
-<p>この「最も近い」という条件を調べよう。<span class="math notranslate nohighlight">\(A\hat{c}\)</span> における残差を <span class="math notranslate nohighlight">\(r=y-A\hat{c}\)</span> とする。また、<span class="math notranslate nohighlight">\(q\)</span> を <span class="math notranslate nohighlight">\(A\)</span> の列空間内の任意の単位ベクトルとする。<span class="math notranslate nohighlight">\(q\)</span> は、予測値 <span class="math notranslate nohighlight">\(A\hat{c}\)</span> が列空間内で動ける一つの方向を表す。</p>
-<p>予測値を <span class="math notranslate nohighlight">\(A\hat{c}+sq\)</span> へ動かすと、新しい残差は <span class="math notranslate nohighlight">\(r-sq\)</span> となる。その二乗ノルムは、<span class="math notranslate nohighlight">\(\|q\|_2=1\)</span> より</p>
+<p>切片 <span class="math notranslate nohighlight">\(c_0\)</span> と傾き <span class="math notranslate nohighlight">\(c_1\)</span> を変えると、5点での予測値はどう動くだろうか。設計行列 <span class="math notranslate nohighlight">\(A\)</span> の2本の<strong>列ベクトル</strong>を <span class="math notranslate nohighlight">\(a_0,a_1\)</span> と書く。この例では <span class="math notranslate nohighlight">\(a_0=(1,1,1,1,1)^T\)</span>、<span class="math notranslate nohighlight">\(a_1=(0,1,2,3,4)^T\)</span> なので、</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}
+Ac=
+\begin{bmatrix} a_0 &amp; a_1 \end{bmatrix}
+\begin{bmatrix}c_0\\c_1\end{bmatrix}
+=c_0a_0+c_1a_1
+=\begin{bmatrix}c_0\\c_0+c_1\\c_0+2c_1\\c_0+3c_1\\c_0+4c_1\end{bmatrix}.
+\end{split}\]</div>
+<p>切片を1だけ増やすと予測ベクトルに <span class="math notranslate nohighlight">\(a_0\)</span> が加わり、傾きを1だけ増やすと <span class="math notranslate nohighlight">\(a_1\)</span> が加わる。したがって、このモデルで作れる予測ベクトルの全体は</p>
 <div class="math notranslate nohighlight">
 \[
-\|r-sq\|_2^2=\|r\|_2^2-2s q^Tr+s^2
+\operatorname{Col}(A)=\{\,c_0a_0+c_1a_1 \mid c_0,c_1\in\mathbb R\,\}
 \]</div>
-<p>となる。右辺は <span class="math notranslate nohighlight">\(s=q^Tr\)</span> のとき最小になる。しかし、<span class="math notranslate nohighlight">\(A\hat{c}\)</span> がすでに最も近い点なら、そこから動かない <span class="math notranslate nohighlight">\(s=0\)</span> が最小値を与えなければならない。したがって <span class="math notranslate nohighlight">\(q^Tr=0\)</span> である。</p>
-<p><span class="math notranslate nohighlight">\(q\)</span> は列空間内の任意の方向だったので、残差 <span class="math notranslate nohighlight">\(r\)</span> は列空間全体と直交する。特に <span class="math notranslate nohighlight">\(A\)</span> の各列とも直交するため</p>
+<p>である。このように行列の列の線形結合をすべて集めた空間を<strong>列空間</strong>という。ここでは <span class="math notranslate nohighlight">\(a_0,a_1\)</span> が線形独立なので、列空間は <span class="math notranslate nohighlight">\(\mathbb R^5\)</span> の中の原点を通る平面になる。<span class="math notranslate nohighlight">\((t,y)\)</span> のグラフに直線を1本引くと、その直線の5個の予測値が、この平面上の1点に対応する。</p>
+<p>観測ベクトル <span class="math notranslate nohighlight">\(y\)</span> も同じ <span class="math notranslate nohighlight">\(\mathbb R^5\)</span> の点である。<span class="math notranslate nohighlight">\(\|y-Ac\|_2\)</span> は <span class="math notranslate nohighlight">\(y\)</span> と予測ベクトル <span class="math notranslate nohighlight">\(Ac\)</span> の距離だから、最小二乗法で求めたいのは、この平面上で <span class="math notranslate nohighlight">\(y\)</span> に最も近い点である。</p>
+<p><span class="math notranslate nohighlight">\(y\)</span> から列空間へ垂線を下ろし、その足を <span class="math notranslate nohighlight">\(\hat y\)</span> とする。これを <span class="math notranslate nohighlight">\(y\)</span> の列空間への<strong>直交射影</strong>という。図の破線は <span class="math notranslate nohighlight">\(\hat y\)</span> から <span class="math notranslate nohighlight">\(y\)</span> へ向かう残差ベクトル <span class="math notranslate nohighlight">\(r=y-\hat y\)</span> である。</p>
+<figure class="align-default" id="fig-qr-projection">
+<a class="reference internal image-reference" href="../_images/learning_qr_projection.svg"><img alt="列空間を横から見た模式図。観測ベクトルの先端から垂線を下ろすと、予測ベクトルの先端に達する。" src="../_images/learning_qr_projection.svg" style="width: 60%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">図 6.1 </span><span class="caption-text">列空間の平面を横から見た模式図。青い矢印の先端が垂線の足 <span class="math notranslate nohighlight">\(\hat y\)</span> である。</span><a class="headerlink" href="#fig-qr-projection" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p><span class="math notranslate nohighlight">\(\hat y\)</span> が最も近い点であることは、ほかの予測値 <span class="math notranslate nohighlight">\(Ac\)</span> と比べれば確かめられる。残差 <span class="math notranslate nohighlight">\(r\)</span> は平面に垂直で、予測値どうしの差 <span class="math notranslate nohighlight">\(\hat y-Ac\)</span> は平面内にある。この2つは直交するので、三平方の定理より</p>
 <div class="math notranslate nohighlight">
 \[
-\begin{align}
-A^Tr=0
-\end{align}
+\|y-Ac\|_2^2=\|r\|_2^2+\|\hat y-Ac\|_2^2.
 \]</div>
-<p>となる。これは求めた解を確認する方法の一つである。</p>
+<p>右辺は <span class="math notranslate nohighlight">\(Ac=\hat y\)</span> のときに最小になる。したがって最小二乗解 <span class="math notranslate nohighlight">\(\hat c\)</span> が作る予測値は <span class="math notranslate nohighlight">\(A\hat c=\hat y\)</span> である。このとき残差は平面内のどちらの列ベクトルとも直交する。2つの内積をまとめると、次の<strong>直交条件</strong>が得られる。</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}
+A^Tr=\begin{bmatrix}a_0^Tr\\a_1^Tr\end{bmatrix}
+=\begin{bmatrix}\sum_{i=1}^5 r_i\\\sum_{i=1}^5 t_i r_i\end{bmatrix}
+=\begin{bmatrix}0\\0\end{bmatrix}.
+\end{split}\]</div>
+<p>次の出力では、残差の長さと、この2つの内積の値を確認する。</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="n">println</span><span class="p">(</span><span class="s">&quot;残差の大きさ ||r|| = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">r</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;A&#39; * r = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">A</span><span class="o">&#39;</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">r</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;直交条件の誤差 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">A</span><span class="o">&#39;</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">r</span><span class="p">))</span>
+<div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="n">println</span><span class="p">(</span><span class="s">"残差の大きさ ||r|| = "</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">r</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"A' * r = "</span><span class="p">,</span><span class="w"> </span><span class="n">A</span><span class="o">'</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">r</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"直交条件の誤差 = "</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">A</span><span class="o">'</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">r</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>残差の大きさ ||r|| = 0.3271085446759226
-A&#39; * r = [2.6645352591003757e-15, 8.881784197001252e-16]
+A' * r = [2.6645352591003757e-15, 8.881784197001252e-16]
 直交条件の誤差 = 2.808666774861361e-15
 </pre></div>
 </div>
 </div>
 </div>
-<div class="cell tag_hide-input tag_understanding-plot docutils container">
-<details class="hide above-input">
-<summary aria-label="Toggle hidden content">
-<span class="collapsed">Show code cell source</span>
-<span class="expanded">Hide code cell source</span>
-</summary>
-<div class="cell_input docutils container">
-<div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="c"># 初回のみ: import Pkg; Pkg.add(&quot;CairoMakie&quot;)</span>
-<span class="k">using</span><span class="w"> </span><span class="n">CairoMakie</span>
-<span class="n">CairoMakie</span><span class="o">.</span><span class="n">activate!</span><span class="p">(</span><span class="n">type</span><span class="o">=</span><span class="s">&quot;svg&quot;</span><span class="p">)</span>
-<span class="n">set_theme!</span><span class="p">(</span><span class="n">Theme</span><span class="p">(</span><span class="n">fontsize</span><span class="o">=</span><span class="mi">16</span><span class="p">,</span><span class="w"> </span><span class="n">linewidth</span><span class="o">=</span><span class="mf">2.5</span><span class="p">))</span>
-<span class="n">figure_dir</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">isdir</span><span class="p">(</span><span class="s">&quot;pic&quot;</span><span class="p">)</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="s">&quot;pic&quot;</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">joinpath</span><span class="p">(</span><span class="s">&quot;..&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;pic&quot;</span><span class="p">)</span>
-
-<span class="k">using</span><span class="w"> </span><span class="n">LinearAlgebra</span>
-
-<span class="n">t_plot</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="mf">0.0</span><span class="p">,</span><span class="w"> </span><span class="mf">1.0</span><span class="p">,</span><span class="w"> </span><span class="mf">2.0</span><span class="p">,</span><span class="w"> </span><span class="mf">3.0</span><span class="p">,</span><span class="w"> </span><span class="mf">4.0</span><span class="p">]</span>
-<span class="n">y_plot</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="mf">1.1</span><span class="p">,</span><span class="w"> </span><span class="mf">2.9</span><span class="p">,</span><span class="w"> </span><span class="mf">5.2</span><span class="p">,</span><span class="w"> </span><span class="mf">6.8</span><span class="p">,</span><span class="w"> </span><span class="mf">9.1</span><span class="p">]</span>
-<span class="n">A_plot</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="n">ones</span><span class="p">(</span><span class="n">length</span><span class="p">(</span><span class="n">t_plot</span><span class="p">))</span><span class="w"> </span><span class="n">t_plot</span><span class="p">]</span>
-<span class="n">c_plot</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">A_plot</span><span class="w"> </span><span class="o">\</span><span class="w"> </span><span class="n">y_plot</span>
-<span class="n">fitted</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">A_plot</span><span class="o">*</span><span class="n">c_plot</span>
-<span class="n">dense_t</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">range</span><span class="p">(</span><span class="o">-</span><span class="mf">0.2</span><span class="p">,</span><span class="w"> </span><span class="mf">4.2</span><span class="p">,</span><span class="w"> </span><span class="n">length</span><span class="o">=</span><span class="mi">300</span><span class="p">)</span>
-
-<span class="n">fig_least_squares</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Figure</span><span class="p">(</span><span class="n">size</span><span class="o">=</span><span class="p">(</span><span class="mi">850</span><span class="p">,</span><span class="w"> </span><span class="mi">500</span><span class="p">))</span>
-<span class="n">ax</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Axis</span><span class="p">(</span><span class="n">fig_least_squares</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">];</span>
-<span class="w">    </span><span class="n">xlabel</span><span class="o">=</span><span class="s">&quot;t&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">ylabel</span><span class="o">=</span><span class="s">&quot;observation y&quot;</span><span class="p">,</span>
-<span class="w">    </span><span class="n">title</span><span class="o">=</span><span class="s">&quot;Least-squares line and residuals&quot;</span><span class="p">)</span>
-<span class="n">lines!</span><span class="p">(</span><span class="n">ax</span><span class="p">,</span><span class="w"> </span><span class="n">dense_t</span><span class="p">,</span><span class="w"> </span><span class="n">c_plot</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="w"> </span><span class="o">.+</span><span class="w"> </span><span class="n">c_plot</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="o">.*</span><span class="n">dense_t</span><span class="p">;</span>
-<span class="w">    </span><span class="n">color</span><span class="o">=</span><span class="ss">:dodgerblue</span><span class="p">,</span><span class="w"> </span><span class="n">label</span><span class="o">=</span><span class="s">&quot;least-squares fit&quot;</span><span class="p">)</span>
-<span class="n">scatter!</span><span class="p">(</span><span class="n">ax</span><span class="p">,</span><span class="w"> </span><span class="n">t_plot</span><span class="p">,</span><span class="w"> </span><span class="n">y_plot</span><span class="p">;</span><span class="w"> </span><span class="n">color</span><span class="o">=</span><span class="ss">:black</span><span class="p">,</span><span class="w"> </span><span class="n">markersize</span><span class="o">=</span><span class="mi">12</span><span class="p">,</span><span class="w"> </span><span class="n">label</span><span class="o">=</span><span class="s">&quot;data&quot;</span><span class="p">)</span>
-<span class="k">for</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="n">eachindex</span><span class="p">(</span><span class="n">t_plot</span><span class="p">)</span>
-<span class="w">    </span><span class="n">lines!</span><span class="p">(</span><span class="n">ax</span><span class="p">,</span><span class="w"> </span><span class="p">[</span><span class="n">t_plot</span><span class="p">[</span><span class="n">i</span><span class="p">],</span><span class="w"> </span><span class="n">t_plot</span><span class="p">[</span><span class="n">i</span><span class="p">]],</span><span class="w"> </span><span class="p">[</span><span class="n">fitted</span><span class="p">[</span><span class="n">i</span><span class="p">],</span><span class="w"> </span><span class="n">y_plot</span><span class="p">[</span><span class="n">i</span><span class="p">]];</span>
-<span class="w">        </span><span class="n">color</span><span class="o">=</span><span class="ss">:tomato</span><span class="p">,</span><span class="w"> </span><span class="n">linewidth</span><span class="o">=</span><span class="mi">3</span><span class="p">)</span>
-<span class="k">end</span>
-<span class="n">scatter!</span><span class="p">(</span><span class="n">ax</span><span class="p">,</span><span class="w"> </span><span class="n">t_plot</span><span class="p">,</span><span class="w"> </span><span class="n">fitted</span><span class="p">;</span><span class="w"> </span><span class="n">color</span><span class="o">=</span><span class="ss">:dodgerblue</span><span class="p">,</span><span class="w"> </span><span class="n">markersize</span><span class="o">=</span><span class="mi">7</span><span class="p">)</span>
-<span class="n">axislegend</span><span class="p">(</span><span class="n">ax</span><span class="p">;</span><span class="w"> </span><span class="n">position</span><span class="o">=</span><span class="ss">:lt</span><span class="p">)</span>
-<span class="n">save</span><span class="p">(</span><span class="n">joinpath</span><span class="p">(</span><span class="n">figure_dir</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;least_squares_residuals.svg&quot;</span><span class="p">),</span><span class="w"> </span><span class="n">fig_least_squares</span><span class="p">)</span>
-<span class="n">fig_least_squares</span>
-</pre></div>
-</div>
-</div>
-</details>
-</div>
-<figure class="align-default" id="fig-least-squares-residuals">
-<a class="reference internal image-reference" href="../_images/least_squares_residuals.svg"><img alt="観測点と最小二乗直線および各点の残差" src="../_images/least_squares_residuals.svg" style="width: 90%;" /></a>
-<figcaption>
-<p><span class="caption-number">図 6.1 </span><span class="caption-text">赤い線分が残差である。最小二乗法は各点を必ず通る直線ではなく、これらの残差の二乗和を最小にする直線を選ぶ。</span><a class="headerlink" href="#fig-least-squares-residuals" title="Link to this image">#</a></p>
-</figcaption>
-</figure>
 </section>
 <section id="id4">
 <h2><span class="section-number">6.4. </span>正規方程式<a class="headerlink" href="#id4" title="Link to this heading">#</a></h2>
-<p>直交条件へ <span class="math notranslate nohighlight">\(r=y-Ac\)</span> を代入すると</p>
+<p>直交条件 <span class="math notranslate nohighlight">\(A^Tr=0\)</span> に <span class="math notranslate nohighlight">\(r=y-A\hat c\)</span> を代入し、項を移すと</p>
 <div class="math notranslate nohighlight">
 \[
-\begin{align}
-A^T(y-Ac)=0
-\end{align}
+A^T(y-A\hat c)=0
+\quad\Longleftrightarrow\quad
+A^TA\hat c=A^Ty
 \]</div>
-<p>すなわち</p>
-<div class="math notranslate nohighlight">
-\[
-\begin{align}
-A^TAc=A^Ty
-\end{align}
-\]</div>
-<p>が得られる。これを<strong>正規方程式</strong>という。未知数が2個なら、<span class="math notranslate nohighlight">\(A^TA\)</span> は2行2列なので、前章の方法で解ける。</p>
+<p>を得る。これを<strong>正規方程式</strong>という。列が線形独立なら、<span class="math notranslate nohighlight">\(v\ne 0\)</span> に対して <span class="math notranslate nohighlight">\(v^TA^TAv=\|Av\|_2^2&gt;0\)</span> なので <span class="math notranslate nohighlight">\(A^TA\)</span> は正定値であり、解 <span class="math notranslate nohighlight">\(\hat c\)</span> は一意に定まる。この例では <span class="math notranslate nohighlight">\(A^TA\)</span> は <span class="math notranslate nohighlight">\(2\times2\)</span> 行列なので、前章の方法で解ける。</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="n">c_normal</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">A</span><span class="o">&#39;</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">A</span><span class="p">)</span><span class="w"> </span><span class="o">\</span><span class="w"> </span><span class="p">(</span><span class="n">A</span><span class="o">&#39;</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">y</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;正規方程式の解 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">c_normal</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;A</span><span class="se">\\</span><span class="s">yとの差 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">c_normal</span><span class="o">-</span><span class="n">c</span><span class="p">))</span>
+<div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="n">c_normal</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">A</span><span class="o">'</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">A</span><span class="p">)</span><span class="w"> </span><span class="o">\</span><span class="w"> </span><span class="p">(</span><span class="n">A</span><span class="o">'</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">y</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"正規方程式の解 = "</span><span class="p">,</span><span class="w"> </span><span class="n">c_normal</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"A</span><span class="se">\\</span><span class="s">yとの差 = "</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">c_normal</span><span class="o">-</span><span class="n">c</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -575,67 +539,40 @@ A\yとの差 = 3.722145839155691e-15
 </div>
 </div>
 </div>
-<p>正規方程式は最小二乗法の仕組みを理解するのに役立つ。<span class="math notranslate nohighlight">\(A\)</span> の列が線形独立なら <span class="math notranslate nohighlight">\(A^TA\)</span> は正定値（0でない任意の <span class="math notranslate nohighlight">\(v\)</span> に対して <span class="math notranslate nohighlight">\(v^TA^TAv=\|Av\|_2^2&gt;0\)</span>）で、正則になるので、最小二乗解は一意である。ただし、実際の計算では <code class="docutils literal notranslate"><span class="pre">A'</span> <span class="pre">*</span> <span class="pre">A</span></code> をわざわざ作らず、<code class="docutils literal notranslate"><span class="pre">A</span> <span class="pre">\</span> <span class="pre">y</span></code> またはQR分解を使うのが基本である。</p>
 <div class="tip admonition">
-<p class="admonition-title">なぜ正規方程式を第一選択にしないのか</p>
-<p><span class="math notranslate nohighlight">\(A\)</span> の列が線形独立なら、長方形行列の条件数を「最大の伸び率／最小の伸び率」と定義できる（Juliaの <code class="docutils literal notranslate"><span class="pre">cond(A)</span></code> で計算できる。理論は発展編の第12章で扱う）。このとき2ノルム条件数は <span class="math notranslate nohighlight">\(\kappa_2(A^TA)=\kappa_2(A)^2\)</span> となる。したがって <span class="math notranslate nohighlight">\(A^TA\)</span> を作ると、列がよく似た問題の感度を二乗して持ち込む。「式の導出には正規方程式、計算にはQR分解」と覚えておくとよい。</p>
+<p class="admonition-title">正規方程式と丸め誤差</p>
+<p>列が線形独立な長方形行列 <span class="math notranslate nohighlight">\(A\)</span> の2ノルム条件数 <span class="math notranslate nohighlight">\(\kappa_2(A)\)</span> は、<span class="math notranslate nohighlight">\(A\)</span> によるベクトルの長さの最大の伸び率を最小の伸び率で割ったものである。正規方程式の係数行列では <span class="math notranslate nohighlight">\(\kappa_2(A^TA)=\kappa_2(A)^2\)</span> となる。列がよく似ていて <span class="math notranslate nohighlight">\(\kappa_2(A)\)</span> が大きいと、<span class="math notranslate nohighlight">\(A^TA\)</span> を作って解く方法は丸め誤差の影響を受けやすい。</p>
 </div>
 </section>
 <section id="id5">
 <h2><span class="section-number">6.5. </span>QR分解で解く<a class="headerlink" href="#id5" title="Link to this heading">#</a></h2>
-<aside class="margin sidebar">
-<p class="sidebar-title"></p>
-<p><span class="math notranslate nohighlight">\(A\)</span>が実正方行列の場合は、直交行列<span class="math notranslate nohighlight">\(Q\)</span>と上三角行列<span class="math notranslate nohighlight">\(R\)</span>の積に、複素正方行列の場合は、ユニタリ行列<span class="math notranslate nohighlight">\(Q\)</span>と上三角行列<span class="math notranslate nohighlight">\(R\)</span>の積に分解できる。</p>
-</aside>
-<p><span class="math notranslate nohighlight">\(m\geq n\)</span> かつ <span class="math notranslate nohighlight">\(A\in\mathbb{R}^{m\times n}\)</span> の列が線形独立であるとする。<span class="math notranslate nohighlight">\(A\)</span> の列を、互いに直交する単位ベクトルへ整理したものを <span class="math notranslate nohighlight">\(Q\in\mathbb{R}^{m\times n}\)</span> とする。係数をまとめた上三角行列 <span class="math notranslate nohighlight">\(R\in\mathbb{R}^{n\times n}\)</span> を用いると</p>
+<p>同じ列空間を、互いに直交する単位ベクトルで表そう。こうすると、観測ベクトル <span class="math notranslate nohighlight">\(y\)</span> が各方向にどれだけの成分を持つかを、内積だけで読み取れる。</p>
+<p>列が線形独立な実行列 <span class="math notranslate nohighlight">\(A\in\mathbb R^{m\times n}\)</span>（<span class="math notranslate nohighlight">\(m\ge n\)</span>）の<strong>薄いQR分解</strong>とは、次の形の分解をいう。</p>
 <div class="math notranslate nohighlight">
 \[
-\begin{align}
-A=QR
-\end{align}
+\underbrace{A}_{m\times n}=\underbrace{Q}_{m\times n}\,\underbrace{R}_{n\times n},
+\qquad Q^TQ=I_n.
 \]</div>
-<p>と分解できる。これが<strong>QR分解</strong>である。</p>
-<div class="admonition-qr admonition">
-<p class="admonition-title">QR分解の定義</p>
-<p>より一般には、<span class="math notranslate nohighlight">\(m \ge n\)</span>の複素行列<span class="math notranslate nohighlight">\(m \times n\)</span>の任意の行列<span class="math notranslate nohighlight">\(A\)</span>に対して、<span class="math notranslate nohighlight">\(m \times m\)</span>のユニタリ行列<span class="math notranslate nohighlight">\(Q\)</span>と<span class="math notranslate nohighlight">\(m \times n\)</span>の上三角行列<span class="math notranslate nohighlight">\(R\)</span>が存在して、<span class="math notranslate nohighlight">\(A=QR\)</span>と分解できる。この場合の<span class="math notranslate nohighlight">\(R\)</span>は、上三角行列であるが、正方行列ではない。</p>
-<div class="math notranslate nohighlight">
-\[\begin{split}
-\begin{align}
-A_{m\times n}
-=
-\underbrace{Q}_{m\times m}
-\underbrace{R}_{m\times n}
-=
-\underbrace{\begin{bmatrix}Q_1 &amp; Q_2\end{bmatrix}}_{m\times m}
-\underbrace{\begin{bmatrix}R_1\\0\end{bmatrix}}_{m\times n}
-=
-\underbrace{Q_1}_{m\times n}
-\underbrace{R_1}_{n\times n},
-\qquad m\ge n
-\end{align}
-\end{split}\]</div>
-<p><span class="math notranslate nohighlight">\(m &lt; n \)</span>の場合は、<span class="math notranslate nohighlight">\(A^T\)</span>のQR分解を行うことで、同様に分解できる。</p>
-</div>
-<p><span class="math notranslate nohighlight">\(Q^TQ=I\)</span> なので、正規方程式に <span class="math notranslate nohighlight">\(A=QR\)</span> を代入すると <span class="math notranslate nohighlight">\(R^TRc=R^TQ^Ty\)</span> となる。<span class="math notranslate nohighlight">\(R\)</span> は正則なため、左から <span class="math notranslate nohighlight">\((R^T)^{-1}\)</span> を作用させて整理でき、最小二乗問題は</p>
+<p><span class="math notranslate nohighlight">\(Q\)</span> の列 <span class="math notranslate nohighlight">\(q_1,\ldots,q_n\)</span> は <span class="math notranslate nohighlight">\(A\)</span> の列空間の<strong>正規直交基底</strong>である。つまり、長さが1で互いに直交し、それらの線形結合で列空間のすべてのベクトルを表せる。<span class="math notranslate nohighlight">\(R\)</span> は対角線より下がすべて0の<strong>上三角行列</strong>で、その第 <span class="math notranslate nohighlight">\(j\)</span> 列には、<span class="math notranslate nohighlight">\(A\)</span> の第 <span class="math notranslate nohighlight">\(j\)</span> 列をこの基底で表す係数が並ぶ。<span class="math notranslate nohighlight">\(A\)</span> の列が線形独立なので <span class="math notranslate nohighlight">\(R\)</span> は正則である。</p>
+<p>最小二乗解での残差 <span class="math notranslate nohighlight">\(r=y-A\hat c\)</span> は列空間に直交するから、各 <span class="math notranslate nohighlight">\(q_j\)</span> との内積も0である。これを <span class="math notranslate nohighlight">\(Q^Tr=0\)</span> とまとめ、<span class="math notranslate nohighlight">\(A=QR\)</span> を代入すると、</p>
 <div class="math notranslate nohighlight">
 \[
-\begin{align}
-Rc=Q^Ty
-\end{align}
+Q^Ty=Q^TA\hat c=Q^TQ R\hat c=R\hat c.
 \]</div>
-<p>という上三角行列の方程式に帰着する。最後は前章の後退代入で解ける。ここでは薄いQR分解を使うので、<span class="math notranslate nohighlight">\(Q^TQ=I_n\)</span> だが一般に <span class="math notranslate nohighlight">\(QQ^T \ne I_m\)</span> である。<span class="math notranslate nohighlight">\(Q\)</span> を正方な直交行列と取り違えないようにしよう。列が線形従属する場合の扱いは、発展編の第12章（SVD）で扱う。</p>
+<p>したがって、まず <span class="math notranslate nohighlight">\(Q^Ty\)</span> を計算し、その値を右辺として上三角の方程式 <span class="math notranslate nohighlight">\(R\hat c=Q^Ty\)</span> を後退代入で解けばよい。<span class="math notranslate nohighlight">\(Q^Ty\)</span> は予測値 <span class="math notranslate nohighlight">\(\hat y\)</span> を <span class="math notranslate nohighlight">\(Q\)</span> の基底で表した座標であり、<span class="math notranslate nohighlight">\(\hat c\)</span> は同じ予測値を元の <span class="math notranslate nohighlight">\(A\)</span> の列で表した係数である。実際、元の空間で予測値を再現すると <span class="math notranslate nohighlight">\(\hat y=Q(Q^Ty)\)</span> となる。</p>
+<p>5点の直線近似では <span class="math notranslate nohighlight">\(Q\)</span> は <span class="math notranslate nohighlight">\(5\times 2\)</span>、<span class="math notranslate nohighlight">\(R\)</span> は <span class="math notranslate nohighlight">\(2\times 2\)</span> になる。次のコードでは <code class="docutils literal notranslate"><span class="pre">qr(A)</span></code> で分解を求め、<span class="math notranslate nohighlight">\(A=QR\)</span> と <span class="math notranslate nohighlight">\(Q^TQ=I_2\)</span> を確かめてから係数を表示する。</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="n">F</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">qr</span><span class="p">(</span><span class="n">A</span><span class="p">)</span>
 <span class="n">Q</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kt">Matrix</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">Q</span><span class="p">)[</span><span class="o">:</span><span class="p">,</span><span class="mi">1</span><span class="o">:</span><span class="n">size</span><span class="p">(</span><span class="n">A</span><span class="p">,</span><span class="mi">2</span><span class="p">)]</span>
 <span class="n">R</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">F</span><span class="o">.</span><span class="n">R</span>
-<span class="n">c_qr</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">R</span><span class="w"> </span><span class="o">\</span><span class="w"> </span><span class="p">(</span><span class="n">Q</span><span class="o">&#39;</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">y</span><span class="p">)</span>
+<span class="n">c_qr</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">R</span><span class="w"> </span><span class="o">\</span><span class="w"> </span><span class="p">(</span><span class="n">Q</span><span class="o">'</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">y</span><span class="p">)</span>
 
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;Q = </span><span class="se">\n</span><span class="s">&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="o">.</span><span class="p">(</span><span class="n">Q</span><span class="p">,</span><span class="w"> </span><span class="n">digits</span><span class="o">=</span><span class="mi">3</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;R = </span><span class="se">\n</span><span class="s">&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="o">.</span><span class="p">(</span><span class="n">R</span><span class="p">,</span><span class="w"> </span><span class="n">digits</span><span class="o">=</span><span class="mi">3</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;AとQRの差 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">A</span><span class="o">-</span><span class="n">Q</span><span class="o">*</span><span class="n">R</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;Q&#39;QとIの差 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">Q</span><span class="o">&#39;</span><span class="n">Q</span><span class="o">-</span><span class="n">I</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;QRで求めた係数 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">c_qr</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"Q = </span><span class="se">\n</span><span class="s">"</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="o">.</span><span class="p">(</span><span class="n">Q</span><span class="p">,</span><span class="w"> </span><span class="n">digits</span><span class="o">=</span><span class="mi">3</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"R = </span><span class="se">\n</span><span class="s">"</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="o">.</span><span class="p">(</span><span class="n">R</span><span class="p">,</span><span class="w"> </span><span class="n">digits</span><span class="o">=</span><span class="mi">3</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"AとQRの差 = "</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">A</span><span class="o">-</span><span class="n">Q</span><span class="o">*</span><span class="n">R</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"Q'QとIの差 = "</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">Q</span><span class="o">'</span><span class="n">Q</span><span class="o">-</span><span class="n">I</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"QRで求めた係数 = "</span><span class="p">,</span><span class="w"> </span><span class="n">c_qr</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -645,43 +582,48 @@ Rc=Q^Ty
 R = 
 [-2.236 -4.472; 0.0 3.162]
 AとQRの差 = 1.3847359079986438e-15
-Q&#39;QとIの差 = 4.772535618090538e-16
+Q'QとIの差 = 4.772535618090538e-16
 QRで求めた係数 = [1.0399999999999991, 1.9900000000000004]
 </pre></div>
 </div>
 </div>
 </div>
-<p>Juliaでは <code class="docutils literal notranslate"><span class="pre">A</span> <span class="pre">\</span> <span class="pre">y</span></code> と書けば、長方形行列に対して適切な最小二乗解法が使われる。最初は <code class="docutils literal notranslate"><span class="pre">A</span> <span class="pre">\</span> <span class="pre">y</span></code> を使い、QR分解は「内部で何をしているか」を理解するために学ぶとよい。</p>
-<p>QR分解を構成する代表的な方法には、Gram--Schmidt直交化、Householder変換、Givens回転がある。通常は <code class="docutils literal notranslate"><span class="pre">qr(A)</span></code> を利用すればよいが、それぞれの構成法を見ると、直交変換が数値計算で果たす役割と実装上の使い分けが分かる。これらは章末の発展的な話題で扱う。</p>
-</section>
 <section id="id6">
-<h2><span class="section-number">6.6. </span>QR分解が威力を発揮する場面<a class="headerlink" href="#id6" title="Link to this heading">#</a></h2>
-<p>QR分解の利点が特に現れるのは、<span class="math notranslate nohighlight">\(A\)</span> の列がよく似ている最小二乗問題である。例えば2つの説明変数 <span class="math notranslate nohighlight">\(t\)</span> と <span class="math notranslate nohighlight">\(t+\varepsilon t^2\)</span> は、<span class="math notranslate nohighlight">\(\varepsilon\)</span> が小さいとほとんど同じ列になる。統計学や計量経済学では、説明変数どうしが強く相関するこの状況を<strong>多重共線性</strong>と呼ぶ。このとき <span class="math notranslate nohighlight">\(A^TA\)</span> を作る正規方程式では条件数が二乗され、丸め誤差の影響が大きくなる。</p>
-<p>次の例では真の係数を既知としてデータを作り、正規方程式とQR分解で係数を復元する。</p>
-<section id="id7">
-<h3><span class="section-number">6.6.1. </span>QR分解を手で読む：直線近似の場合<a class="headerlink" href="#id7" title="Link to this heading">#</a></h3>
-<p>上の出力の <span class="math notranslate nohighlight">\(Q,R\)</span> を読み解いてみよう。符号は計算方法によって反転することがあるので、ここでは絶対値に注目する。<span class="math notranslate nohighlight">\(t=(0,1,2,3,4)^T\)</span>、<span class="math notranslate nohighlight">\(\bar{t}=2\)</span> である。</p>
-<ul class="simple">
-<li><p><strong><span class="math notranslate nohighlight">\(Q\)</span> の第1列</strong>は、1を並べた列を長さ1にした <span class="math notranslate nohighlight">\(\frac{1}{\sqrt5}(1,1,1,1,1)^T\)</span>（<span class="math notranslate nohighlight">\(\approx0.447\)</span>）である。</p></li>
-<li><p><strong><span class="math notranslate nohighlight">\(Q\)</span> の第2列</strong>は、<span class="math notranslate nohighlight">\(t\)</span> から第1列の方向の成分、つまり平均 <span class="math notranslate nohighlight">\(\bar{t}\)</span> を引いた <span class="math notranslate nohighlight">\(t-\bar{t}=(-2,-1,0,1,2)^T\)</span> を、長さ <span class="math notranslate nohighlight">\(\sqrt{10}\)</span> で割ったもの（<span class="math notranslate nohighlight">\(\approx(-0.632,-0.316,0,0.316,0.632)^T\)</span>）である。</p></li>
-<li><p><strong><span class="math notranslate nohighlight">\(R\)</span></strong> は <span class="math notranslate nohighlight">\(\begin{bmatrix}\sqrt5&amp;\sqrt5\,\bar t\\0&amp;\sqrt{10}\end{bmatrix}\approx\begin{bmatrix}2.236&amp;4.472\\0&amp;3.162\end{bmatrix}\)</span> となる。</p></li>
-</ul>
-<p>つまり、直線近似のQR分解は「定数の列」と「平均からのずれ（中心化した <span class="math notranslate nohighlight">\(t\)</span>）」という直交する2方向を作る操作である。<span class="math notranslate nohighlight">\(Rc=Q^Ty\)</span> の第2行は</p>
+<h3><span class="section-number">6.5.1. </span>QR分解を手で読む：直線近似の場合<a class="headerlink" href="#id6" title="Link to this heading">#</a></h3>
+<p>出力された <span class="math notranslate nohighlight">\(Q\)</span> の2列はどんな方向を表しているだろうか。第1列 <span class="math notranslate nohighlight">\(q_1\)</span> は、出力ではすべての成分が約 <span class="math notranslate nohighlight">\(-0.447\)</span> で、定数の列 <span class="math notranslate nohighlight">\(a_0\)</span> と逆向きの単位ベクトルである。第2列 <span class="math notranslate nohighlight">\(q_2\)</span> を作るには、まず <span class="math notranslate nohighlight">\(a_1=(0,1,2,3,4)^T\)</span> の各成分から平均 <span class="math notranslate nohighlight">\(\bar t=2\)</span> を引く。得られる <span class="math notranslate nohighlight">\((-2,-1,0,1,2)^T\)</span> は成分の和が0なので <span class="math notranslate nohighlight">\(a_0\)</span> と直交し、長さは <span class="math notranslate nohighlight">\(\sqrt{10}\)</span> である。したがって出力の2列は</p>
 <div class="math notranslate nohighlight">
 \[
-\sqrt{10}\,c_1=\frac{1}{\sqrt{10}}\sum_i(t_i-\bar t)y_i
-\quad\Longrightarrow\quad
-c_1=\frac{\sum_i(t_i-\bar t)(y_i-\bar y)}{\sum_i(t_i-\bar t)^2}
+q_1=-\frac{a_0}{\sqrt5},\qquad
+q_2=\frac{a_1-2a_0}{\sqrt{10}}.
 \]</div>
-<p>となる（<span class="math notranslate nohighlight">\(\sum_i(t_i-\bar t)=0\)</span> なので <span class="math notranslate nohighlight">\(y_i\)</span> を <span class="math notranslate nohighlight">\(y_i-\bar y\)</span> に置き換えてもよい）。これは統計学で学ぶ「傾き＝共分散／分散」の公式そのものである。第1行からは <span class="math notranslate nohighlight">\(c_0=\bar y-c_1\bar t\)</span> が得られる。本文の数値では <span class="math notranslate nohighlight">\(c_1=19.9/10=1.99\)</span>、<span class="math notranslate nohighlight">\(c_0=5.02-1.99\times2=1.04\)</span> となり、出力と一致する。</p>
-<p>このように、QR分解は「列を互いに直交する方向に整理し直してから係数を求める」手順である。一般の列の場合の作り方（Gram-Schmidt直交化など）は章末の発展的な話題で扱う。</p>
+<p>元の列をこの2方向で書き直すと、<span class="math notranslate nohighlight">\(a_0=-\sqrt5\,q_1\)</span>、<span class="math notranslate nohighlight">\(a_1=-2\sqrt5\,q_1+\sqrt{10}\,q_2\)</span> となる。この2つの式を列ごとに並べたのが、まさに <span class="math notranslate nohighlight">\(A=QR\)</span> である。</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\begin{bmatrix}a_0 &amp; a_1\end{bmatrix}
+=\begin{bmatrix}q_1 &amp; q_2\end{bmatrix}
+\begin{bmatrix}-\sqrt5 &amp; -2\sqrt5\\0 &amp; \sqrt{10}\end{bmatrix}.
+\end{split}\]</div>
+<p><span class="math notranslate nohighlight">\(R\)</span> の左下が0なのは、最初の列 <span class="math notranslate nohighlight">\(a_0\)</span> を表すのに <span class="math notranslate nohighlight">\(q_1\)</span> だけで足りるからである。<span class="math notranslate nohighlight">\(Q\)</span> のある列と <span class="math notranslate nohighlight">\(R\)</span> の対応する行の符号を同時に反転しても積は同じなので、計算法によって表示の符号は変わることがある。</p>
+<p>では、傾きはどの成分で決まるだろうか。<span class="math notranslate nohighlight">\(R\hat c=Q^Ty\)</span> の第2行には傾き <span class="math notranslate nohighlight">\(\hat c_1\)</span> だけが現れる。</p>
+<div class="math notranslate nohighlight">
+\[
+\sqrt{10}\,\hat c_1=q_2^Ty
+=\frac{1}{\sqrt{10}}\sum_i(t_i-\bar t)y_i.
+\]</div>
+<p>この例で <span class="math notranslate nohighlight">\(10=\sum_i(t_i-\bar t)^2\)</span> である。また、<span class="math notranslate nohighlight">\(\sum_i(t_i-\bar t)=0\)</span> なので、分子の <span class="math notranslate nohighlight">\(y_i\)</span> から観測値の平均 <span class="math notranslate nohighlight">\(\bar y\)</span> を引いても値は変わらない。こうして傾きは回帰分析で学ぶ「共分散／分散」の形になり、第1行から切片も求まる。</p>
+<div class="math notranslate nohighlight">
+\[
+\hat c_1=\frac{\sum_i(t_i-\bar t)(y_i-\bar y)}{\sum_i(t_i-\bar t)^2}
+=\frac{19.9}{10}=1.99,\qquad
+\hat c_0=\bar y-\hat c_1\bar t=5.02-1.99\times 2=1.04.
+\]</div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="n">t_centered</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">t</span><span class="w"> </span><span class="o">.-</span><span class="w"> </span><span class="n">mean</span><span class="p">(</span><span class="n">t</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;平均を引いたt = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">t_centered</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;Qの第2列×√10 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="o">.</span><span class="p">(</span><span class="n">Q</span><span class="p">[</span><span class="o">:</span><span class="p">,</span><span class="mi">2</span><span class="p">]</span><span class="w"> </span><span class="o">.*</span><span class="w"> </span><span class="n">sqrt</span><span class="p">(</span><span class="mi">10</span><span class="p">),</span><span class="w"> </span><span class="n">digits</span><span class="o">=</span><span class="mi">3</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"平均を引いたt = "</span><span class="p">,</span><span class="w"> </span><span class="n">t_centered</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"Qの第2列×√10 = "</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="o">.</span><span class="p">(</span><span class="n">Q</span><span class="p">[</span><span class="o">:</span><span class="p">,</span><span class="mi">2</span><span class="p">]</span><span class="w"> </span><span class="o">.*</span><span class="w"> </span><span class="n">sqrt</span><span class="p">(</span><span class="mi">10</span><span class="p">),</span><span class="w"> </span><span class="n">digits</span><span class="o">=</span><span class="mi">3</span><span class="p">))</span>
 <span class="n">slope</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">sum</span><span class="p">(</span><span class="n">t_centered</span><span class="w"> </span><span class="o">.*</span><span class="w"> </span><span class="p">(</span><span class="n">y</span><span class="w"> </span><span class="o">.-</span><span class="w"> </span><span class="n">mean</span><span class="p">(</span><span class="n">y</span><span class="p">)))</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="n">sum</span><span class="p">(</span><span class="n">t_centered</span><span class="o">.^</span><span class="mi">2</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;共分散／分散による傾き = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">slope</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;, 切片 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">mean</span><span class="p">(</span><span class="n">y</span><span class="p">)</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">slope</span><span class="o">*</span><span class="n">mean</span><span class="p">(</span><span class="n">t</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"共分散／分散による傾き = "</span><span class="p">,</span><span class="w"> </span><span class="n">slope</span><span class="p">,</span><span class="w"> </span><span class="s">", 切片 = "</span><span class="p">,</span><span class="w"> </span><span class="n">mean</span><span class="p">(</span><span class="n">y</span><span class="p">)</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">slope</span><span class="o">*</span><span class="n">mean</span><span class="p">(</span><span class="n">t</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -693,6 +635,12 @@ Qの第2列×√10 = [-2.0, -1.0, 0.0, 1.0, 2.0]
 </div>
 </div>
 </div>
+</section>
+</section>
+<section id="id7">
+<h2><span class="section-number">6.6. </span>QR分解が威力を発揮する場面<a class="headerlink" href="#id7" title="Link to this heading">#</a></h2>
+<p>直線近似の例では、<code class="docutils literal notranslate"><span class="pre">A</span> <span class="pre">\</span> <span class="pre">y</span></code> も正規方程式もQR分解も、小数第2位に丸めると同じ切片と傾きを返した。では、設計行列の列がよく似ているときはどうだろうか。</p>
+<p>次の例では、2つの説明変数 <span class="math notranslate nohighlight">\(t\)</span> と <span class="math notranslate nohighlight">\(t+\varepsilon t^2\)</span> を用いる。<span class="math notranslate nohighlight">\(\varepsilon\)</span> が小さいと、この2列はほとんど一致する。回帰分析では、説明変数の間にこのような強い線形関係がある状況を<strong>多重共線性</strong>と呼ぶ。ここでは真の係数からデータを作り、正規方程式とQR分解で求めた係数を真値と比べる。</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="n">ε</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">1.0e-6</span>
@@ -701,15 +649,15 @@ Qの第2列×√10 = [-2.0, -1.0, 0.0, 1.0, 2.0]
 <span class="n">c_true</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="mf">1.0</span><span class="p">,</span><span class="o">-</span><span class="mf">2.0</span><span class="p">,</span><span class="mf">3.0</span><span class="p">]</span>
 <span class="n">y_close</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">A_close</span><span class="o">*</span><span class="n">c_true</span>
 
-<span class="n">c_normal_close</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">A_close</span><span class="o">&#39;*</span><span class="n">A_close</span><span class="p">)</span><span class="w"> </span><span class="o">\</span><span class="w"> </span><span class="p">(</span><span class="n">A_close</span><span class="o">&#39;*</span><span class="n">y_close</span><span class="p">)</span>
+<span class="n">c_normal_close</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">A_close</span><span class="o">'*</span><span class="n">A_close</span><span class="p">)</span><span class="w"> </span><span class="o">\</span><span class="w"> </span><span class="p">(</span><span class="n">A_close</span><span class="o">'*</span><span class="n">y_close</span><span class="p">)</span>
 <span class="n">F_close</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">qr</span><span class="p">(</span><span class="n">A_close</span><span class="p">)</span>
 <span class="n">c_qr_close</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">F_close</span><span class="w"> </span><span class="o">\</span><span class="w"> </span><span class="n">y_close</span>
 
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;κ₂(A) = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">cond</span><span class="p">(</span><span class="n">A_close</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;正規方程式の係数誤差 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">c_normal_close</span><span class="o">-</span><span class="n">c_true</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;QR分解の係数誤差 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">c_qr_close</span><span class="o">-</span><span class="n">c_true</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;正規方程式の残差 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">A_close</span><span class="o">*</span><span class="n">c_normal_close</span><span class="o">-</span><span class="n">y_close</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;QR分解の残差 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">A_close</span><span class="o">*</span><span class="n">c_qr_close</span><span class="o">-</span><span class="n">y_close</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"κ₂(A) = "</span><span class="p">,</span><span class="w"> </span><span class="n">cond</span><span class="p">(</span><span class="n">A_close</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"正規方程式の係数誤差 = "</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">c_normal_close</span><span class="o">-</span><span class="n">c_true</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"QR分解の係数誤差 = "</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">c_qr_close</span><span class="o">-</span><span class="n">c_true</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"正規方程式の残差 = "</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">A_close</span><span class="o">*</span><span class="n">c_normal_close</span><span class="o">-</span><span class="n">y_close</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"QR分解の残差 = "</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">A_close</span><span class="o">*</span><span class="n">c_qr_close</span><span class="o">-</span><span class="n">y_close</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -731,7 +679,6 @@ QR分解の残差 = 2.937374022976103e-15
 <li><p><strong>数値的に安定な変換を重ねたい場合</strong>：直交行列は2ノルムを変えないため、計算途中で誤差を不必要に増幅しにくい。</p></li>
 </ul>
 </section>
-</section>
 <section id="id8">
 <h2><span class="section-number">6.7. </span>2次式へ拡張する<a class="headerlink" href="#id8" title="Link to this heading">#</a></h2>
 <p>直線の代わりに</p>
@@ -748,9 +695,9 @@ y\approx c_0+c_1t+c_2t^2
 <span class="n">c2</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">A2</span><span class="w"> </span><span class="o">\</span><span class="w"> </span><span class="n">y</span>
 <span class="n">r2</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">y</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">A2</span><span class="o">*</span><span class="n">c2</span>
 
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;2次式の係数 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="o">.</span><span class="p">(</span><span class="n">c2</span><span class="p">,</span><span class="w"> </span><span class="n">digits</span><span class="o">=</span><span class="mi">3</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;直線の残差ノルム = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">r</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;2次式の残差ノルム = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">r2</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"2次式の係数 = "</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="o">.</span><span class="p">(</span><span class="n">c2</span><span class="p">,</span><span class="w"> </span><span class="n">digits</span><span class="o">=</span><span class="mi">3</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"直線の残差ノルム = "</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">r</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"2次式の残差ノルム = "</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">r2</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -807,7 +754,7 @@ v_j^{(i)}&amp;=v_j^{(i-1)}-q_i r_{ij}
 
 <span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="mi">1</span><span class="o">:</span><span class="n">n</span>
 <span class="w">        </span><span class="n">R</span><span class="p">[</span><span class="n">i</span><span class="p">,</span><span class="w"> </span><span class="n">i</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">V</span><span class="p">[</span><span class="o">:</span><span class="p">,</span><span class="w"> </span><span class="n">i</span><span class="p">])</span>
-<span class="w">        </span><span class="n">R</span><span class="p">[</span><span class="n">i</span><span class="p">,</span><span class="w"> </span><span class="n">i</span><span class="p">]</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="n">eps</span><span class="p">(</span><span class="kt">Float64</span><span class="p">)</span><span class="o">*</span><span class="n">norm</span><span class="p">(</span><span class="n">A</span><span class="p">)</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="n">error</span><span class="p">(</span><span class="s">&quot;列が数値的に線形従属です&quot;</span><span class="p">)</span>
+<span class="w">        </span><span class="n">R</span><span class="p">[</span><span class="n">i</span><span class="p">,</span><span class="w"> </span><span class="n">i</span><span class="p">]</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="n">eps</span><span class="p">(</span><span class="kt">Float64</span><span class="p">)</span><span class="o">*</span><span class="n">norm</span><span class="p">(</span><span class="n">A</span><span class="p">)</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="n">error</span><span class="p">(</span><span class="s">"列が数値的に線形従属です"</span><span class="p">)</span>
 <span class="w">        </span><span class="n">Q</span><span class="p">[</span><span class="o">:</span><span class="p">,</span><span class="w"> </span><span class="n">i</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">V</span><span class="p">[</span><span class="o">:</span><span class="p">,</span><span class="w"> </span><span class="n">i</span><span class="p">]</span><span class="o">/</span><span class="n">R</span><span class="p">[</span><span class="n">i</span><span class="p">,</span><span class="w"> </span><span class="n">i</span><span class="p">]</span>
 
 <span class="w">        </span><span class="k">for</span><span class="w"> </span><span class="n">j</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="o">:</span><span class="n">n</span>
@@ -824,14 +771,14 @@ v_j^{(i)}&amp;=v_j^{(i-1)}-q_i r_{ij}
 <span class="w">              </span><span class="mf">1.0</span><span class="w"> </span><span class="mf">1.0</span><span class="w"> </span><span class="mf">1.0</span><span class="p">]</span>
 <span class="n">Q_mgs</span><span class="p">,</span><span class="w"> </span><span class="n">R_mgs</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">modified_gram_schmidt</span><span class="p">(</span><span class="n">A_advanced</span><span class="p">)</span>
 
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;||A-QR|| = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">A_advanced</span><span class="o">-</span><span class="n">Q_mgs</span><span class="o">*</span><span class="n">R_mgs</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;||Q&#39;Q-I|| = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">Q_mgs</span><span class="o">&#39;</span><span class="n">Q_mgs</span><span class="o">-</span><span class="n">I</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"||A-QR|| = "</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">A_advanced</span><span class="o">-</span><span class="n">Q_mgs</span><span class="o">*</span><span class="n">R_mgs</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"||Q'Q-I|| = "</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">Q_mgs</span><span class="o">'</span><span class="n">Q_mgs</span><span class="o">-</span><span class="n">I</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>||A-QR|| = 3.634636298076482e-17
-||Q&#39;Q-I|| = 5.274070310554007e-16
+||Q'Q-I|| = 5.274070310554007e-16
 </pre></div>
 </div>
 </div>
@@ -872,7 +819,16 @@ Hx=\alpha e_1
 \end{align}
 \]</div>
 <p>となる。<span class="math notranslate nohighlight">\(\alpha\)</span> の符号を <span class="math notranslate nohighlight">\(x_1\)</span> と反対にするのは、<span class="math notranslate nohighlight">\(v=x-\alpha e_1\)</span> の第1成分で近い数の差を避けるためである。</p>
-<p>この節では正方な <span class="math notranslate nohighlight">\(Q\)</span> と縦長な <span class="math notranslate nohighlight">\(R\)</span> を使う完全QR分解を構成する。本文の薄いQR分解は、必要な列・行だけを取り出したものである。</p>
+<p>Householder法では、<span class="math notranslate nohighlight">\(m\)</span> 行すべてに作用する直交行列を使う。ここで、本文の薄いQR分解 <span class="math notranslate nohighlight">\(A=QR\)</span> を<strong>完全QR分解</strong>と結びつけておこう。<span class="math notranslate nohighlight">\(Q\)</span> の列と合わせて <span class="math notranslate nohighlight">\(\mathbb R^m\)</span> の正規直交基底になるように、<span class="math notranslate nohighlight">\(m-n\)</span> 本の列を並べた行列 <span class="math notranslate nohighlight">\(Q_\perp\)</span> を補うと、</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}
+A=
+\underbrace{\begin{bmatrix}Q &amp; Q_\perp\end{bmatrix}}_{Q_{\rm full}\ (m\times m)}
+\underbrace{\begin{bmatrix}R\\0\end{bmatrix}}_{R_{\rm full}\ (m\times n)}
+=QR
+\end{split}\]</div>
+<p>となる。左の <span class="math notranslate nohighlight">\(Q_{\rm full}\)</span> は正方な直交行列であり、<span class="math notranslate nohighlight">\(R_{\rm full}\)</span> は上三角行列 <span class="math notranslate nohighlight">\(R\)</span> の下に <span class="math notranslate nohighlight">\(m-n\)</span> 行の零行を加えたものである。以下の手順とコードでは、この完全形の2つの行列を <span class="math notranslate nohighlight">\(Q,R\)</span> と書く。</p>
+<p>完全QR分解は列が線形従属な行列でも存在する。その場合、上側の <span class="math notranslate nohighlight">\(n\times n\)</span> の三角部分は特異になる。複素行列では、<span class="math notranslate nohighlight">\(Q\)</span> はユニタリ行列、すなわち共役転置 <span class="math notranslate nohighlight">\(Q^*\)</span> に対して <span class="math notranslate nohighlight">\(Q^*Q=I\)</span> を満たす正方行列になる。横長の行列では <span class="math notranslate nohighlight">\(A^*\)</span> のQR分解の共役転置をとると、下三角の因子が左に来るLQ分解を得る。</p>
 <p>QR分解では、まず第1列にHouseholder変換 <span class="math notranslate nohighlight">\(H_1\)</span> をかけて対角成分より下をすべて0にする。次に右下の小行列へ <span class="math notranslate nohighlight">\(H_2\)</span> を作用させ、同じ操作を繰り返す。</p>
 <div class="math notranslate nohighlight">
 \[\begin{split}
@@ -901,24 +857,24 @@ A&amp;=QR
 <span class="w">        </span><span class="n">u</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">v</span><span class="o">/</span><span class="n">norm</span><span class="p">(</span><span class="n">v</span><span class="p">)</span>
 
 <span class="w">        </span><span class="c"># R &lt;- H_k R, Q &lt;- Q H_k（H_kは対称）</span>
-<span class="w">        </span><span class="n">R</span><span class="p">[</span><span class="n">k</span><span class="o">:</span><span class="n">end</span><span class="p">,</span><span class="w"> </span><span class="n">k</span><span class="o">:</span><span class="n">end</span><span class="p">]</span><span class="w"> </span><span class="o">-=</span><span class="w"> </span><span class="mi">2</span><span class="n">u</span><span class="o">*</span><span class="p">(</span><span class="n">u</span><span class="o">&#39;*</span><span class="n">R</span><span class="p">[</span><span class="n">k</span><span class="o">:</span><span class="n">end</span><span class="p">,</span><span class="w"> </span><span class="n">k</span><span class="o">:</span><span class="n">end</span><span class="p">])</span>
-<span class="w">        </span><span class="n">Q</span><span class="p">[</span><span class="o">:</span><span class="p">,</span><span class="w"> </span><span class="n">k</span><span class="o">:</span><span class="n">end</span><span class="p">]</span><span class="w"> </span><span class="o">-=</span><span class="w"> </span><span class="mi">2</span><span class="p">(</span><span class="n">Q</span><span class="p">[</span><span class="o">:</span><span class="p">,</span><span class="w"> </span><span class="n">k</span><span class="o">:</span><span class="n">end</span><span class="p">]</span><span class="o">*</span><span class="n">u</span><span class="p">)</span><span class="o">*</span><span class="n">u</span><span class="o">&#39;</span>
+<span class="w">        </span><span class="n">R</span><span class="p">[</span><span class="n">k</span><span class="o">:</span><span class="n">end</span><span class="p">,</span><span class="w"> </span><span class="n">k</span><span class="o">:</span><span class="n">end</span><span class="p">]</span><span class="w"> </span><span class="o">-=</span><span class="w"> </span><span class="mi">2</span><span class="n">u</span><span class="o">*</span><span class="p">(</span><span class="n">u</span><span class="o">'*</span><span class="n">R</span><span class="p">[</span><span class="n">k</span><span class="o">:</span><span class="n">end</span><span class="p">,</span><span class="w"> </span><span class="n">k</span><span class="o">:</span><span class="n">end</span><span class="p">])</span>
+<span class="w">        </span><span class="n">Q</span><span class="p">[</span><span class="o">:</span><span class="p">,</span><span class="w"> </span><span class="n">k</span><span class="o">:</span><span class="n">end</span><span class="p">]</span><span class="w"> </span><span class="o">-=</span><span class="w"> </span><span class="mi">2</span><span class="p">(</span><span class="n">Q</span><span class="p">[</span><span class="o">:</span><span class="p">,</span><span class="w"> </span><span class="n">k</span><span class="o">:</span><span class="n">end</span><span class="p">]</span><span class="o">*</span><span class="n">u</span><span class="p">)</span><span class="o">*</span><span class="n">u</span><span class="o">'</span>
 <span class="w">    </span><span class="k">end</span>
 <span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">Q</span><span class="p">,</span><span class="w"> </span><span class="n">R</span>
 <span class="k">end</span>
 
 <span class="n">Q_h</span><span class="p">,</span><span class="w"> </span><span class="n">R_h</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">householder_qr</span><span class="p">(</span><span class="n">A_advanced</span><span class="p">)</span>
 
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;||A-QR|| = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">A_advanced</span><span class="o">-</span><span class="n">Q_h</span><span class="o">*</span><span class="n">R_h</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;||Q&#39;Q-I|| = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">Q_h</span><span class="o">&#39;</span><span class="n">Q_h</span><span class="o">-</span><span class="n">I</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;Rの対角線より下のnorm = &quot;</span><span class="p">,</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"||A-QR|| = "</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">A_advanced</span><span class="o">-</span><span class="n">Q_h</span><span class="o">*</span><span class="n">R_h</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"||Q'Q-I|| = "</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">Q_h</span><span class="o">'</span><span class="n">Q_h</span><span class="o">-</span><span class="n">I</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"Rの対角線より下のnorm = "</span><span class="p">,</span>
 <span class="w">        </span><span class="n">norm</span><span class="p">(</span><span class="n">tril</span><span class="p">(</span><span class="n">R_h</span><span class="p">[</span><span class="o">:</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="o">:</span><span class="n">size</span><span class="p">(</span><span class="n">A_advanced</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">)],</span><span class="w"> </span><span class="o">-</span><span class="mi">1</span><span class="p">)))</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>||A-QR|| = 3.880476486872571e-16
-||Q&#39;Q-I|| = 3.7467687820156277e-16
+||Q'Q-I|| = 3.7467687820156277e-16
 Rの対角線より下のnorm = 0.0
 </pre></div>
 </div>
@@ -963,8 +919,8 @@ G^TG=I,\qquad G\begin{bmatrix}a\\b\end{bmatrix}=\begin{bmatrix}r\\0\end{bmatrix}
 <span class="n">r_g</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">hypot</span><span class="p">(</span><span class="n">a_g</span><span class="p">,</span><span class="w"> </span><span class="n">b_g</span><span class="p">)</span>
 <span class="n">c_g</span><span class="p">,</span><span class="w"> </span><span class="n">s_g</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">a_g</span><span class="o">/</span><span class="n">r_g</span><span class="p">,</span><span class="w"> </span><span class="o">-</span><span class="n">b_g</span><span class="o">/</span><span class="n">r_g</span>
 <span class="n">G</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="n">c_g</span><span class="w"> </span><span class="o">-</span><span class="n">s_g</span><span class="p">;</span><span class="w"> </span><span class="n">s_g</span><span class="w"> </span><span class="n">c_g</span><span class="p">]</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;回転後 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">G</span><span class="o">*</span><span class="p">[</span><span class="n">a_g</span><span class="p">,</span><span class="n">b_g</span><span class="p">])</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;直交性の確認 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">G</span><span class="o">&#39;</span><span class="n">G</span><span class="o">-</span><span class="n">I</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"回転後 = "</span><span class="p">,</span><span class="w"> </span><span class="n">G</span><span class="o">*</span><span class="p">[</span><span class="n">a_g</span><span class="p">,</span><span class="n">b_g</span><span class="p">])</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"直交性の確認 = "</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">G</span><span class="o">'</span><span class="n">G</span><span class="o">-</span><span class="n">I</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -993,7 +949,7 @@ G^TG=I,\qquad G\begin{bmatrix}a\\b\end{bmatrix}=\begin{bmatrix}r\\0\end{bmatrix}
 <p class="admonition-title">演習</p>
 <ol class="arabic simple">
 <li><p><strong>行列の読み方</strong>：直線 <span class="math notranslate nohighlight">\(y=c_0+c_1t\)</span> の設計行列で、<span class="math notranslate nohighlight">\(t=2\)</span> の観測に対応する行を書け。1を並べた列を削除すると、どのような直線しか表せなくなるか。</p></li>
-<li><p><strong>残差と最適性</strong>：本文の出力では残差は0でなく、<span class="math notranslate nohighlight">\(A^Tr\)</span> はほぼ0である。この二つが両立する理由を、観測点と近似直線の関係から説明せよ。</p></li>
+<li><p><strong>残差と最適性</strong>：本文の出力では残差の長さが約 <span class="math notranslate nohighlight">\(0.327\)</span> でありながら、<span class="math notranslate nohighlight">\(A^Tr\)</span> の2成分はともにほぼ0である。この二つが両立する理由を、<span class="math notranslate nohighlight">\(y\)</span>、<span class="math notranslate nohighlight">\(A\hat c\)</span>、列空間の位置関係から説明せよ。</p></li>
 <li><p><strong>次数の選択</strong>：本文の直線と2次式の残差を比較せよ。「残差が小さい方が未知の観測にも必ずよい」と言えるか。既習の回帰の考え方も使い、確認したいことを一つ挙げよ。</p></li>
 <li><p><strong>QRと回帰の公式</strong>：データ <span class="math notranslate nohighlight">\(t=(1,2,3)^T\)</span>、<span class="math notranslate nohighlight">\(y=(2,3,7)^T\)</span> に直線を当てはめる。<span class="math notranslate nohighlight">\(t\)</span> の平均を引いたベクトルを作り、「共分散／分散」で傾きを手計算せよ。その値を <code class="docutils literal notranslate"><span class="pre">A</span> <span class="pre">\</span> <span class="pre">y</span></code> の結果と比べ、<span class="math notranslate nohighlight">\(Q\)</span> の第2列が中心化した <span class="math notranslate nohighlight">\(t\)</span> に比例していることを確かめよ。</p></li>
 <li><p><strong>探究：1点の影響</strong>：本文の5点のデータのうち1点だけを大きくずらす（例えば <span class="math notranslate nohighlight">\(y_5=9.1\)</span> を <span class="math notranslate nohighlight">\(15\)</span> にする）と、傾き・切片・残差はどう変わるか。まず変化の向きと大きさを予想して書き、次に計算で確かめよ。さらに、ずらす点を端（<span class="math notranslate nohighlight">\(t=4\)</span>）から中央（<span class="math notranslate nohighlight">\(t=2\)</span>）に変えると影響の大きさが変わる理由を、残差の二乗和という基準から説明せよ。実際のデータ分析でこの性質がどのような問題になり得るかも一つ挙げよ。</p></li>
@@ -1068,23 +1024,24 @@ G^TG=I,\qquad G\begin{bmatrix}a\\b\end{bmatrix}=\begin{bmatrix}r\\0\end{bmatrix}
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
-  <div class="sidebar-secondary-item">
-  <div class="page-toc tocsection onthispage">
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> 目次
   </div>
-  <nav class="bd-toc-nav page-toc">
-    <ul class="visible nav section-nav flex-column">
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id1">6.1. この章の目標</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id2">6.2. 直線をデータに当てはめる</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id3">6.3. 最小二乗解の幾何学</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id4">6.4. 正規方程式</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id5">6.5. QR分解で解く</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id6">6.6. QR分解が威力を発揮する場面</a><ul class="visible nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id7">6.6.1. QR分解を手で読む：直線近似の場合</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id5">6.5. QR分解で解く</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id6">6.5.1. QR分解を手で読む：直線近似の場合</a></li>
 </ul>
 </li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id7">6.6. QR分解が威力を発揮する場面</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id8">6.7. 2次式へ拡張する</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#clubsuit-qr">6.8. <span class="math notranslate nohighlight">\(\clubsuit\)</span> 発展的な話題：QR分解の構成</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#clubsuit-qr">6.8. <span class="math notranslate nohighlight">\(\clubsuit\)</span> 発展的な話題：QR分解の構成</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#gram-schmidt">6.8.1. Gram-Schmidt直交化</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#householder">6.8.2. Householder変換</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#givens-2">6.8.3. Givens回転：2行だけを動かす</a></li>
@@ -1130,8 +1087,8 @@ G^TG=I,\qquad G\begin{bmatrix}a\\b\end{bmatrix}=\begin{bmatrix}r\\0\end{bmatrix}
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
 
   <footer class="bd-footer">
   </footer>

@@ -27,34 +27,34 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=a3416100" />
-    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=8c577342" />
   
   <!-- So that users can add custom icons -->
-  <script src="../_static/scripts/fontawesome.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf" />
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
 
     <script src="../_static/documentation_options.js?v=1cf7f4d9"></script>
     <script src="../_static/doctools.js?v=9a2dae69"></script>
     <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../_static/copybutton.js?v=f281be69"></script>
-    <script src="../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
-    <script>let toggleHintShow = 'Click to show';</script>
-    <script>let toggleHintHide = 'Click to hide';</script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'クリックして表示';</script>
+    <script>let toggleHintHide = 'クリックして非表示';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="../_static/togglebutton.js?v=4a39c7ea"></script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
     <script src="../_static/translations.js?v=91613774"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script src="../_static/design-tabs.js?v=f930bc37"></script>
@@ -65,6 +65,7 @@
     <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'notebooks/Chap_Julia_LinearAlgebra';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="索引" href="../genindex.html" />
     <link rel="search" title="検索" href="../search.html" />
     <link rel="next" title="4. 誤差・条件数・計算量" href="Chap_NumericalAccuracyAndCost.html" />
@@ -72,20 +73,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="ja"/>
   <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
   </head>
-  
-  
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
-
+  <body data-default-mode="">
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">本文へスキップ</a></div>
+
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
     <i class="fa-solid fa-arrow-up"></i>トップに戻る</button>
-
+  
+  
+  
   
   <dialog id="pst-search-dialog">
     
@@ -111,7 +118,7 @@
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
     </header>
   
 
@@ -289,7 +296,7 @@
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
   title="全画面モード"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -313,7 +320,7 @@
 <button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="検索" aria-label="検索" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
 </button>
-<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
 </button>
 </div></div>
@@ -335,23 +342,23 @@
                 <h2> 目次 </h2>
             </div>
             <nav aria-label="Page">
-                <ul class="visible nav section-nav flex-column">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id1">3.1. この章の目標</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id2">3.2. コードを試す準備</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id3">3.3. 変数と計算式：まず1ステップを読む</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id3">3.3. 変数と計算式：まず1ステップを読む</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id4">3.3.1. 型は、どのような値かを表す</a></li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id5">3.4. 関数と繰り返し：入力を変えて同じ計算を使う</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id5">3.4. 関数と繰り返し：入力を変えて同じ計算を使う</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#for">3.4.1. forで更新を繰り返す</a></li>
 </ul>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id6">3.5. 複数の数をまとめる：ベクトルと配列</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id7">3.6. 行列の成分と形を確認する</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id7">3.6. 行列の成分と形を確認する</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id8">3.6.1. 行列をベクトルにかける</a></li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id9">3.7. 行列積と要素ごとの演算を区別する</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id9">3.7. 行列積と要素ごとの演算を区別する</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id10">3.7.1. ドットを付けて各要素に適用する</a></li>
 </ul>
 </li>
@@ -431,8 +438,8 @@ N_{\mathrm{next}}=N-h\lambda N
 <span class="n">h</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0.5</span>
 <span class="n">N</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">1.0</span>
 <span class="n">Nnext</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">N</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">h</span><span class="o">*</span><span class="n">lambda</span><span class="o">*</span><span class="n">N</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;現在の量 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">N</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;次の量 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">Nnext</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"現在の量 = "</span><span class="p">,</span><span class="w"> </span><span class="n">N</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"次の量 = "</span><span class="p">,</span><span class="w"> </span><span class="n">Nnext</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -452,12 +459,12 @@ N_{\mathrm{next}}=N-h\lambda N
 <div class="cell_input docutils container">
 <div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="n">count</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">3</span>
 <span class="n">value</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">3.0</span>
-<span class="n">label</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;decay&quot;</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;3の型 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">typeof</span><span class="p">(</span><span class="n">count</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;3.0の型 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">typeof</span><span class="p">(</span><span class="n">value</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;文字列の型 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">typeof</span><span class="p">(</span><span class="n">label</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;3/2 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="o">/</span><span class="mi">2</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;3^2 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="o">^</span><span class="mi">2</span><span class="p">)</span>
+<span class="n">label</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"decay"</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"3の型 = "</span><span class="p">,</span><span class="w"> </span><span class="n">typeof</span><span class="p">(</span><span class="n">count</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"3.0の型 = "</span><span class="p">,</span><span class="w"> </span><span class="n">typeof</span><span class="p">(</span><span class="n">value</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"文字列の型 = "</span><span class="p">,</span><span class="w"> </span><span class="n">typeof</span><span class="p">(</span><span class="n">label</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"3/2 = "</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="o">/</span><span class="mi">2</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"3^2 = "</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="o">^</span><span class="mi">2</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -483,8 +490,8 @@ N_{\mathrm{next}}=N-h\lambda N
 <span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">N</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">h</span><span class="o">*</span><span class="n">lambda</span><span class="o">*</span><span class="n">N</span>
 <span class="k">end</span>
 
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;1ステップ後 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">decay_step</span><span class="p">(</span><span class="mf">1.0</span><span class="p">,</span><span class="w"> </span><span class="mf">0.4</span><span class="p">,</span><span class="w"> </span><span class="mf">0.5</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;もう1ステップ後 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">decay_step</span><span class="p">(</span><span class="mf">0.8</span><span class="p">,</span><span class="w"> </span><span class="mf">0.4</span><span class="p">,</span><span class="w"> </span><span class="mf">0.5</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"1ステップ後 = "</span><span class="p">,</span><span class="w"> </span><span class="n">decay_step</span><span class="p">(</span><span class="mf">1.0</span><span class="p">,</span><span class="w"> </span><span class="mf">0.4</span><span class="p">,</span><span class="w"> </span><span class="mf">0.5</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"もう1ステップ後 = "</span><span class="p">,</span><span class="w"> </span><span class="n">decay_step</span><span class="p">(</span><span class="mf">0.8</span><span class="p">,</span><span class="w"> </span><span class="mf">0.4</span><span class="p">,</span><span class="w"> </span><span class="mf">0.5</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -504,10 +511,10 @@ N_{\mathrm{next}}=N-h\lambda N
 <div class="cell_input docutils container">
 <div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="k">function</span><span class="w"> </span><span class="n">euler_decay</span><span class="p">(</span><span class="n">lambda</span><span class="p">,</span><span class="w"> </span><span class="n">N0</span><span class="p">,</span><span class="w"> </span><span class="n">T</span><span class="p">,</span><span class="w"> </span><span class="n">n</span><span class="o">::</span><span class="kt">Integer</span><span class="p">)</span>
 <span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="n">n</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mi">0</span>
-<span class="w">        </span><span class="n">error</span><span class="p">(</span><span class="s">&quot;ステップ数nは正の整数にしてください&quot;</span><span class="p">)</span>
+<span class="w">        </span><span class="n">error</span><span class="p">(</span><span class="s">"ステップ数nは正の整数にしてください"</span><span class="p">)</span>
 <span class="w">    </span><span class="k">end</span>
 <span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="n">T</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mi">0</span>
-<span class="w">        </span><span class="n">error</span><span class="p">(</span><span class="s">&quot;最終時刻Tは正にしてください&quot;</span><span class="p">)</span>
+<span class="w">        </span><span class="n">error</span><span class="p">(</span><span class="s">"最終時刻Tは正にしてください"</span><span class="p">)</span>
 <span class="w">    </span><span class="k">end</span>
 <span class="w">    </span><span class="n">h</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">T</span><span class="o">/</span><span class="n">n</span>
 <span class="w">    </span><span class="n">N</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">N0</span>
@@ -519,7 +526,7 @@ N_{\mathrm{next}}=N-h\lambda N
 
 <span class="k">for</span><span class="w"> </span><span class="n">n</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="p">(</span><span class="mi">5</span><span class="p">,</span><span class="w"> </span><span class="mi">10</span><span class="p">,</span><span class="w"> </span><span class="mi">20</span><span class="p">)</span>
 <span class="w">    </span><span class="n">result</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">euler_decay</span><span class="p">(</span><span class="mf">0.4</span><span class="p">,</span><span class="w"> </span><span class="mf">1.0</span><span class="p">,</span><span class="w"> </span><span class="mf">5.0</span><span class="p">,</span><span class="w"> </span><span class="n">n</span><span class="p">)</span>
-<span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="s">&quot;n=&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">n</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;: N(T)=&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">result</span><span class="p">)</span>
+<span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="s">"n="</span><span class="p">,</span><span class="w"> </span><span class="n">n</span><span class="p">,</span><span class="w"> </span><span class="s">": N(T)="</span><span class="p">,</span><span class="w"> </span><span class="n">result</span><span class="p">)</span>
 <span class="k">end</span>
 </pre></div>
 </div>
@@ -574,11 +581,11 @@ n=20: N(T)=0.12157665459056928
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="n">x</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="mf">3.0</span><span class="p">,</span><span class="w"> </span><span class="mf">4.0</span><span class="p">]</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;x = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">x</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;成分数 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">length</span><span class="p">(</span><span class="n">x</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;第1成分 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">x</span><span class="p">[</span><span class="mi">1</span><span class="p">])</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;第2成分 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">x</span><span class="p">[</span><span class="mi">2</span><span class="p">])</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;成分の和 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">sum</span><span class="p">(</span><span class="n">x</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"x = "</span><span class="p">,</span><span class="w"> </span><span class="n">x</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"成分数 = "</span><span class="p">,</span><span class="w"> </span><span class="n">length</span><span class="p">(</span><span class="n">x</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"第1成分 = "</span><span class="p">,</span><span class="w"> </span><span class="n">x</span><span class="p">[</span><span class="mi">1</span><span class="p">])</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"第2成分 = "</span><span class="p">,</span><span class="w"> </span><span class="n">x</span><span class="p">[</span><span class="mi">2</span><span class="p">])</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"成分の和 = "</span><span class="p">,</span><span class="w"> </span><span class="n">sum</span><span class="p">(</span><span class="n">x</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -598,8 +605,8 @@ n=20: N(T)=0.12157665459056928
 <div class="cell_input docutils container">
 <div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="n">x_copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">copy</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
 <span class="n">x_copy</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">10.0</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;元の配列 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">x</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;変更したコピー = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">x_copy</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"元の配列 = "</span><span class="p">,</span><span class="w"> </span><span class="n">x</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"変更したコピー = "</span><span class="p">,</span><span class="w"> </span><span class="n">x_copy</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -624,13 +631,13 @@ n=20: N(T)=0.12157665459056928
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="n">A</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="mf">1.0</span><span class="w"> </span><span class="mf">2.0</span><span class="p">;</span><span class="w"> </span><span class="mf">0.0</span><span class="w"> </span><span class="mf">1.0</span><span class="p">]</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;A = &quot;</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"A = "</span><span class="p">)</span>
 <span class="n">display</span><span class="p">(</span><span class="n">A</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;Aの形 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">size</span><span class="p">(</span><span class="n">A</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;A[1,2] = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">A</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span><span class="mi">2</span><span class="p">])</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;Aの第1行 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">A</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span><span class="o">:</span><span class="p">])</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;Aの第2列 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">A</span><span class="p">[</span><span class="o">:</span><span class="p">,</span><span class="mi">2</span><span class="p">])</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;転置した行列 = &quot;</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"Aの形 = "</span><span class="p">,</span><span class="w"> </span><span class="n">size</span><span class="p">(</span><span class="n">A</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"A[1,2] = "</span><span class="p">,</span><span class="w"> </span><span class="n">A</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span><span class="mi">2</span><span class="p">])</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"Aの第1行 = "</span><span class="p">,</span><span class="w"> </span><span class="n">A</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span><span class="o">:</span><span class="p">])</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"Aの第2列 = "</span><span class="p">,</span><span class="w"> </span><span class="n">A</span><span class="p">[</span><span class="o">:</span><span class="p">,</span><span class="mi">2</span><span class="p">])</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"転置した行列 = "</span><span class="p">)</span>
 <span class="n">display</span><span class="p">(</span><span class="n">transpose</span><span class="p">(</span><span class="n">A</span><span class="p">))</span>
 </pre></div>
 </div>
@@ -668,13 +675,13 @@ Aの第2列 = [2.0, 1.0]
 <p>となる。青色は「行列の第1行 → 掛けて足す計算 → 第1出力」の対応を示す。第1出力は二つの入力を <span class="math notranslate nohighlight">\(1:2\)</span> の重みで足したもの、第2出力は第2入力をそのまま取り出したものである。行列は、このように複数の数を組み合わせて新しい数の組へ変換する働きを持つ。</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="n">println</span><span class="p">(</span><span class="s">&quot;A*x = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">A</span><span class="o">*</span><span class="n">x</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;第1成分を手順通りに計算 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">A</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span><span class="mi">1</span><span class="p">]</span><span class="o">*</span><span class="n">x</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">A</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span><span class="mi">2</span><span class="p">]</span><span class="o">*</span><span class="n">x</span><span class="p">[</span><span class="mi">2</span><span class="p">])</span>
+<div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="n">println</span><span class="p">(</span><span class="s">"A*x = "</span><span class="p">,</span><span class="w"> </span><span class="n">A</span><span class="o">*</span><span class="n">x</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"第1成分を手順通りに計算 = "</span><span class="p">,</span><span class="w"> </span><span class="n">A</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span><span class="mi">1</span><span class="p">]</span><span class="o">*</span><span class="n">x</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">A</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span><span class="mi">2</span><span class="p">]</span><span class="o">*</span><span class="n">x</span><span class="p">[</span><span class="mi">2</span><span class="p">])</span>
 
 <span class="n">A_rect</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="mf">1.0</span><span class="w"> </span><span class="mf">2.0</span><span class="w"> </span><span class="mf">0.0</span><span class="p">;</span><span class="w"> </span><span class="mf">0.0</span><span class="w"> </span><span class="mf">1.0</span><span class="w"> </span><span class="mf">1.0</span><span class="p">]</span>
 <span class="n">x_three</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="mf">3.0</span><span class="p">,</span><span class="w"> </span><span class="mf">4.0</span><span class="p">,</span><span class="w"> </span><span class="mf">5.0</span><span class="p">]</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;長方形の行列の形 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">size</span><span class="p">(</span><span class="n">A_rect</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;A_rect*x_three = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">A_rect</span><span class="o">*</span><span class="n">x_three</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"長方形の行列の形 = "</span><span class="p">,</span><span class="w"> </span><span class="n">size</span><span class="p">(</span><span class="n">A_rect</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"A_rect*x_three = "</span><span class="p">,</span><span class="w"> </span><span class="n">A_rect</span><span class="o">*</span><span class="n">x_three</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -715,9 +722,9 @@ A_rect*x_three = [11.0, 9.0]
 <div class="cell_input docutils container">
 <div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="n">B</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="mf">1.0</span><span class="w"> </span><span class="mf">2.0</span><span class="p">;</span><span class="w"> </span><span class="mf">3.0</span><span class="w"> </span><span class="mf">4.0</span><span class="p">]</span>
 <span class="n">C</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="mf">2.0</span><span class="w"> </span><span class="mf">0.0</span><span class="p">;</span><span class="w"> </span><span class="o">-</span><span class="mf">1.0</span><span class="w"> </span><span class="mf">1.0</span><span class="p">]</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;行列積 B*C = &quot;</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"行列積 B*C = "</span><span class="p">)</span>
 <span class="n">display</span><span class="p">(</span><span class="n">B</span><span class="o">*</span><span class="n">C</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;要素ごとの積 B.*C = &quot;</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"要素ごとの積 B.*C = "</span><span class="p">)</span>
 <span class="n">display</span><span class="p">(</span><span class="n">B</span><span class="w"> </span><span class="o">.*</span><span class="w"> </span><span class="n">C</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -741,12 +748,12 @@ A_rect*x_three = [11.0, 9.0]
 <p>例えば、複数の時刻で減衰の解析解 <span class="math notranslate nohighlight">\(e^{-0.4t}\)</span> を計算してみよう。<code class="docutils literal notranslate"><span class="pre">times</span></code> に時刻を並べ、各時刻へ同じ式を適用する。</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="n">println</span><span class="p">(</span><span class="s">&quot;各成分の二乗 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">x</span><span class="w"> </span><span class="o">.^</span><span class="w"> </span><span class="mi">2</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;各成分を2倍して1を足す = &quot;</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="o">.*</span><span class="w"> </span><span class="n">x</span><span class="w"> </span><span class="o">.+</span><span class="w"> </span><span class="mi">1</span><span class="p">)</span>
+<div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="n">println</span><span class="p">(</span><span class="s">"各成分の二乗 = "</span><span class="p">,</span><span class="w"> </span><span class="n">x</span><span class="w"> </span><span class="o">.^</span><span class="w"> </span><span class="mi">2</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"各成分を2倍して1を足す = "</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="o">.*</span><span class="w"> </span><span class="n">x</span><span class="w"> </span><span class="o">.+</span><span class="w"> </span><span class="mi">1</span><span class="p">)</span>
 <span class="n">times</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="mf">0.0</span><span class="p">,</span><span class="w"> </span><span class="mf">1.0</span><span class="p">,</span><span class="w"> </span><span class="mf">2.0</span><span class="p">]</span>
 <span class="n">exact_values</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">exp</span><span class="o">.</span><span class="p">(</span><span class="o">-</span><span class="mf">0.4</span><span class="w"> </span><span class="o">.*</span><span class="w"> </span><span class="n">times</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;時刻 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">times</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;解析解 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">exact_values</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"時刻 = "</span><span class="p">,</span><span class="w"> </span><span class="n">times</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"解析解 = "</span><span class="p">,</span><span class="w"> </span><span class="n">exact_values</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -784,10 +791,10 @@ A_rect*x_three = [11.0, 9.0]
 
 <span class="n">x</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="mf">3.0</span><span class="p">,</span><span class="w"> </span><span class="mf">4.0</span><span class="p">]</span>
 <span class="n">y</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="o">-</span><span class="mf">4.0</span><span class="p">,</span><span class="w"> </span><span class="mf">3.0</span><span class="p">]</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;内積 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">dot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="n">y</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;成分数 length(x) = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">length</span><span class="p">(</span><span class="n">x</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;長さ norm(x) = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">x</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;三平方の定理で計算 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">sqrt</span><span class="p">(</span><span class="n">x</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">^</span><span class="mi">2</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">x</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="o">^</span><span class="mi">2</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"内積 = "</span><span class="p">,</span><span class="w"> </span><span class="n">dot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="n">y</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"成分数 length(x) = "</span><span class="p">,</span><span class="w"> </span><span class="n">length</span><span class="p">(</span><span class="n">x</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"長さ norm(x) = "</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">x</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"三平方の定理で計算 = "</span><span class="p">,</span><span class="w"> </span><span class="n">sqrt</span><span class="p">(</span><span class="n">x</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">^</span><span class="mi">2</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">x</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="o">^</span><span class="mi">2</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -806,8 +813,8 @@ A_rect*x_three = [11.0, 9.0]
 <div class="cell_input docutils container">
 <div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="n">x_near</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="mf">3.1</span><span class="p">,</span><span class="w"> </span><span class="mf">3.9</span><span class="p">]</span>
 <span class="n">error_vector</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">x_near</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">x</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;成分ごとの差 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">error_vector</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;差の大きさ = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">error_vector</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"成分ごとの差 = "</span><span class="p">,</span><span class="w"> </span><span class="n">error_vector</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"差の大きさ = "</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">error_vector</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -846,10 +853,10 @@ x_1+3x_2&amp;=5.
 <span class="n">b</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="mf">5.0</span><span class="p">,</span><span class="w"> </span><span class="mf">5.0</span><span class="p">]</span>
 <span class="n">xhat</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">A_system</span><span class="w"> </span><span class="o">\</span><span class="w"> </span><span class="n">b</span>
 <span class="n">residual</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">b</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">A_system</span><span class="o">*</span><span class="n">xhat</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;解 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">xhat</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;左辺に代入した値 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">A_system</span><span class="o">*</span><span class="n">xhat</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;残差ベクトル = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">residual</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;残差の大きさ = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">residual</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"解 = "</span><span class="p">,</span><span class="w"> </span><span class="n">xhat</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"左辺に代入した値 = "</span><span class="p">,</span><span class="w"> </span><span class="n">A_system</span><span class="o">*</span><span class="n">xhat</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"残差ベクトル = "</span><span class="p">,</span><span class="w"> </span><span class="n">residual</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"残差の大きさ = "</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">residual</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -873,9 +880,9 @@ x_1+3x_2&amp;=5.
 <div class="cell_input docutils container">
 <div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="n">x_trial</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="mf">2.1</span><span class="p">,</span><span class="w"> </span><span class="mf">0.9</span><span class="p">]</span>
 <span class="n">trial_residual</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">b</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">A_system</span><span class="o">*</span><span class="n">x_trial</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;候補を左辺に代入 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">A_system</span><span class="o">*</span><span class="n">x_trial</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;候補の残差 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">trial_residual</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;候補の残差の大きさ = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">trial_residual</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"候補を左辺に代入 = "</span><span class="p">,</span><span class="w"> </span><span class="n">A_system</span><span class="o">*</span><span class="n">x_trial</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"候補の残差 = "</span><span class="p">,</span><span class="w"> </span><span class="n">trial_residual</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"候補の残差の大きさ = "</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">trial_residual</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -958,7 +965,7 @@ x_1+3x_2&amp;=5.
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="k">function</span><span class="w"> </span><span class="n">halve_until</span><span class="p">(</span><span class="n">x</span><span class="p">;</span><span class="w"> </span><span class="n">tol</span><span class="o">=</span><span class="mf">0.1</span><span class="p">)</span>
-<span class="w">    </span><span class="n">x</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="n">error</span><span class="p">(</span><span class="s">&quot;正の値を入力してください&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">x</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="n">error</span><span class="p">(</span><span class="s">"正の値を入力してください"</span><span class="p">)</span>
 <span class="w">    </span><span class="n">history</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kt">Float64</span><span class="p">[]</span><span class="w">          </span><span class="c"># 空の配列を用意する</span>
 <span class="w">    </span><span class="k">while</span><span class="w"> </span><span class="n">x</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="n">tol</span>
 <span class="w">        </span><span class="n">push!</span><span class="p">(</span><span class="n">history</span><span class="p">,</span><span class="w"> </span><span class="n">x</span><span class="p">)</span><span class="w">        </span><span class="c"># 更新前の値を記録する</span>
@@ -968,14 +975,14 @@ x_1+3x_2&amp;=5.
 <span class="k">end</span>
 
 <span class="n">result</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">halve_until</span><span class="p">(</span><span class="mf">1.0</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;最終値 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">result</span><span class="o">.</span><span class="n">value</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;, 回数 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">result</span><span class="o">.</span><span class="n">steps</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;途中の値 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">result</span><span class="o">.</span><span class="n">history</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;tol=0.01 の回数 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">halve_until</span><span class="p">(</span><span class="mf">1.0</span><span class="p">;</span><span class="w"> </span><span class="n">tol</span><span class="o">=</span><span class="mf">0.01</span><span class="p">)</span><span class="o">.</span><span class="n">steps</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"最終値 = "</span><span class="p">,</span><span class="w"> </span><span class="n">result</span><span class="o">.</span><span class="n">value</span><span class="p">,</span><span class="w"> </span><span class="s">", 回数 = "</span><span class="p">,</span><span class="w"> </span><span class="n">result</span><span class="o">.</span><span class="n">steps</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"途中の値 = "</span><span class="p">,</span><span class="w"> </span><span class="n">result</span><span class="o">.</span><span class="n">history</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"tol=0.01 の回数 = "</span><span class="p">,</span><span class="w"> </span><span class="n">halve_until</span><span class="p">(</span><span class="mf">1.0</span><span class="p">;</span><span class="w"> </span><span class="n">tol</span><span class="o">=</span><span class="mf">0.01</span><span class="p">)</span><span class="o">.</span><span class="n">steps</span><span class="p">)</span>
 
 <span class="n">square</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">x</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">x</span><span class="o">^</span><span class="mi">2</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;無名関数 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">square</span><span class="p">(</span><span class="mf">3.0</span><span class="p">),</span><span class="w"> </span><span class="s">&quot;, 各成分へ適用 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">square</span><span class="o">.</span><span class="p">([</span><span class="mf">1.0</span><span class="p">,</span><span class="w"> </span><span class="mf">2.0</span><span class="p">,</span><span class="w"> </span><span class="mf">3.0</span><span class="p">]))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;条件演算子 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">result</span><span class="o">.</span><span class="n">steps</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">3</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="s">&quot;4回以上&quot;</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="s">&quot;3回以下&quot;</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;0.1 + 0.2 ≈ 0.3 ? &quot;</span><span class="p">,</span><span class="w"> </span><span class="mf">0.1</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mf">0.2</span><span class="w"> </span><span class="o">≈</span><span class="w"> </span><span class="mf">0.3</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"無名関数 = "</span><span class="p">,</span><span class="w"> </span><span class="n">square</span><span class="p">(</span><span class="mf">3.0</span><span class="p">),</span><span class="w"> </span><span class="s">", 各成分へ適用 = "</span><span class="p">,</span><span class="w"> </span><span class="n">square</span><span class="o">.</span><span class="p">([</span><span class="mf">1.0</span><span class="p">,</span><span class="w"> </span><span class="mf">2.0</span><span class="p">,</span><span class="w"> </span><span class="mf">3.0</span><span class="p">]))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"条件演算子 = "</span><span class="p">,</span><span class="w"> </span><span class="n">result</span><span class="o">.</span><span class="n">steps</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">3</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="s">"4回以上"</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="s">"3回以下"</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"0.1 + 0.2 ≈ 0.3 ? "</span><span class="p">,</span><span class="w"> </span><span class="mf">0.1</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mf">0.2</span><span class="w"> </span><span class="o">≈</span><span class="w"> </span><span class="mf">0.3</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1189,28 +1196,29 @@ tol=0.01 の回数 = 7
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
-  <div class="sidebar-secondary-item">
-  <div class="page-toc tocsection onthispage">
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> 目次
   </div>
-  <nav class="bd-toc-nav page-toc">
-    <ul class="visible nav section-nav flex-column">
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id1">3.1. この章の目標</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id2">3.2. コードを試す準備</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id3">3.3. 変数と計算式：まず1ステップを読む</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id3">3.3. 変数と計算式：まず1ステップを読む</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id4">3.3.1. 型は、どのような値かを表す</a></li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id5">3.4. 関数と繰り返し：入力を変えて同じ計算を使う</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id5">3.4. 関数と繰り返し：入力を変えて同じ計算を使う</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#for">3.4.1. forで更新を繰り返す</a></li>
 </ul>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id6">3.5. 複数の数をまとめる：ベクトルと配列</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id7">3.6. 行列の成分と形を確認する</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id7">3.6. 行列の成分と形を確認する</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id8">3.6.1. 行列をベクトルにかける</a></li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id9">3.7. 行列積と要素ごとの演算を区別する</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id9">3.7. 行列積と要素ごとの演算を区別する</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id10">3.7.1. ドットを付けて各要素に適用する</a></li>
 </ul>
 </li>
@@ -1260,8 +1268,8 @@ tol=0.01 の回数 = 7
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
 
   <footer class="bd-footer">
   </footer>

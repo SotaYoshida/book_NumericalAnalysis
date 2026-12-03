@@ -27,34 +27,34 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=a3416100" />
-    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=8c577342" />
   
   <!-- So that users can add custom icons -->
-  <script src="../_static/scripts/fontawesome.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf" />
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
 
     <script src="../_static/documentation_options.js?v=1cf7f4d9"></script>
     <script src="../_static/doctools.js?v=9a2dae69"></script>
     <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../_static/copybutton.js?v=f281be69"></script>
-    <script src="../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
-    <script>let toggleHintShow = 'Click to show';</script>
-    <script>let toggleHintHide = 'Click to hide';</script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'クリックして表示';</script>
+    <script>let toggleHintHide = 'クリックして非表示';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="../_static/togglebutton.js?v=4a39c7ea"></script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
     <script src="../_static/translations.js?v=91613774"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script src="../_static/design-tabs.js?v=f930bc37"></script>
@@ -65,6 +65,7 @@
     <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'notebooks/Chap_EigenvalueProblems';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="索引" href="../genindex.html" />
     <link rel="search" title="検索" href="../search.html" />
     <link rel="next" title="12. 特異値分解と低ランク近似" href="Chap_SVDLowRankApproximation.html" />
@@ -72,20 +73,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="ja"/>
   <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
   </head>
-  
-  
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
-
+  <body data-default-mode="">
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">本文へスキップ</a></div>
+
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
     <i class="fa-solid fa-arrow-up"></i>トップに戻る</button>
-
+  
+  
+  
   
   <dialog id="pst-search-dialog">
     
@@ -111,7 +118,7 @@
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
     </header>
   
 
@@ -289,7 +296,7 @@
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
   title="全画面モード"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -313,7 +320,7 @@
 <button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="検索" aria-label="検索" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
 </button>
-<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
 </button>
 </div></div>
@@ -335,9 +342,9 @@
                 <h2> 目次 </h2>
             </div>
             <nav aria-label="Page">
-                <ul class="visible nav section-nav flex-column">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id2">11.1. この章の目標</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id3">11.2. 固有値と固有ベクトルを小さな例で確認する</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id3">11.2. 固有値と固有ベクトルを小さな例で確認する</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id4">11.2.1. 対角でない行列の固有値を手で求める</a></li>
 </ul>
 </li>
@@ -423,9 +430,9 @@ A=V\Lambda V^{-1}
 <div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="k">using</span><span class="w"> </span><span class="n">LinearAlgebra</span><span class="p">,</span><span class="w"> </span><span class="n">SparseArrays</span><span class="p">,</span><span class="w"> </span><span class="n">Random</span>
 <span class="n">A_demo</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Diagonal</span><span class="p">([</span><span class="mf">4.0</span><span class="p">,</span><span class="mf">2.0</span><span class="p">])</span>
 <span class="n">E_demo</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">eigen</span><span class="p">(</span><span class="n">A_demo</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;固有値 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">E_demo</span><span class="o">.</span><span class="n">values</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;固有ベクトル（列） = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">E_demo</span><span class="o">.</span><span class="n">vectors</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;分解残差 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">A_demo</span><span class="o">*</span><span class="n">E_demo</span><span class="o">.</span><span class="n">vectors</span><span class="o">-</span><span class="n">E_demo</span><span class="o">.</span><span class="n">vectors</span><span class="o">*</span><span class="n">Diagonal</span><span class="p">(</span><span class="n">E_demo</span><span class="o">.</span><span class="n">values</span><span class="p">)))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"固有値 = "</span><span class="p">,</span><span class="w"> </span><span class="n">E_demo</span><span class="o">.</span><span class="n">values</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"固有ベクトル（列） = "</span><span class="p">,</span><span class="w"> </span><span class="n">E_demo</span><span class="o">.</span><span class="n">vectors</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"分解残差 = "</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">A_demo</span><span class="o">*</span><span class="n">E_demo</span><span class="o">.</span><span class="n">vectors</span><span class="o">-</span><span class="n">E_demo</span><span class="o">.</span><span class="n">vectors</span><span class="o">*</span><span class="n">Diagonal</span><span class="p">(</span><span class="n">E_demo</span><span class="o">.</span><span class="n">values</span><span class="p">)))</span>
 </pre></div>
 </div>
 </div>
@@ -456,10 +463,10 @@ A=\begin{bmatrix}2&amp;1\\1&amp;2\end{bmatrix},\qquad
 <div class="cell_input docutils container">
 <div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="n">A_sym</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="mf">2.0</span><span class="w"> </span><span class="mf">1.0</span><span class="p">;</span><span class="w"> </span><span class="mf">1.0</span><span class="w"> </span><span class="mf">2.0</span><span class="p">]</span>
 <span class="n">E_sym</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">eigen</span><span class="p">(</span><span class="n">Symmetric</span><span class="p">(</span><span class="n">A_sym</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;固有値 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">E_sym</span><span class="o">.</span><span class="n">values</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;固有ベクトル（列） = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="o">.</span><span class="p">(</span><span class="n">E_sym</span><span class="o">.</span><span class="n">vectors</span><span class="p">,</span><span class="w"> </span><span class="n">digits</span><span class="o">=</span><span class="mi">4</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"固有値 = "</span><span class="p">,</span><span class="w"> </span><span class="n">E_sym</span><span class="o">.</span><span class="n">values</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"固有ベクトル（列） = "</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="o">.</span><span class="p">(</span><span class="n">E_sym</span><span class="o">.</span><span class="n">vectors</span><span class="p">,</span><span class="w"> </span><span class="n">digits</span><span class="o">=</span><span class="mi">4</span><span class="p">))</span>
 <span class="k">for</span><span class="w"> </span><span class="n">v</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="p">([</span><span class="mf">1.0</span><span class="p">,</span><span class="w"> </span><span class="mf">1.0</span><span class="p">],</span><span class="w"> </span><span class="p">[</span><span class="mf">1.0</span><span class="p">,</span><span class="w"> </span><span class="o">-</span><span class="mf">1.0</span><span class="p">],</span><span class="w"> </span><span class="p">[</span><span class="mf">1.0</span><span class="p">,</span><span class="w"> </span><span class="mf">0.0</span><span class="p">])</span>
-<span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="s">&quot;v = </span><span class="si">$v</span><span class="s"> → A*v = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">A_sym</span><span class="o">*</span><span class="n">v</span><span class="p">)</span>
+<span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="s">"v = </span><span class="si">$v</span><span class="s"> → A*v = "</span><span class="p">,</span><span class="w"> </span><span class="n">A_sym</span><span class="o">*</span><span class="n">v</span><span class="p">)</span>
 <span class="k">end</span>
 </pre></div>
 </div>
@@ -525,16 +532,16 @@ r=Aq-\theta q
 \]</div>
 <p>のように尺度化した残差を用いる（分母が0の場合は絶対残差を見る）。以下のコードでは計算が容易な <code class="docutils literal notranslate"><span class="pre">opnorm(A,</span> <span class="pre">Inf)</span></code> を尺度に使うため、この2ノルムの式と数値は必ずしも同じではない。真の固有値や固有ベクトルを知らなくても計算できるため、残差は反復法の停止判定の中心となる。</p>
 <div class="cell tag_hide-input tag_understanding-plot docutils container">
-<details class="hide above-input">
+<details class="admonition hide above-input">
 <summary aria-label="Toggle hidden content">
-<span class="collapsed">Show code cell source</span>
-<span class="expanded">Hide code cell source</span>
+<p class="collapsed admonition-title">Show code cell source</p>
+<p class="expanded admonition-title">Hide code cell source</p>
 </summary>
 <div class="cell_input docutils container">
 <div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="k">using</span><span class="w"> </span><span class="n">CairoMakie</span>
-<span class="n">CairoMakie</span><span class="o">.</span><span class="n">activate!</span><span class="p">(</span><span class="n">type</span><span class="o">=</span><span class="s">&quot;svg&quot;</span><span class="p">)</span>
+<span class="n">CairoMakie</span><span class="o">.</span><span class="n">activate!</span><span class="p">(</span><span class="n">type</span><span class="o">=</span><span class="s">"svg"</span><span class="p">)</span>
 <span class="n">set_theme!</span><span class="p">(</span><span class="n">Theme</span><span class="p">(</span><span class="n">fontsize</span><span class="o">=</span><span class="mi">16</span><span class="p">,</span><span class="w"> </span><span class="n">linewidth</span><span class="o">=</span><span class="mf">2.5</span><span class="p">))</span>
-<span class="n">figure_dir</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">isdir</span><span class="p">(</span><span class="s">&quot;pic&quot;</span><span class="p">)</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="s">&quot;pic&quot;</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">joinpath</span><span class="p">(</span><span class="s">&quot;..&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;pic&quot;</span><span class="p">)</span>
+<span class="n">figure_dir</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">isdir</span><span class="p">(</span><span class="s">"pic"</span><span class="p">)</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="s">"pic"</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">joinpath</span><span class="p">(</span><span class="s">".."</span><span class="p">,</span><span class="w"> </span><span class="s">"pic"</span><span class="p">)</span>
 
 <span class="n">A_rayleigh</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Diagonal</span><span class="p">([</span><span class="mf">4.0</span><span class="p">,</span><span class="mf">2.0</span><span class="p">])</span>
 <span class="n">eigenvalues_rayleigh</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">sort</span><span class="p">(</span><span class="n">eigvals</span><span class="p">(</span><span class="n">A_rayleigh</span><span class="p">))</span>
@@ -544,15 +551,15 @@ r=Aq-\theta q
 
 <span class="n">fig_rayleigh</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Figure</span><span class="p">(</span><span class="n">size</span><span class="o">=</span><span class="p">(</span><span class="mi">850</span><span class="p">,</span><span class="w"> </span><span class="mi">470</span><span class="p">))</span>
 <span class="n">ax_rayleigh</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Axis</span><span class="p">(</span><span class="n">fig_rayleigh</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">];</span>
-<span class="w">    </span><span class="n">xlabel</span><span class="o">=</span><span class="s">&quot;direction angle / pi&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">ylabel</span><span class="o">=</span><span class="s">&quot;Rayleigh quotient&quot;</span><span class="p">,</span>
-<span class="w">    </span><span class="n">title</span><span class="o">=</span><span class="s">&quot;Rayleigh quotient over all directions&quot;</span><span class="p">)</span>
-<span class="n">lines!</span><span class="p">(</span><span class="n">ax_rayleigh</span><span class="p">,</span><span class="w"> </span><span class="n">angles</span><span class="o">./</span><span class="nb">π</span><span class="p">,</span><span class="w"> </span><span class="n">quotients</span><span class="p">;</span><span class="w"> </span><span class="n">color</span><span class="o">=</span><span class="ss">:dodgerblue</span><span class="p">,</span><span class="w"> </span><span class="n">label</span><span class="o">=</span><span class="s">&quot;ρ(q)&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">xlabel</span><span class="o">=</span><span class="s">"direction angle / pi"</span><span class="p">,</span><span class="w"> </span><span class="n">ylabel</span><span class="o">=</span><span class="s">"Rayleigh quotient"</span><span class="p">,</span>
+<span class="w">    </span><span class="n">title</span><span class="o">=</span><span class="s">"Rayleigh quotient over all directions"</span><span class="p">)</span>
+<span class="n">lines!</span><span class="p">(</span><span class="n">ax_rayleigh</span><span class="p">,</span><span class="w"> </span><span class="n">angles</span><span class="o">./</span><span class="nb">π</span><span class="p">,</span><span class="w"> </span><span class="n">quotients</span><span class="p">;</span><span class="w"> </span><span class="n">color</span><span class="o">=</span><span class="ss">:dodgerblue</span><span class="p">,</span><span class="w"> </span><span class="n">label</span><span class="o">=</span><span class="s">"ρ(q)"</span><span class="p">)</span>
 <span class="n">hlines!</span><span class="p">(</span><span class="n">ax_rayleigh</span><span class="p">,</span><span class="w"> </span><span class="p">[</span><span class="n">eigenvalues_rayleigh</span><span class="p">[</span><span class="mi">1</span><span class="p">]];</span>
-<span class="w">    </span><span class="n">color</span><span class="o">=</span><span class="ss">:seagreen</span><span class="p">,</span><span class="w"> </span><span class="n">linestyle</span><span class="o">=</span><span class="ss">:dash</span><span class="p">,</span><span class="w"> </span><span class="n">label</span><span class="o">=</span><span class="s">&quot;λmin&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">color</span><span class="o">=</span><span class="ss">:seagreen</span><span class="p">,</span><span class="w"> </span><span class="n">linestyle</span><span class="o">=</span><span class="ss">:dash</span><span class="p">,</span><span class="w"> </span><span class="n">label</span><span class="o">=</span><span class="s">"λmin"</span><span class="p">)</span>
 <span class="n">hlines!</span><span class="p">(</span><span class="n">ax_rayleigh</span><span class="p">,</span><span class="w"> </span><span class="p">[</span><span class="n">eigenvalues_rayleigh</span><span class="p">[</span><span class="mi">2</span><span class="p">]];</span>
-<span class="w">    </span><span class="n">color</span><span class="o">=</span><span class="ss">:tomato</span><span class="p">,</span><span class="w"> </span><span class="n">linestyle</span><span class="o">=</span><span class="ss">:dash</span><span class="p">,</span><span class="w"> </span><span class="n">label</span><span class="o">=</span><span class="s">&quot;λmax&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">color</span><span class="o">=</span><span class="ss">:tomato</span><span class="p">,</span><span class="w"> </span><span class="n">linestyle</span><span class="o">=</span><span class="ss">:dash</span><span class="p">,</span><span class="w"> </span><span class="n">label</span><span class="o">=</span><span class="s">"λmax"</span><span class="p">)</span>
 <span class="n">axislegend</span><span class="p">(</span><span class="n">ax_rayleigh</span><span class="p">;</span><span class="w"> </span><span class="n">position</span><span class="o">=</span><span class="ss">:rt</span><span class="p">)</span>
-<span class="n">save</span><span class="p">(</span><span class="n">joinpath</span><span class="p">(</span><span class="n">figure_dir</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;eigen_rayleigh_quotient.svg&quot;</span><span class="p">),</span><span class="w"> </span><span class="n">fig_rayleigh</span><span class="p">)</span>
+<span class="n">save</span><span class="p">(</span><span class="n">joinpath</span><span class="p">(</span><span class="n">figure_dir</span><span class="p">,</span><span class="w"> </span><span class="s">"eigen_rayleigh_quotient.svg"</span><span class="p">),</span><span class="w"> </span><span class="n">fig_rayleigh</span><span class="p">)</span>
 <span class="n">fig_rayleigh</span>
 </pre></div>
 </div>
@@ -560,7 +567,8 @@ r=Aq-\theta q
 </details>
 </div>
 <figure class="align-default" id="fig-eigen-rayleigh">
-<a class="reference internal image-reference" href="../_images/eigen_rayleigh_quotient.svg"><img alt="単位ベクトルの方向に対するRayleigh商と最小・最大固有値" src="../_images/eigen_rayleigh_quotient.svg" style="width: 85%;" /></a>
+<a class="reference internal image-reference" href="../_images/eigen_rayleigh_quotient.svg"><img alt="単位ベクトルの方向に対するRayleigh商と最小・最大固有値" src="../_images/eigen_rayleigh_quotient.svg" style="width: 85%;" />
+</a>
 <figcaption>
 <p><span class="caption-number">図 11.1 </span><span class="caption-text">単位ベクトル <span class="math notranslate nohighlight">\(q=[\cos\theta,\sin\theta]^T\)</span> の方向を変えたときのRayleigh商。極小値と極大値が対称行列の最小・最大固有値になる。</span><a class="headerlink" href="#fig-eigen-rayleigh" title="Link to this image">#</a></p>
 </figcaption>
@@ -604,14 +612,14 @@ q_k=\frac{z_k}{\|z_k\|_2},\qquad
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="k">function</span><span class="w"> </span><span class="n">power_iteration</span><span class="p">(</span><span class="n">A</span><span class="p">;</span><span class="w"> </span><span class="n">x0</span><span class="o">=</span><span class="n">ones</span><span class="p">(</span><span class="n">size</span><span class="p">(</span><span class="n">A</span><span class="p">,</span><span class="mi">1</span><span class="p">)),</span><span class="w"> </span><span class="n">tol</span><span class="o">=</span><span class="mf">1e-10</span><span class="p">,</span><span class="w"> </span><span class="n">maxiter</span><span class="o">=</span><span class="mi">10_000</span><span class="p">)</span>
-<span class="w">    </span><span class="n">norm</span><span class="p">(</span><span class="n">x0</span><span class="p">)</span><span class="o">&gt;</span><span class="mi">0</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">maxiter</span><span class="o">&gt;</span><span class="mi">0</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="n">error</span><span class="p">(</span><span class="s">&quot;非零の初期値と正の反復上限が必要です&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">norm</span><span class="p">(</span><span class="n">x0</span><span class="p">)</span><span class="o">&gt;</span><span class="mi">0</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">maxiter</span><span class="o">&gt;</span><span class="mi">0</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="n">error</span><span class="p">(</span><span class="s">"非零の初期値と正の反復上限が必要です"</span><span class="p">)</span>
 <span class="w">    </span><span class="n">q</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">normalize</span><span class="p">(</span><span class="n">float</span><span class="o">.</span><span class="p">(</span><span class="n">x0</span><span class="p">))</span>
 <span class="w">    </span><span class="n">scale</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">opnorm</span><span class="p">(</span><span class="n">A</span><span class="p">,</span><span class="w"> </span><span class="nb">Inf</span><span class="p">)</span>
 <span class="w">    </span><span class="n">history</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kt">NamedTuple</span><span class="p">[]</span>
 
 <span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="n">k</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="mi">1</span><span class="o">:</span><span class="n">maxiter</span>
 <span class="w">        </span><span class="n">z</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">A</span><span class="o">*</span><span class="n">q</span>
-<span class="w">        </span><span class="n">norm</span><span class="p">(</span><span class="n">z</span><span class="p">)</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="n">error</span><span class="p">(</span><span class="s">&quot;A*qが零ベクトルになりました&quot;</span><span class="p">)</span>
+<span class="w">        </span><span class="n">norm</span><span class="p">(</span><span class="n">z</span><span class="p">)</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="n">error</span><span class="p">(</span><span class="s">"A*qが零ベクトルになりました"</span><span class="p">)</span>
 <span class="w">        </span><span class="n">q</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">z</span><span class="o">/</span><span class="n">norm</span><span class="p">(</span><span class="n">z</span><span class="p">)</span>
 <span class="w">        </span><span class="n">θ</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">dot</span><span class="p">(</span><span class="n">q</span><span class="p">,</span><span class="w"> </span><span class="n">A</span><span class="o">*</span><span class="n">q</span><span class="p">)</span>
 <span class="w">        </span><span class="n">residual</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">A</span><span class="o">*</span><span class="n">q</span><span class="o">-</span><span class="n">θ</span><span class="o">*</span><span class="n">q</span><span class="p">)</span>
@@ -627,9 +635,9 @@ q_k=\frac{z_k}{\|z_k\|_2},\qquad
 
 
 <span class="n">result_demo</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">power_iteration</span><span class="p">(</span><span class="n">A_demo</span><span class="p">;</span><span class="w"> </span><span class="n">x0</span><span class="o">=</span><span class="p">[</span><span class="mf">1.0</span><span class="p">,</span><span class="mf">1.0</span><span class="p">])</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;べき乗法の固有値 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">result_demo</span><span class="o">.</span><span class="n">value</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;正規化した固有ベクトル = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">result_demo</span><span class="o">.</span><span class="n">vector</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;尺度化残差 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">result_demo</span><span class="o">.</span><span class="n">history</span><span class="p">[</span><span class="k">end</span><span class="p">]</span><span class="o">.</span><span class="n">relative_residual</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"べき乗法の固有値 = "</span><span class="p">,</span><span class="w"> </span><span class="n">result_demo</span><span class="o">.</span><span class="n">value</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"正規化した固有ベクトル = "</span><span class="p">,</span><span class="w"> </span><span class="n">result_demo</span><span class="o">.</span><span class="n">vector</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"尺度化残差 = "</span><span class="p">,</span><span class="w"> </span><span class="n">result_demo</span><span class="o">.</span><span class="n">history</span><span class="p">[</span><span class="k">end</span><span class="p">]</span><span class="o">.</span><span class="n">relative_residual</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -642,27 +650,27 @@ q_k=\frac{z_k}{\|z_k\|_2},\qquad
 </div>
 </div>
 <div class="cell tag_hide-input tag_understanding-plot docutils container">
-<details class="hide above-input">
+<details class="admonition hide above-input">
 <summary aria-label="Toggle hidden content">
-<span class="collapsed">Show code cell source</span>
-<span class="expanded">Hide code cell source</span>
+<p class="collapsed admonition-title">Show code cell source</p>
+<p class="expanded admonition-title">Hide code cell source</p>
 </summary>
 <div class="cell_input docutils container">
 <div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="n">fig_power</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Figure</span><span class="p">(</span><span class="n">size</span><span class="o">=</span><span class="p">(</span><span class="mi">850</span><span class="p">,</span><span class="w"> </span><span class="mi">470</span><span class="p">))</span>
-<span class="n">ax_power</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Axis</span><span class="p">(</span><span class="n">fig_power</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">];</span><span class="w"> </span><span class="n">xlabel</span><span class="o">=</span><span class="s">&quot;iteration&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">ylabel</span><span class="o">=</span><span class="s">&quot;scaled residual&quot;</span><span class="p">,</span>
-<span class="w">    </span><span class="n">xscale</span><span class="o">=</span><span class="n">log10</span><span class="p">,</span><span class="w"> </span><span class="n">yscale</span><span class="o">=</span><span class="n">log10</span><span class="p">,</span><span class="w"> </span><span class="n">title</span><span class="o">=</span><span class="s">&quot;Power iteration and spectral separation&quot;</span><span class="p">)</span>
+<span class="n">ax_power</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Axis</span><span class="p">(</span><span class="n">fig_power</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">];</span><span class="w"> </span><span class="n">xlabel</span><span class="o">=</span><span class="s">"iteration"</span><span class="p">,</span><span class="w"> </span><span class="n">ylabel</span><span class="o">=</span><span class="s">"scaled residual"</span><span class="p">,</span>
+<span class="w">    </span><span class="n">xscale</span><span class="o">=</span><span class="n">log10</span><span class="p">,</span><span class="w"> </span><span class="n">yscale</span><span class="o">=</span><span class="n">log10</span><span class="p">,</span><span class="w"> </span><span class="n">title</span><span class="o">=</span><span class="s">"Power iteration and spectral separation"</span><span class="p">)</span>
 <span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="n">ratio</span><span class="p">,</span><span class="w"> </span><span class="n">color</span><span class="p">)</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="n">zip</span><span class="p">((</span><span class="mf">0.2</span><span class="p">,</span><span class="w"> </span><span class="mf">0.8</span><span class="p">,</span><span class="w"> </span><span class="mf">0.98</span><span class="p">),</span><span class="w"> </span><span class="p">(</span><span class="ss">:seagreen</span><span class="p">,</span><span class="w"> </span><span class="ss">:orange</span><span class="p">,</span><span class="w"> </span><span class="ss">:tomato</span><span class="p">))</span>
 <span class="w">    </span><span class="n">A_ratio</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Diagonal</span><span class="p">([</span><span class="mf">1.0</span><span class="p">,</span><span class="w"> </span><span class="n">ratio</span><span class="p">])</span>
 <span class="w">    </span><span class="n">result</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">power_iteration</span><span class="p">(</span><span class="n">A_ratio</span><span class="p">;</span><span class="w"> </span><span class="n">x0</span><span class="o">=</span><span class="p">[</span><span class="mf">1.0</span><span class="p">,</span><span class="w"> </span><span class="mf">1.0</span><span class="p">],</span><span class="w"> </span><span class="n">tol</span><span class="o">=</span><span class="mf">1e-14</span><span class="p">,</span><span class="w"> </span><span class="n">maxiter</span><span class="o">=</span><span class="mi">1000</span><span class="p">)</span>
 <span class="w">    </span><span class="n">iterations</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="n">row</span><span class="o">.</span><span class="n">iteration</span><span class="w"> </span><span class="k">for</span><span class="w"> </span><span class="n">row</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="n">result</span><span class="o">.</span><span class="n">history</span><span class="p">]</span>
 <span class="w">    </span><span class="n">residuals</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="n">max</span><span class="p">(</span><span class="n">row</span><span class="o">.</span><span class="n">relative_residual</span><span class="p">,</span><span class="w"> </span><span class="n">eps</span><span class="p">())</span><span class="w"> </span><span class="k">for</span><span class="w"> </span><span class="n">row</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="n">result</span><span class="o">.</span><span class="n">history</span><span class="p">]</span>
 <span class="w">    </span><span class="n">lines!</span><span class="p">(</span><span class="n">ax_power</span><span class="p">,</span><span class="w"> </span><span class="n">iterations</span><span class="p">,</span><span class="w"> </span><span class="n">residuals</span><span class="p">;</span><span class="w"> </span><span class="n">color</span><span class="o">=</span><span class="n">color</span><span class="p">,</span>
-<span class="w">        </span><span class="n">label</span><span class="o">=</span><span class="s">&quot;|λ₂/λ₁| = </span><span class="si">$ratio</span><span class="s">&quot;</span><span class="p">)</span>
+<span class="w">        </span><span class="n">label</span><span class="o">=</span><span class="s">"|λ₂/λ₁| = </span><span class="si">$ratio</span><span class="s">"</span><span class="p">)</span>
 <span class="w">    </span><span class="n">scatter!</span><span class="p">(</span><span class="n">ax_power</span><span class="p">,</span><span class="w"> </span><span class="n">iterations</span><span class="p">,</span><span class="w"> </span><span class="n">residuals</span><span class="p">;</span><span class="w"> </span><span class="n">color</span><span class="o">=</span><span class="n">color</span><span class="p">,</span><span class="w"> </span><span class="n">markersize</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span>
 <span class="k">end</span>
 <span class="n">ylims!</span><span class="p">(</span><span class="n">ax_power</span><span class="p">,</span><span class="w"> </span><span class="mf">1e-14</span><span class="p">,</span><span class="w"> </span><span class="mf">1.0</span><span class="p">)</span>
 <span class="n">axislegend</span><span class="p">(</span><span class="n">ax_power</span><span class="p">;</span><span class="w"> </span><span class="n">position</span><span class="o">=</span><span class="ss">:rt</span><span class="p">)</span>
-<span class="n">save</span><span class="p">(</span><span class="n">joinpath</span><span class="p">(</span><span class="n">figure_dir</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;eigen_power_convergence.svg&quot;</span><span class="p">),</span><span class="w"> </span><span class="n">fig_power</span><span class="p">)</span>
+<span class="n">save</span><span class="p">(</span><span class="n">joinpath</span><span class="p">(</span><span class="n">figure_dir</span><span class="p">,</span><span class="w"> </span><span class="s">"eigen_power_convergence.svg"</span><span class="p">),</span><span class="w"> </span><span class="n">fig_power</span><span class="p">)</span>
 <span class="n">fig_power</span>
 </pre></div>
 </div>
@@ -670,7 +678,8 @@ q_k=\frac{z_k}{\|z_k\|_2},\qquad
 </details>
 </div>
 <figure class="align-default" id="fig-eigen-power-convergence">
-<a class="reference internal image-reference" href="../_images/eigen_power_convergence.svg"><img alt="固有値比の異なる行列に対するべき乗法の残差履歴" src="../_images/eigen_power_convergence.svg" style="width: 85%;" /></a>
+<a class="reference internal image-reference" href="../_images/eigen_power_convergence.svg"><img alt="固有値比の異なる行列に対するべき乗法の残差履歴" src="../_images/eigen_power_convergence.svg" style="width: 85%;" />
+</a>
 <figcaption>
 <p><span class="caption-number">図 11.2 </span><span class="caption-text">べき乗法の尺度化残差。<span class="math notranslate nohighlight">\(|\lambda_2/\lambda_1|\)</span> が1に近いほど、支配固有ベクトル以外の成分が減りにくく、収束が遅くなる。</span><a class="headerlink" href="#fig-eigen-power-convergence" title="Link to this image">#</a></p>
 </figcaption>
@@ -725,12 +734,12 @@ q_k=\frac{y_k}{\|y_k\|_2}
 
 <span class="n">A_shift</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Diagonal</span><span class="p">([</span><span class="mf">1.0</span><span class="p">,</span><span class="mf">3.0</span><span class="p">,</span><span class="mf">5.0</span><span class="p">])</span>
 <span class="n">exact_shift_values</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">eigvals</span><span class="p">(</span><span class="n">A_shift</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;真の固有値 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">exact_shift_values</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"真の固有値 = "</span><span class="p">,</span><span class="w"> </span><span class="n">exact_shift_values</span><span class="p">)</span>
 <span class="k">for</span><span class="w"> </span><span class="n">σ</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="p">(</span><span class="mf">1.1</span><span class="p">,</span><span class="w"> </span><span class="mf">2.8</span><span class="p">,</span><span class="w"> </span><span class="mf">4.9</span><span class="p">)</span>
 <span class="w">    </span><span class="n">result</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">inverse_iteration</span><span class="p">(</span><span class="n">A_shift</span><span class="p">,</span><span class="w"> </span><span class="n">σ</span><span class="p">)</span>
-<span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="s">&quot;シフト=</span><span class="si">$σ</span><span class="s"> -&gt; 固有値≈</span><span class="si">$</span><span class="p">(</span><span class="n">round</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">value</span><span class="p">,</span><span class="n">digits</span><span class="o">=</span><span class="mi">10</span><span class="p">))</span><span class="s">, &quot;</span><span class="w"> </span><span class="o">*</span>
-<span class="w">            </span><span class="s">&quot;反復=</span><span class="si">$</span><span class="p">(</span><span class="n">length</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">history</span><span class="p">))</span><span class="s">, &quot;</span><span class="w"> </span><span class="o">*</span>
-<span class="w">            </span><span class="s">&quot;残差=</span><span class="si">$</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">history</span><span class="p">[</span><span class="k">end</span><span class="p">]</span><span class="o">.</span><span class="n">relative_residual</span><span class="p">)</span><span class="s">&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="s">"シフト=</span><span class="si">$σ</span><span class="s"> -&gt; 固有値≈</span><span class="si">$</span><span class="p">(</span><span class="n">round</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">value</span><span class="p">,</span><span class="n">digits</span><span class="o">=</span><span class="mi">10</span><span class="p">))</span><span class="s">, "</span><span class="w"> </span><span class="o">*</span>
+<span class="w">            </span><span class="s">"反復=</span><span class="si">$</span><span class="p">(</span><span class="n">length</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">history</span><span class="p">))</span><span class="s">, "</span><span class="w"> </span><span class="o">*</span>
+<span class="w">            </span><span class="s">"残差=</span><span class="si">$</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">history</span><span class="p">[</span><span class="k">end</span><span class="p">]</span><span class="o">.</span><span class="n">relative_residual</span><span class="p">)</span><span class="s">"</span><span class="p">)</span>
 <span class="k">end</span>
 </pre></div>
 </div>
@@ -760,7 +769,7 @@ s_{k+1}=Ps_k
 <span class="n">P_switch</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="mf">0.80</span><span class="w"> </span><span class="mf">0.10</span><span class="w"> </span><span class="mf">0.15</span><span class="p">;</span>
 <span class="w">            </span><span class="mf">0.15</span><span class="w"> </span><span class="mf">0.75</span><span class="w"> </span><span class="mf">0.15</span><span class="p">;</span>
 <span class="w">            </span><span class="mf">0.05</span><span class="w"> </span><span class="mf">0.15</span><span class="w"> </span><span class="mf">0.70</span><span class="p">]</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;各列の和 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">sum</span><span class="p">(</span><span class="n">P_switch</span><span class="p">,</span><span class="w"> </span><span class="n">dims</span><span class="o">=</span><span class="mi">1</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"各列の和 = "</span><span class="p">,</span><span class="w"> </span><span class="n">sum</span><span class="p">(</span><span class="n">P_switch</span><span class="p">,</span><span class="w"> </span><span class="n">dims</span><span class="o">=</span><span class="mi">1</span><span class="p">))</span>
 
 <span class="k">function</span><span class="w"> </span><span class="n">evolve_share</span><span class="p">(</span><span class="n">P</span><span class="p">,</span><span class="w"> </span><span class="n">s0</span><span class="p">,</span><span class="w"> </span><span class="n">nmonths</span><span class="p">;</span><span class="w"> </span><span class="n">report</span><span class="o">=</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">5</span><span class="p">,</span><span class="w"> </span><span class="mi">10</span><span class="p">,</span><span class="w"> </span><span class="mi">20</span><span class="p">,</span><span class="w"> </span><span class="mi">40</span><span class="p">))</span>
 <span class="w">    </span><span class="n">s</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">copy</span><span class="p">(</span><span class="n">s0</span><span class="p">)</span>
@@ -768,8 +777,8 @@ s_{k+1}=Ps_k
 <span class="w">        </span><span class="n">s_new</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">P</span><span class="o">*</span><span class="n">s</span><span class="w">                       </span><span class="c"># 1か月後のシェア（べき乗法の1反復）</span>
 <span class="w">        </span><span class="n">change</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">s_new</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">s</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">)</span>
 <span class="w">        </span><span class="n">s</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">s_new</span>
-<span class="w">        </span><span class="n">month</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="n">report</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">println</span><span class="p">(</span><span class="s">&quot;月 </span><span class="si">$month</span><span class="s">: シェア = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="o">.</span><span class="p">(</span><span class="n">s</span><span class="p">,</span><span class="w"> </span><span class="n">digits</span><span class="o">=</span><span class="mi">4</span><span class="p">),</span>
-<span class="w">                                   </span><span class="s">&quot;, 前月からの変化 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="p">(</span><span class="n">change</span><span class="p">,</span><span class="w"> </span><span class="n">sigdigits</span><span class="o">=</span><span class="mi">3</span><span class="p">))</span>
+<span class="w">        </span><span class="n">month</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="n">report</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">println</span><span class="p">(</span><span class="s">"月 </span><span class="si">$month</span><span class="s">: シェア = "</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="o">.</span><span class="p">(</span><span class="n">s</span><span class="p">,</span><span class="w"> </span><span class="n">digits</span><span class="o">=</span><span class="mi">4</span><span class="p">),</span>
+<span class="w">                                   </span><span class="s">", 前月からの変化 = "</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="p">(</span><span class="n">change</span><span class="p">,</span><span class="w"> </span><span class="n">sigdigits</span><span class="o">=</span><span class="mi">3</span><span class="p">))</span>
 <span class="w">    </span><span class="k">end</span>
 <span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">s</span>
 <span class="k">end</span>
@@ -779,9 +788,9 @@ s_{k+1}=Ps_k
 <span class="n">k</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">argmin</span><span class="p">(</span><span class="n">abs</span><span class="o">.</span><span class="p">(</span><span class="n">E_switch</span><span class="o">.</span><span class="n">values</span><span class="w"> </span><span class="o">.-</span><span class="w"> </span><span class="mi">1</span><span class="p">))</span>
 <span class="n">stationary</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">real</span><span class="o">.</span><span class="p">(</span><span class="n">E_switch</span><span class="o">.</span><span class="n">vectors</span><span class="p">[</span><span class="o">:</span><span class="p">,</span><span class="w"> </span><span class="n">k</span><span class="p">])</span>
 <span class="n">stationary</span><span class="w"> </span><span class="o">./=</span><span class="w"> </span><span class="n">sum</span><span class="p">(</span><span class="n">stationary</span><span class="p">)</span><span class="w">            </span><span class="c"># 合計1に規格化する</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;固有値 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="o">.</span><span class="p">(</span><span class="n">real</span><span class="o">.</span><span class="p">(</span><span class="n">E_switch</span><span class="o">.</span><span class="n">values</span><span class="p">),</span><span class="w"> </span><span class="n">digits</span><span class="o">=</span><span class="mi">4</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;固有値1の固有ベクトル（合計1） = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="o">.</span><span class="p">(</span><span class="n">stationary</span><span class="p">,</span><span class="w"> </span><span class="n">digits</span><span class="o">=</span><span class="mi">4</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;残差 ||P s - s|| = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">P_switch</span><span class="o">*</span><span class="n">stationary</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">stationary</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"固有値 = "</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="o">.</span><span class="p">(</span><span class="n">real</span><span class="o">.</span><span class="p">(</span><span class="n">E_switch</span><span class="o">.</span><span class="n">values</span><span class="p">),</span><span class="w"> </span><span class="n">digits</span><span class="o">=</span><span class="mi">4</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"固有値1の固有ベクトル（合計1） = "</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="o">.</span><span class="p">(</span><span class="n">stationary</span><span class="p">,</span><span class="w"> </span><span class="n">digits</span><span class="o">=</span><span class="mi">4</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"残差 ||P s - s|| = "</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">P_switch</span><span class="o">*</span><span class="n">stationary</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">stationary</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -888,7 +897,7 @@ AQ_m=Q_mH_m+h_{m+1,m}q_{m+1}e_m^T
 <span class="w">        </span><span class="n">z</span><span class="w"> </span><span class="o">-=</span><span class="w"> </span><span class="n">α</span><span class="p">[</span><span class="n">j</span><span class="p">]</span><span class="o">*</span><span class="n">q</span>
 
 <span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="n">reorthogonalize</span>
-<span class="w">            </span><span class="n">z</span><span class="w"> </span><span class="o">-=</span><span class="w"> </span><span class="n">Q</span><span class="p">[</span><span class="o">:</span><span class="p">,</span><span class="mi">1</span><span class="o">:</span><span class="n">j</span><span class="p">]</span><span class="o">*</span><span class="p">(</span><span class="n">Q</span><span class="p">[</span><span class="o">:</span><span class="p">,</span><span class="mi">1</span><span class="o">:</span><span class="n">j</span><span class="p">]</span><span class="o">&#39;*</span><span class="n">z</span><span class="p">)</span>
+<span class="w">            </span><span class="n">z</span><span class="w"> </span><span class="o">-=</span><span class="w"> </span><span class="n">Q</span><span class="p">[</span><span class="o">:</span><span class="p">,</span><span class="mi">1</span><span class="o">:</span><span class="n">j</span><span class="p">]</span><span class="o">*</span><span class="p">(</span><span class="n">Q</span><span class="p">[</span><span class="o">:</span><span class="p">,</span><span class="mi">1</span><span class="o">:</span><span class="n">j</span><span class="p">]</span><span class="o">'*</span><span class="n">z</span><span class="p">)</span>
 <span class="w">        </span><span class="k">end</span>
 
 <span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="n">j</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">m</span>
@@ -923,26 +932,26 @@ AQ_m=Q_mH_m+h_{m+1,m}q_{m+1}e_m^T
 </div>
 </div>
 <div class="cell tag_hide-input tag_understanding-plot docutils container">
-<details class="hide above-input">
+<details class="admonition hide above-input">
 <summary aria-label="Toggle hidden content">
-<span class="collapsed">Show code cell source</span>
-<span class="expanded">Hide code cell source</span>
+<p class="collapsed admonition-title">Show code cell source</p>
+<p class="expanded admonition-title">Hide code cell source</p>
 </summary>
 <div class="cell_input docutils container">
 <div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="n">fig_lanczos</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Figure</span><span class="p">(</span><span class="n">size</span><span class="o">=</span><span class="p">(</span><span class="mi">850</span><span class="p">,</span><span class="w"> </span><span class="mi">470</span><span class="p">))</span>
-<span class="n">ax_lanczos</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Axis</span><span class="p">(</span><span class="n">fig_lanczos</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">];</span><span class="w"> </span><span class="n">xlabel</span><span class="o">=</span><span class="s">&quot;Krylov dimension m&quot;</span><span class="p">,</span>
-<span class="w">    </span><span class="n">ylabel</span><span class="o">=</span><span class="s">&quot;error / residual&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">yscale</span><span class="o">=</span><span class="n">log10</span><span class="p">,</span>
-<span class="w">    </span><span class="n">title</span><span class="o">=</span><span class="s">&quot;Lanczos Ritz-pair convergence&quot;</span><span class="p">)</span>
+<span class="n">ax_lanczos</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Axis</span><span class="p">(</span><span class="n">fig_lanczos</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">];</span><span class="w"> </span><span class="n">xlabel</span><span class="o">=</span><span class="s">"Krylov dimension m"</span><span class="p">,</span>
+<span class="w">    </span><span class="n">ylabel</span><span class="o">=</span><span class="s">"error / residual"</span><span class="p">,</span><span class="w"> </span><span class="n">yscale</span><span class="o">=</span><span class="n">log10</span><span class="p">,</span>
+<span class="w">    </span><span class="n">title</span><span class="o">=</span><span class="s">"Lanczos Ritz-pair convergence"</span><span class="p">)</span>
 <span class="n">lines!</span><span class="p">(</span><span class="n">ax_lanczos</span><span class="p">,</span><span class="w"> </span><span class="n">dimensions</span><span class="p">,</span><span class="w"> </span><span class="n">max</span><span class="o">.</span><span class="p">(</span><span class="n">value_errors</span><span class="p">,</span><span class="w"> </span><span class="n">eps</span><span class="p">());</span>
-<span class="w">    </span><span class="n">color</span><span class="o">=</span><span class="ss">:dodgerblue</span><span class="p">,</span><span class="w"> </span><span class="n">label</span><span class="o">=</span><span class="s">&quot;Ritz value error&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">color</span><span class="o">=</span><span class="ss">:dodgerblue</span><span class="p">,</span><span class="w"> </span><span class="n">label</span><span class="o">=</span><span class="s">"Ritz value error"</span><span class="p">)</span>
 <span class="n">scatter!</span><span class="p">(</span><span class="n">ax_lanczos</span><span class="p">,</span><span class="w"> </span><span class="n">dimensions</span><span class="p">,</span><span class="w"> </span><span class="n">max</span><span class="o">.</span><span class="p">(</span><span class="n">value_errors</span><span class="p">,</span><span class="w"> </span><span class="n">eps</span><span class="p">());</span>
 <span class="w">    </span><span class="n">color</span><span class="o">=</span><span class="ss">:dodgerblue</span><span class="p">,</span><span class="w"> </span><span class="n">markersize</span><span class="o">=</span><span class="mi">6</span><span class="p">)</span>
 <span class="n">lines!</span><span class="p">(</span><span class="n">ax_lanczos</span><span class="p">,</span><span class="w"> </span><span class="n">dimensions</span><span class="p">,</span><span class="w"> </span><span class="n">max</span><span class="o">.</span><span class="p">(</span><span class="n">residuals</span><span class="p">,</span><span class="w"> </span><span class="n">eps</span><span class="p">());</span>
-<span class="w">    </span><span class="n">color</span><span class="o">=</span><span class="ss">:tomato</span><span class="p">,</span><span class="w"> </span><span class="n">label</span><span class="o">=</span><span class="s">&quot;Ritz residual&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">color</span><span class="o">=</span><span class="ss">:tomato</span><span class="p">,</span><span class="w"> </span><span class="n">label</span><span class="o">=</span><span class="s">"Ritz residual"</span><span class="p">)</span>
 <span class="n">scatter!</span><span class="p">(</span><span class="n">ax_lanczos</span><span class="p">,</span><span class="w"> </span><span class="n">dimensions</span><span class="p">,</span><span class="w"> </span><span class="n">max</span><span class="o">.</span><span class="p">(</span><span class="n">residuals</span><span class="p">,</span><span class="w"> </span><span class="n">eps</span><span class="p">());</span>
 <span class="w">    </span><span class="n">color</span><span class="o">=</span><span class="ss">:tomato</span><span class="p">,</span><span class="w"> </span><span class="n">marker</span><span class="o">=</span><span class="ss">:rect</span><span class="p">,</span><span class="w"> </span><span class="n">markersize</span><span class="o">=</span><span class="mi">6</span><span class="p">)</span>
 <span class="n">axislegend</span><span class="p">(</span><span class="n">ax_lanczos</span><span class="p">;</span><span class="w"> </span><span class="n">position</span><span class="o">=</span><span class="ss">:rt</span><span class="p">)</span>
-<span class="n">save</span><span class="p">(</span><span class="n">joinpath</span><span class="p">(</span><span class="n">figure_dir</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;eigen_lanczos_convergence.svg&quot;</span><span class="p">),</span><span class="w"> </span><span class="n">fig_lanczos</span><span class="p">)</span>
+<span class="n">save</span><span class="p">(</span><span class="n">joinpath</span><span class="p">(</span><span class="n">figure_dir</span><span class="p">,</span><span class="w"> </span><span class="s">"eigen_lanczos_convergence.svg"</span><span class="p">),</span><span class="w"> </span><span class="n">fig_lanczos</span><span class="p">)</span>
 <span class="n">fig_lanczos</span>
 </pre></div>
 </div>
@@ -950,7 +959,8 @@ AQ_m=Q_mH_m+h_{m+1,m}q_{m+1}e_m^T
 </details>
 </div>
 <figure class="align-default" id="fig-eigen-lanczos-convergence">
-<a class="reference internal image-reference" href="../_images/eigen_lanczos_convergence.svg"><img alt="Krylov部分空間の次元に対する最大Ritz値誤差と固有対残差" src="../_images/eigen_lanczos_convergence.svg" style="width: 85%;" /></a>
+<a class="reference internal image-reference" href="../_images/eigen_lanczos_convergence.svg"><img alt="Krylov部分空間の次元に対する最大Ritz値誤差と固有対残差" src="../_images/eigen_lanczos_convergence.svg" style="width: 85%;" />
+</a>
 <figcaption>
 <p><span class="caption-number">図 11.3 </span><span class="caption-text">1次元離散ラプラシアン型行列に対するLanczos法。Krylov部分空間を広げるにつれて最大Ritz値と固有対残差が改善する。誤差は必ずしも各ステップで単調に同じ割合だけ減るわけではない。</span><a class="headerlink" href="#fig-eigen-lanczos-convergence" title="Link to this image">#</a></p>
 </figcaption>
@@ -1067,14 +1077,15 @@ A=\begin{bmatrix}1&amp;M\\0&amp;2\end{bmatrix}
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
-  <div class="sidebar-secondary-item">
-  <div class="page-toc tocsection onthispage">
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> 目次
   </div>
-  <nav class="bd-toc-nav page-toc">
-    <ul class="visible nav section-nav flex-column">
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id2">11.1. この章の目標</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id3">11.2. 固有値と固有ベクトルを小さな例で確認する</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id3">11.2. 固有値と固有ベクトルを小さな例で確認する</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id4">11.2.1. 対角でない行列の固有値を手で求める</a></li>
 </ul>
 </li>
@@ -1129,8 +1140,8 @@ A=\begin{bmatrix}1&amp;M\\0&amp;2\end{bmatrix}
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
 
   <footer class="bd-footer">
   </footer>
