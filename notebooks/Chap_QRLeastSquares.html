@@ -453,42 +453,54 @@ y\approx c_0+c_1t
 </section>
 <section id="id3">
 <h2><span class="section-number">6.3. </span>最小二乗解の幾何学<a class="headerlink" href="#id3" title="Link to this heading">#</a></h2>
-<p>切片 <span class="math notranslate nohighlight">\(c_0\)</span> と傾き <span class="math notranslate nohighlight">\(c_1\)</span> を変えると、5点での予測値はどう動くだろうか。設計行列 <span class="math notranslate nohighlight">\(A\)</span> の2本の<strong>列ベクトル</strong>を <span class="math notranslate nohighlight">\(\bf{a}_0,\bf{a}_1\)</span> と書く。この例では <span class="math notranslate nohighlight">\(\bf{a}_0=(1,1,1,1,1)^T\)</span>、<span class="math notranslate nohighlight">\(\bf{a}_1=(0,1,2,3,4)^T\)</span> なので、</p>
+<p>切片 <span class="math notranslate nohighlight">\(c_0\)</span> と傾き <span class="math notranslate nohighlight">\(c_1\)</span> を変えると、5点での予測値はどう動くだろうか。設計行列 <span class="math notranslate nohighlight">\(A\)</span> の2本の<strong>列ベクトル</strong>を <span class="math notranslate nohighlight">\(\mathbf{a}_0,\mathbf{a}_1\)</span> と書く。この例では <span class="math notranslate nohighlight">\(\mathbf{a}_0=(1,1,1,1,1)^T\)</span>、<span class="math notranslate nohighlight">\(\mathbf{a}_1=(0,1,2,3,4)^T\)</span> なので、</p>
 <div class="math notranslate nohighlight">
 \[\begin{split}
 Ac=
-\begin{bmatrix} \bf{a}_0 &amp; \bf{a}_1 \end{bmatrix}
+\begin{bmatrix} \mathbf{a}_0 &amp; \mathbf{a}_1 \end{bmatrix}
 \begin{bmatrix}c_0\\c_1\end{bmatrix}
-=c_0\bf{a}_0+c_1 \bf{a}_1
+=c_0\mathbf{a}_0+c_1 \mathbf{a}_1
 =\begin{bmatrix}c_0\\c_0+c_1\\c_0+2c_1\\c_0+3c_1\\c_0+4c_1\end{bmatrix}.
 \end{split}\]</div>
-<p>切片を1だけ増やすと予測ベクトルに <span class="math notranslate nohighlight">\(\bf{a}_0\)</span> が加わり、傾きを1だけ増やすと <span class="math notranslate nohighlight">\(\bf{a}_1\)</span> が加わる。したがって、このモデルで作れる予測ベクトルの全体は</p>
+<p>切片を1だけ増やすと予測ベクトルに <span class="math notranslate nohighlight">\(\mathbf{a}_0\)</span> が加わり、傾きを1だけ増やすと <span class="math notranslate nohighlight">\(\mathbf{a}_1\)</span> が加わる。したがって、このモデルで作れる予測ベクトルの全体は</p>
 <div class="math notranslate nohighlight">
 \[
-\operatorname{Col}(A)=\{\,c_0\bf{a}_0+c_1\bf{a}_1 \mid c_0,c_1\in\mathbb R\,\}
+\operatorname{Col}(A)=\{\,c_0\mathbf{a}_0+c_1\mathbf{a}_1 \mid c_0,c_1\in\mathbb R\,\}
 \]</div>
-<p>である。このように行列の列の線形結合をすべて集めた空間を<strong>列空間</strong>という。ここでは <span class="math notranslate nohighlight">\(\bf{a}_0,\bf{a}_1\)</span> が線形独立なので、列空間は <span class="math notranslate nohighlight">\(\mathbb R^5\)</span> の中の原点を通る平面になる。<span class="math notranslate nohighlight">\((t,y)\)</span> のグラフに直線を1本引くと、その直線の5個の予測値が、この平面上の1点に対応する。</p>
+<p>である。このように行列の列の線形結合をすべて集めた空間を<strong>列空間</strong>という。ここでは <span class="math notranslate nohighlight">\(\mathbf{a}_0,\mathbf{a}_1\)</span> が線形独立なので、列空間は <span class="math notranslate nohighlight">\(\mathbb R^5\)</span> の中の原点を通る平面になる。<span class="math notranslate nohighlight">\((t,y)\)</span> のグラフに直線を1本引くと、その直線の5個の予測値が、この平面上の1点に対応する。</p>
 <p>観測ベクトル <span class="math notranslate nohighlight">\(y\)</span> も同じ <span class="math notranslate nohighlight">\(\mathbb R^5\)</span> の点である。<span class="math notranslate nohighlight">\(\|y-Ac\|_2\)</span> は <span class="math notranslate nohighlight">\(y\)</span> と予測ベクトル <span class="math notranslate nohighlight">\(Ac\)</span> の距離だから、最小二乗法で求めたいのは、この平面上で <span class="math notranslate nohighlight">\(y\)</span> に最も近い点である。</p>
-<p><span class="math notranslate nohighlight">\(y\)</span> から列空間へ垂線を下ろし、その足を <span class="math notranslate nohighlight">\(\hat y\)</span> とする。これを <span class="math notranslate nohighlight">\(y\)</span> の列空間への<strong>直交射影</strong>という。図の破線は <span class="math notranslate nohighlight">\(\hat y\)</span> から <span class="math notranslate nohighlight">\(y\)</span> へ向かう残差ベクトル <span class="math notranslate nohighlight">\(r=y-\hat y\)</span> である。</p>
-<figure class="align-default" id="fig-qr-projection">
-<a class="reference internal image-reference" href="../_images/learning_qr_projection.svg"><img alt="列空間を横から見た模式図。観測ベクトルの先端から垂線を下ろすと、予測ベクトルの先端に達する。" src="../_images/learning_qr_projection.svg" style="width: 60%;" /></a>
-<figcaption>
-<p><span class="caption-number">図 6.1 </span><span class="caption-text">列空間の平面を横から見た模式図。青い矢印の先端が垂線の足 <span class="math notranslate nohighlight">\(\hat y\)</span> である。</span><a class="headerlink" href="#fig-qr-projection" title="Link to this image">#</a></p>
-</figcaption>
-</figure>
-<p><span class="math notranslate nohighlight">\(\hat y\)</span> が最も近い点であることは、ほかの予測値 <span class="math notranslate nohighlight">\(Ac\)</span> と比べれば確かめられる。残差 <span class="math notranslate nohighlight">\(r\)</span> は平面に垂直で、予測値どうしの差 <span class="math notranslate nohighlight">\(\hat y-Ac\)</span> は平面内にある。この2つは直交するので、三平方の定理より</p>
+<p>では、最も近い点で残差はどんな条件を満たすだろうか。残差の二乗和が <span class="math notranslate nohighlight">\(\hat c=(\hat c_0,\hat c_1)^T\)</span> で最小になるとし、そのときの残差を <span class="math notranslate nohighlight">\(r=y-A\hat c\)</span> と書く。</p>
+<p>まず、傾きを固定して切片だけを <span class="math notranslate nohighlight">\(\varepsilon\)</span> 増やす。すべての予測値が <span class="math notranslate nohighlight">\(\varepsilon\)</span> 増えるので、各点の残差は <span class="math notranslate nohighlight">\(r_i-\varepsilon\)</span> になる。5点の残差の二乗和は</p>
 <div class="math notranslate nohighlight">
 \[
-\|y-Ac\|_2^2=\|r\|_2^2+\|\hat y-Ac\|_2^2.
+S(\varepsilon)=\sum_{i=1}^5(r_i-\varepsilon)^2
+=\sum_{i=1}^5 r_i^2-2\varepsilon\sum_{i=1}^5 r_i+5\varepsilon^2.
 \]</div>
-<p>右辺は <span class="math notranslate nohighlight">\(Ac=\hat y\)</span> のときに最小になる。したがって最小二乗解 <span class="math notranslate nohighlight">\(\hat c\)</span> が作る予測値は <span class="math notranslate nohighlight">\(A\hat c=\hat y\)</span> である。このとき残差は平面内のどちらの列ベクトルとも直交する。2つの内積をまとめると、次の<strong>直交条件</strong>が得られる。</p>
+<p>もし <span class="math notranslate nohighlight">\(\sum_i r_i&gt;0\)</span> なら、切片をほんの少し上げると二乗和は減る。<span class="math notranslate nohighlight">\(\sum_i r_i&lt;0\)</span> なら、切片をほんの少し下げると減る。いまは <span class="math notranslate nohighlight">\(\varepsilon=0\)</span> で最小なのだから、そこでの微分係数は <span class="math notranslate nohighlight">\(S'(0)=-2\sum_i r_i=0\)</span> でなければならない。つまり、最適な直線では残差の和がゼロになる。</p>
+<p>次に、切片を固定して傾きだけを <span class="math notranslate nohighlight">\(\varepsilon\)</span> 増やす。今度は <span class="math notranslate nohighlight">\(i\)</span> 番目の予測値が <span class="math notranslate nohighlight">\(\varepsilon t_i\)</span> 増えるので、同じ停留条件から</p>
+<div class="math notranslate nohighlight">
+\[
+\left.\frac{d}{d\varepsilon}\sum_{i=1}^5(r_i-\varepsilon t_i)^2\right|_{\varepsilon=0}
+=-2\sum_{i=1}^5 t_i r_i=0
+\]</div>
+<p>を得る。<span class="math notranslate nohighlight">\(\sum_i r_i\)</span> は切片の列 <span class="math notranslate nohighlight">\(\mathbf{a}_0\)</span> と残差 <span class="math notranslate nohighlight">\(r\)</span> の内積、<span class="math notranslate nohighlight">\(\sum_i t_i r_i\)</span> は傾きの列 <span class="math notranslate nohighlight">\(\mathbf{a}_1\)</span> と <span class="math notranslate nohighlight">\(r\)</span> の内積である。したがって、2つの停留条件は</p>
 <div class="math notranslate nohighlight">
 \[\begin{split}
-A^Tr=\begin{bmatrix}a_0^Tr\\a_1^Tr\end{bmatrix}
-=\begin{bmatrix}\sum_{i=1}^5 r_i\\\sum_{i=1}^5 t_i r_i\end{bmatrix}
-=\begin{bmatrix}0\\0\end{bmatrix}.
+A^Tr=
+\begin{bmatrix}\mathbf{a}_0^Tr\\\mathbf{a}_1^Tr\end{bmatrix}
+=\begin{bmatrix}\sum_i r_i\\\sum_i t_i r_i\end{bmatrix}
+=\begin{bmatrix}0\\0\end{bmatrix}
 \end{split}\]</div>
-<p>次の出力では、残差の長さと、この2つの内積の値を確認する。</p>
+<p>と書ける。列空間のどのベクトルも <span class="math notranslate nohighlight">\(\mathbf{a}_0,\mathbf{a}_1\)</span> の線形結合なので、<strong>最小二乗解での残差 <span class="math notranslate nohighlight">\(r\)</span> は列空間に直交する</strong>。</p>
+<p>この直交条件は、最小であることを保証する。実際、係数を <span class="math notranslate nohighlight">\(\hat c\)</span> から任意の <span class="math notranslate nohighlight">\(\hat c+h\)</span> に変えると、予測値の変化 <span class="math notranslate nohighlight">\(Ah\)</span> は列空間に属するので <span class="math notranslate nohighlight">\(r^TAh=0\)</span> である。したがって</p>
+<div class="math notranslate nohighlight">
+\[
+\|y-A(\hat c+h)\|_2^2
+=\|r-Ah\|_2^2
+=\|r\|_2^2+\|Ah\|_2^2
+\geq \|r\|_2^2.
+\]</div>
+<p>よって <span class="math notranslate nohighlight">\(A\hat c\)</span> は、列空間の中で観測ベクトル <span class="math notranslate nohighlight">\(y\)</span> に最も近い点である。この点を <span class="math notranslate nohighlight">\(y\)</span> の列空間への<strong>直交射影</strong>という。次の出力では、残差の長さと、2つの内積 <span class="math notranslate nohighlight">\(\mathbf{a}_0^Tr, \mathbf{a}_1^Tr\)</span> を確認する。</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="n">println</span><span class="p">(</span><span class="s">&quot;残差の大きさ ||r|| = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">r</span><span class="p">))</span>
