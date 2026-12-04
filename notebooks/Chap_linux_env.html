@@ -27,34 +27,34 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+  <link href="../_static/styles/theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
-    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=a3416100" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=13237357" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=8c577342" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <script src="../_static/scripts/fontawesome.js?digest=8878045cc6db502f8baf"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf" />
 
     <script src="../_static/documentation_options.js?v=1cf7f4d9"></script>
     <script src="../_static/doctools.js?v=9a2dae69"></script>
     <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../_static/copybutton.js?v=f281be69"></script>
-    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
-    <script>let toggleHintShow = 'クリックして表示';</script>
-    <script>let toggleHintHide = 'クリックして非表示';</script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script src="../_static/togglebutton.js?v=4a39c7ea"></script>
     <script src="../_static/translations.js?v=91613774"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script src="../_static/design-tabs.js?v=f930bc37"></script>
@@ -65,7 +65,6 @@
     <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'notebooks/Chap_linux_env';</script>
-    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="索引" href="../genindex.html" />
     <link rel="search" title="検索" href="../search.html" />
     <link rel="next" title="3. Juliaと線形代数" href="Chap_Julia_LinearAlgebra.html" />
@@ -73,26 +72,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="ja"/>
   <meta name="docsearch:version" content="" />
-  
-    
-    <script src="../_static/searchtools.js"></script>
-    <script src="../_static/language_data.js"></script>
-    <script src="../searchindex.js"></script>
-  
   </head>
-  <body data-default-mode="">
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">本文へスキップ</a></div>
-
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
     <i class="fa-solid fa-arrow-up"></i>トップに戻る</button>
-  
-  
-  
+
   
   <dialog id="pst-search-dialog">
     
@@ -118,7 +111,7 @@
 </div>
 
   
-    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
     </header>
   
 
@@ -296,7 +289,7 @@
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  class="btn btn-sm btn-fullscreen-button"
   title="全画面モード"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -320,7 +313,7 @@
 <button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="検索" aria-label="検索" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
 </button>
-<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
 </button>
 </div></div>
@@ -342,9 +335,9 @@
                 <h2> 目次 </h2>
             </div>
             <nav aria-label="Page">
-                <ul class="pst-show_toc_level nav section-nav flex-column">
+                <ul class="visible nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id1">2.1. この章の目標</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id2">2.2. Linux・ターミナル・シェルの違い</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id2">2.2. Linux・ターミナル・シェルの違い</a><ul class="visible nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id3">2.2.1. コマンドを入力する場所を用意する</a></li>
 </ul>
 </li>
@@ -352,13 +345,13 @@
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id5">2.4. ファイルの場所を表す：ディレクトリとパス</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id6">2.5. 計算用の作業場所を作る</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id7">2.6. メモを作り、コピーと保存先を確かめる</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id8">2.7. 第1章の計算をファイルに保存して実行する</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id8">2.7. 第1章の計算をファイルに保存して実行する</a><ul class="visible nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#julia">2.7.1. Juliaの起動を確認する</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id9">2.7.2. テキストエディタでコードを保存する</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id10">2.7.3. 保存したファイルを指定して実行する</a></li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id11">2.8. 計算条件と結果をログに残す</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id11">2.8. 計算条件と結果をログに残す</a><ul class="visible nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id12">2.8.1. 上書きと追記</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id13">2.8.2. エラーメッセージも記録する</a></li>
 </ul>
@@ -366,7 +359,7 @@
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id14">2.9. 必要な記録を探して読む</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id15">2.10. うまくいかないときは、何を確認するか</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#clubsuit">2.11. <span class="math notranslate nohighlight">\(\clubsuit\)</span> 同じ手順をまとめて実行する</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id16">2.12. <span class="math notranslate nohighlight">\(\clubsuit\)</span> 出力の組み合わせと実行環境の確認</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id16">2.12. <span class="math notranslate nohighlight">\(\clubsuit\)</span> 出力の組み合わせと実行環境の確認</a><ul class="visible nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id17">2.12.1. パイプで出力を次のコマンドへ渡す</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#path">2.12.2. PATHはコマンドの探索先</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id18">2.12.3. 実行中のプログラムを確認する</a></li>
@@ -508,41 +501,41 @@ ls
 <p>次の図は、Linuxでの階層の一例である。自分の計算機とまったく同じ名前・構成である必要はない。根元の <code class="docutils literal notranslate"><span class="pre">/</span></code> からたどるのが絶対パス、今いる場所からたどるのが相対パスと考えよう。</p>
 <p>※図を読むだけなら実行は不要で、再作成する場合だけ追加パッケージ <code class="docutils literal notranslate"><span class="pre">CairoMakie</span></code> を使う。<code class="docutils literal notranslate"><span class="pre">CairoMakie</span></code> は、Juliaのパッケージ管理である <code class="docutils literal notranslate"><span class="pre">Pkg</span></code> からインストールできる。</p>
 <div class="cell tag_understanding-plot tag_hide-input tag_remove-output docutils container">
-<details class="admonition hide above-input">
+<details class="hide above-input">
 <summary aria-label="Toggle hidden content">
-<p class="collapsed admonition-title">Show code cell source</p>
-<p class="expanded admonition-title">Hide code cell source</p>
+<span class="collapsed">Show code cell source</span>
+<span class="expanded">Hide code cell source</span>
 </summary>
 <div class="cell_input docutils container">
-<div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="c"># 初回のみ: import Pkg; Pkg.add("CairoMakie")</span>
+<div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="c"># 初回のみ: import Pkg; Pkg.add(&quot;CairoMakie&quot;)</span>
 <span class="k">using</span><span class="w"> </span><span class="n">CairoMakie</span>
-<span class="n">CairoMakie</span><span class="o">.</span><span class="n">activate!</span><span class="p">(</span><span class="n">type</span><span class="o">=</span><span class="s">"svg"</span><span class="p">)</span>
+<span class="n">CairoMakie</span><span class="o">.</span><span class="n">activate!</span><span class="p">(</span><span class="n">type</span><span class="o">=</span><span class="s">&quot;svg&quot;</span><span class="p">)</span>
 <span class="n">set_theme!</span><span class="p">(</span><span class="n">Theme</span><span class="p">(</span><span class="n">fontsize</span><span class="o">=</span><span class="mi">16</span><span class="p">,</span><span class="w"> </span><span class="n">linewidth</span><span class="o">=</span><span class="mf">2.5</span><span class="p">))</span>
-<span class="n">figure_dir</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">isdir</span><span class="p">(</span><span class="s">"pic"</span><span class="p">)</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="s">"pic"</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">joinpath</span><span class="p">(</span><span class="s">".."</span><span class="p">,</span><span class="w"> </span><span class="s">"pic"</span><span class="p">)</span>
+<span class="n">figure_dir</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">isdir</span><span class="p">(</span><span class="s">&quot;pic&quot;</span><span class="p">)</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="s">&quot;pic&quot;</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">joinpath</span><span class="p">(</span><span class="s">&quot;..&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;pic&quot;</span><span class="p">)</span>
 
 <span class="n">positions</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kt">Dict</span><span class="p">(</span>
-<span class="w">    </span><span class="s">"/"</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span><span class="w"> </span><span class="mf">3.0</span><span class="p">),</span>
-<span class="w">    </span><span class="s">"home"</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="p">(</span><span class="o">-</span><span class="mf">2.4</span><span class="p">,</span><span class="w"> </span><span class="mf">2.0</span><span class="p">),</span><span class="w"> </span><span class="s">"usr"</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span><span class="w"> </span><span class="mf">2.0</span><span class="p">),</span><span class="w"> </span><span class="s">"tmp"</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="p">(</span><span class="mf">2.4</span><span class="p">,</span><span class="w"> </span><span class="mf">2.0</span><span class="p">),</span>
-<span class="w">    </span><span class="s">"student"</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="p">(</span><span class="o">-</span><span class="mf">3.2</span><span class="p">,</span><span class="w"> </span><span class="mf">1.0</span><span class="p">),</span><span class="w"> </span><span class="s">"shared"</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="p">(</span><span class="o">-</span><span class="mf">1.6</span><span class="p">,</span><span class="w"> </span><span class="mf">1.0</span><span class="p">),</span>
-<span class="w">    </span><span class="s">"bin"</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="p">(</span><span class="o">-</span><span class="mf">0.6</span><span class="p">,</span><span class="w"> </span><span class="mf">1.0</span><span class="p">),</span><span class="w"> </span><span class="s">"lib"</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="p">(</span><span class="mf">0.6</span><span class="p">,</span><span class="w"> </span><span class="mf">1.0</span><span class="p">),</span>
-<span class="w">    </span><span class="s">"project"</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="p">(</span><span class="o">-</span><span class="mf">3.7</span><span class="p">,</span><span class="w"> </span><span class="mf">0.0</span><span class="p">),</span><span class="w"> </span><span class="s">"notes"</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="p">(</span><span class="o">-</span><span class="mf">2.7</span><span class="p">,</span><span class="w"> </span><span class="mf">0.0</span><span class="p">),</span>
+<span class="w">    </span><span class="s">&quot;/&quot;</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span><span class="w"> </span><span class="mf">3.0</span><span class="p">),</span>
+<span class="w">    </span><span class="s">&quot;home&quot;</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="p">(</span><span class="o">-</span><span class="mf">2.4</span><span class="p">,</span><span class="w"> </span><span class="mf">2.0</span><span class="p">),</span><span class="w"> </span><span class="s">&quot;usr&quot;</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span><span class="w"> </span><span class="mf">2.0</span><span class="p">),</span><span class="w"> </span><span class="s">&quot;tmp&quot;</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="p">(</span><span class="mf">2.4</span><span class="p">,</span><span class="w"> </span><span class="mf">2.0</span><span class="p">),</span>
+<span class="w">    </span><span class="s">&quot;student&quot;</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="p">(</span><span class="o">-</span><span class="mf">3.2</span><span class="p">,</span><span class="w"> </span><span class="mf">1.0</span><span class="p">),</span><span class="w"> </span><span class="s">&quot;shared&quot;</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="p">(</span><span class="o">-</span><span class="mf">1.6</span><span class="p">,</span><span class="w"> </span><span class="mf">1.0</span><span class="p">),</span>
+<span class="w">    </span><span class="s">&quot;bin&quot;</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="p">(</span><span class="o">-</span><span class="mf">0.6</span><span class="p">,</span><span class="w"> </span><span class="mf">1.0</span><span class="p">),</span><span class="w"> </span><span class="s">&quot;lib&quot;</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="p">(</span><span class="mf">0.6</span><span class="p">,</span><span class="w"> </span><span class="mf">1.0</span><span class="p">),</span>
+<span class="w">    </span><span class="s">&quot;project&quot;</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="p">(</span><span class="o">-</span><span class="mf">3.7</span><span class="p">,</span><span class="w"> </span><span class="mf">0.0</span><span class="p">),</span><span class="w"> </span><span class="s">&quot;notes&quot;</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="p">(</span><span class="o">-</span><span class="mf">2.7</span><span class="p">,</span><span class="w"> </span><span class="mf">0.0</span><span class="p">),</span>
 <span class="p">)</span>
 <span class="n">edges</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span>
-<span class="w">    </span><span class="p">(</span><span class="s">"/"</span><span class="p">,</span><span class="w"> </span><span class="s">"home"</span><span class="p">),</span><span class="w"> </span><span class="p">(</span><span class="s">"/"</span><span class="p">,</span><span class="w"> </span><span class="s">"usr"</span><span class="p">),</span><span class="w"> </span><span class="p">(</span><span class="s">"/"</span><span class="p">,</span><span class="w"> </span><span class="s">"tmp"</span><span class="p">),</span>
-<span class="w">    </span><span class="p">(</span><span class="s">"home"</span><span class="p">,</span><span class="w"> </span><span class="s">"student"</span><span class="p">),</span><span class="w"> </span><span class="p">(</span><span class="s">"home"</span><span class="p">,</span><span class="w"> </span><span class="s">"shared"</span><span class="p">),</span>
-<span class="w">    </span><span class="p">(</span><span class="s">"usr"</span><span class="p">,</span><span class="w"> </span><span class="s">"bin"</span><span class="p">),</span><span class="w"> </span><span class="p">(</span><span class="s">"usr"</span><span class="p">,</span><span class="w"> </span><span class="s">"lib"</span><span class="p">),</span>
-<span class="w">    </span><span class="p">(</span><span class="s">"student"</span><span class="p">,</span><span class="w"> </span><span class="s">"project"</span><span class="p">),</span><span class="w"> </span><span class="p">(</span><span class="s">"student"</span><span class="p">,</span><span class="w"> </span><span class="s">"notes"</span><span class="p">),</span>
+<span class="w">    </span><span class="p">(</span><span class="s">&quot;/&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;home&quot;</span><span class="p">),</span><span class="w"> </span><span class="p">(</span><span class="s">&quot;/&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;usr&quot;</span><span class="p">),</span><span class="w"> </span><span class="p">(</span><span class="s">&quot;/&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;tmp&quot;</span><span class="p">),</span>
+<span class="w">    </span><span class="p">(</span><span class="s">&quot;home&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;student&quot;</span><span class="p">),</span><span class="w"> </span><span class="p">(</span><span class="s">&quot;home&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;shared&quot;</span><span class="p">),</span>
+<span class="w">    </span><span class="p">(</span><span class="s">&quot;usr&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;bin&quot;</span><span class="p">),</span><span class="w"> </span><span class="p">(</span><span class="s">&quot;usr&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;lib&quot;</span><span class="p">),</span>
+<span class="w">    </span><span class="p">(</span><span class="s">&quot;student&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;project&quot;</span><span class="p">),</span><span class="w"> </span><span class="p">(</span><span class="s">&quot;student&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;notes&quot;</span><span class="p">),</span>
 <span class="p">]</span>
 
 <span class="n">fig_filesystem</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Figure</span><span class="p">(</span><span class="n">size</span><span class="o">=</span><span class="p">(</span><span class="mi">900</span><span class="p">,</span><span class="w"> </span><span class="mi">470</span><span class="p">))</span>
-<span class="n">ax</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Axis</span><span class="p">(</span><span class="n">fig_filesystem</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">];</span><span class="w"> </span><span class="n">title</span><span class="o">=</span><span class="s">"A filesystem is a tree"</span><span class="p">)</span>
+<span class="n">ax</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Axis</span><span class="p">(</span><span class="n">fig_filesystem</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">];</span><span class="w"> </span><span class="n">title</span><span class="o">=</span><span class="s">&quot;A filesystem is a tree&quot;</span><span class="p">)</span>
 <span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="n">parent</span><span class="p">,</span><span class="w"> </span><span class="n">child</span><span class="p">)</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="n">edges</span>
 <span class="w">    </span><span class="n">xp</span><span class="p">,</span><span class="w"> </span><span class="n">yp</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">positions</span><span class="p">[</span><span class="n">parent</span><span class="p">]</span>
 <span class="w">    </span><span class="n">xc</span><span class="p">,</span><span class="w"> </span><span class="n">yc</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">positions</span><span class="p">[</span><span class="n">child</span><span class="p">]</span>
 <span class="w">    </span><span class="n">lines!</span><span class="p">(</span><span class="n">ax</span><span class="p">,</span><span class="w"> </span><span class="p">[</span><span class="n">xp</span><span class="p">,</span><span class="w"> </span><span class="n">xc</span><span class="p">],</span><span class="w"> </span><span class="p">[</span><span class="n">yp</span><span class="p">,</span><span class="w"> </span><span class="n">yc</span><span class="p">];</span><span class="w"> </span><span class="n">color</span><span class="o">=</span><span class="ss">:gray55</span><span class="p">,</span><span class="w"> </span><span class="n">linewidth</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
 <span class="k">end</span>
 <span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="n">label</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="n">y</span><span class="p">))</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="n">positions</span>
-<span class="w">    </span><span class="n">color</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">label</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s">"/"</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="ss">:tomato</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="p">(</span><span class="n">label</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="p">(</span><span class="s">"project"</span><span class="p">,</span><span class="w"> </span><span class="s">"notes"</span><span class="p">)</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="ss">:seagreen</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="ss">:dodgerblue</span><span class="p">)</span>
+<span class="w">    </span><span class="n">color</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">label</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s">&quot;/&quot;</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="ss">:tomato</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="p">(</span><span class="n">label</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="p">(</span><span class="s">&quot;project&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;notes&quot;</span><span class="p">)</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="ss">:seagreen</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="ss">:dodgerblue</span><span class="p">)</span>
 <span class="w">    </span><span class="n">scatter!</span><span class="p">(</span><span class="n">ax</span><span class="p">,</span><span class="w"> </span><span class="p">[</span><span class="n">x</span><span class="p">],</span><span class="w"> </span><span class="p">[</span><span class="n">y</span><span class="p">];</span><span class="w"> </span><span class="n">color</span><span class="o">=</span><span class="n">color</span><span class="p">,</span><span class="w"> </span><span class="n">markersize</span><span class="o">=</span><span class="mi">34</span><span class="p">)</span>
 <span class="w">    </span><span class="n">text!</span><span class="p">(</span><span class="n">ax</span><span class="p">,</span><span class="w"> </span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="n">y</span><span class="o">-</span><span class="mf">0.30</span><span class="p">;</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="n">label</span><span class="p">,</span><span class="w"> </span><span class="n">align</span><span class="o">=</span><span class="p">(</span><span class="ss">:center</span><span class="p">,</span><span class="w"> </span><span class="ss">:top</span><span class="p">),</span><span class="w"> </span><span class="n">fontsize</span><span class="o">=</span><span class="mi">15</span><span class="p">)</span>
 <span class="k">end</span>
@@ -550,7 +543,7 @@ ls
 <span class="n">ylims!</span><span class="p">(</span><span class="n">ax</span><span class="p">,</span><span class="w"> </span><span class="o">-</span><span class="mf">0.65</span><span class="p">,</span><span class="w"> </span><span class="mf">3.45</span><span class="p">)</span>
 <span class="n">hidedecorations!</span><span class="p">(</span><span class="n">ax</span><span class="p">)</span>
 <span class="n">hidespines!</span><span class="p">(</span><span class="n">ax</span><span class="p">)</span>
-<span class="n">save</span><span class="p">(</span><span class="n">joinpath</span><span class="p">(</span><span class="n">figure_dir</span><span class="p">,</span><span class="w"> </span><span class="s">"linux_filesystem_tree.svg"</span><span class="p">),</span><span class="w"> </span><span class="n">fig_filesystem</span><span class="p">)</span>
+<span class="n">save</span><span class="p">(</span><span class="n">joinpath</span><span class="p">(</span><span class="n">figure_dir</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;linux_filesystem_tree.svg&quot;</span><span class="p">),</span><span class="w"> </span><span class="n">fig_filesystem</span><span class="p">)</span>
 <span class="n">fig_filesystem</span>
 </pre></div>
 </div>
@@ -558,8 +551,7 @@ ls
 </details>
 </div>
 <figure class="align-default" id="fig-linux-filesystem-tree">
-<a class="reference internal image-reference" href="../_images/linux_filesystem_tree.svg"><img alt="ルートからhome、student、projectへと枝をたどるファイルシステムの概念図" src="../_images/linux_filesystem_tree.svg" style="width: 85%;" />
-</a>
+<a class="reference internal image-reference" href="../_images/linux_filesystem_tree.svg"><img alt="ルートからhome、student、projectへと枝をたどるファイルシステムの概念図" src="../_images/linux_filesystem_tree.svg" style="width: 85%;" /></a>
 <figcaption>
 <p><span class="caption-number">図 2.1 </span><span class="caption-text">例えば <code class="docutils literal notranslate"><span class="pre">project</span></code> にいるとき、同じ階層の <code class="docutils literal notranslate"><span class="pre">notes</span></code> へは <code class="docutils literal notranslate"><span class="pre">../notes</span></code> と指定できる。<code class="docutils literal notranslate"><span class="pre">..</span></code> で <code class="docutils literal notranslate"><span class="pre">student</span></code> に戻り、そこから <code class="docutils literal notranslate"><span class="pre">notes</span></code> へ進む。</span><a class="headerlink" href="#fig-linux-filesystem-tree" title="Link to this image">#</a></p>
 </figcaption>
@@ -594,7 +586,7 @@ ls
 <section id="id7">
 <h2><span class="section-number">2.6. </span>メモを作り、コピーと保存先を確かめる<a class="headerlink" href="#id7" title="Link to this heading">#</a></h2>
 <p>コードやログは、文字として内容を読める<strong>テキストファイル</strong>である。まず短いメモで、ファイルを作って読むことを試そう。</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="nb">echo</span><span class="w"> </span><span class="s2">"Euler decay experiment"</span><span class="w"> </span>&gt;<span class="w"> </span>memo.txt
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="nb">echo</span><span class="w"> </span><span class="s2">&quot;Euler decay experiment&quot;</span><span class="w"> </span>&gt;<span class="w"> </span>memo.txt
 cat<span class="w"> </span>memo.txt
 </pre></div>
 </div>
@@ -648,11 +640,11 @@ rmdir<span class="w"> </span>empty_practice
 <span class="w">        </span><span class="n">N</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">N</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">h</span><span class="o">*</span><span class="n">lambda</span><span class="o">*</span><span class="n">N</span>
 <span class="w">    </span><span class="k">end</span>
 <span class="w">    </span><span class="n">exact</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">N0</span><span class="o">*</span><span class="n">exp</span><span class="p">(</span><span class="o">-</span><span class="n">lambda</span><span class="o">*</span><span class="n">T</span><span class="p">)</span>
-<span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="s">"lambda="</span><span class="p">,</span><span class="w"> </span><span class="n">lambda</span><span class="p">,</span><span class="w"> </span><span class="s">", N0="</span><span class="p">,</span><span class="w"> </span><span class="n">N0</span><span class="p">,</span><span class="w"> </span><span class="s">", T="</span><span class="p">,</span><span class="w"> </span><span class="n">T</span><span class="p">)</span>
-<span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="s">"n="</span><span class="p">,</span><span class="w"> </span><span class="n">n</span><span class="p">,</span><span class="w"> </span><span class="s">", h="</span><span class="p">,</span><span class="w"> </span><span class="n">h</span><span class="p">)</span>
-<span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="s">"numerical="</span><span class="p">,</span><span class="w"> </span><span class="n">N</span><span class="p">)</span>
-<span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="s">"exact="</span><span class="p">,</span><span class="w"> </span><span class="n">exact</span><span class="p">)</span>
-<span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="s">"absolute_error="</span><span class="p">,</span><span class="w"> </span><span class="n">abs</span><span class="p">(</span><span class="n">N</span><span class="o">-</span><span class="n">exact</span><span class="p">))</span>
+<span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="s">&quot;lambda=&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">lambda</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;, N0=&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">N0</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;, T=&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">T</span><span class="p">)</span>
+<span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="s">&quot;n=&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">n</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;, h=&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">h</span><span class="p">)</span>
+<span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="s">&quot;numerical=&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">N</span><span class="p">)</span>
+<span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="s">&quot;exact=&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">exact</span><span class="p">)</span>
+<span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="s">&quot;absolute_error=&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">abs</span><span class="p">(</span><span class="n">N</span><span class="o">-</span><span class="n">exact</span><span class="p">))</span>
 <span class="k">end</span>
 
 <span class="n">main</span><span class="p">()</span>
@@ -692,7 +684,7 @@ cat<span class="w"> </span>logs/run_n10.log
 <section id="id12">
 <h3><span class="section-number">2.8.1. </span>上書きと追記<a class="headerlink" href="#id12" title="Link to this heading">#</a></h3>
 <p><code class="docutils literal notranslate"><span class="pre">&gt;</span></code> は同名ファイルの内容を置き換える。前の結果を残すには別名で保存するか、内容を確認してから <code class="docutils literal notranslate"><span class="pre">&gt;&gt;</span></code> による追記を使う。例えば、実行方法をメモへ追記するには次のようにする。</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="nb">echo</span><span class="w"> </span><span class="s2">"Run: julia src/decay.jl &gt; logs/run_n10.log"</span><span class="w"> </span>&gt;&gt;<span class="w"> </span>memo.txt
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="nb">echo</span><span class="w"> </span><span class="s2">&quot;Run: julia src/decay.jl &gt; logs/run_n10.log&quot;</span><span class="w"> </span>&gt;&gt;<span class="w"> </span>memo.txt
 cat<span class="w"> </span>memo.txt
 </pre></div>
 </div>
@@ -721,8 +713,8 @@ tail<span class="w"> </span>-n<span class="w"> </span><span class="m">1</span><s
 </pre></div>
 </div>
 <p><code class="docutils literal notranslate"><span class="pre">less</span></code> の画面ではSpaceで先へ進み、<code class="docutils literal notranslate"><span class="pre">b</span></code> で戻り、<code class="docutils literal notranslate"><span class="pre">q</span></code> で終了する。ログが増えた場合には、名前を探す操作と内容を探す操作を使い分けよう。</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>find<span class="w"> </span>.<span class="w"> </span>-name<span class="w"> </span><span class="s1">'*.jl'</span>
-grep<span class="w"> </span><span class="s1">'absolute_error'</span><span class="w"> </span>logs/run_n10.log
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>find<span class="w"> </span>.<span class="w"> </span>-name<span class="w"> </span><span class="s1">&#39;*.jl&#39;</span>
+grep<span class="w"> </span><span class="s1">&#39;absolute_error&#39;</span><span class="w"> </span>logs/run_n10.log
 </pre></div>
 </div>
 <p><code class="docutils literal notranslate"><span class="pre">find</span></code> は現在地 <code class="docutils literal notranslate"><span class="pre">.</span></code> とその下の階層から、名前が <code class="docutils literal notranslate"><span class="pre">.jl</span></code> で終わるファイルなどを探す。この例では <code class="docutils literal notranslate"><span class="pre">./src/decay.jl</span></code> が見つかる。<code class="docutils literal notranslate"><span class="pre">*</span></code> は任意の長さの文字列に対応する記号であり、ここでは引用符を付けて検索条件をそのまま <code class="docutils literal notranslate"><span class="pre">find</span></code> に渡している。<code class="docutils literal notranslate"><span class="pre">grep</span></code> は指定した文字列を含む行をファイルの<strong>内容</strong>から探す。後者では絶対誤差の行が取り出される。</p>
@@ -826,7 +818,7 @@ cat<span class="w"> </span>logs/run_latest.log
 <section id="id17">
 <h3><span class="section-number">2.12.1. </span>パイプで出力を次のコマンドへ渡す<a class="headerlink" href="#id17" title="Link to this heading">#</a></h3>
 <p><code class="docutils literal notranslate"><span class="pre">&gt;</span></code> が出力をファイルへ保存するのに対して、<strong>パイプ</strong> <code class="docutils literal notranslate"><span class="pre">|</span></code> は、あるコマンドの標準出力を次のコマンドの入力へ渡す。</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>grep<span class="w"> </span><span class="s1">'absolute_error'</span><span class="w"> </span>logs/run_n10.log<span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>grep<span class="w"> </span><span class="s1">&#39;absolute_error&#39;</span><span class="w"> </span>logs/run_n10.log<span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
 </pre></div>
 </div>
 <p>この例では、絶対誤差を含む行を取り出し、その行数を <code class="docutils literal notranslate"><span class="pre">wc</span> <span class="pre">-l</span></code> で数える。本章のログなら1行である。ここで数えているのは行数であり、誤差の値ではない。</p>
@@ -834,7 +826,7 @@ cat<span class="w"> </span>logs/run_latest.log
 <section id="path">
 <h3><span class="section-number">2.12.2. </span>PATHはコマンドの探索先<a class="headerlink" href="#path" title="Link to this heading">#</a></h3>
 <p>シェルやプログラムが参照する設定値の一部を<strong>環境変数</strong>という。代表的な <code class="docutils literal notranslate"><span class="pre">PATH</span></code> は、外部コマンドを探すディレクトリの一覧である。</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="nb">echo</span><span class="w"> </span><span class="s2">"</span><span class="nv">$PATH</span><span class="s2">"</span>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="nb">echo</span><span class="w"> </span><span class="s2">&quot;</span><span class="nv">$PATH</span><span class="s2">&quot;</span>
 <span class="nb">command</span><span class="w"> </span>-v<span class="w"> </span>julia
 </pre></div>
 </div>
@@ -951,15 +943,14 @@ cat<span class="w"> </span>logs/run_latest.log
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
-  <div class="sidebar-secondary-item"><div
-    id="pst-page-navigation-heading-2"
-    class="page-toc tocsection onthispage">
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> 目次
   </div>
-  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
-    <ul class="pst-show_toc_level nav section-nav flex-column">
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id1">2.1. この章の目標</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id2">2.2. Linux・ターミナル・シェルの違い</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id2">2.2. Linux・ターミナル・シェルの違い</a><ul class="visible nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id3">2.2.1. コマンドを入力する場所を用意する</a></li>
 </ul>
 </li>
@@ -967,13 +958,13 @@ cat<span class="w"> </span>logs/run_latest.log
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id5">2.4. ファイルの場所を表す：ディレクトリとパス</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id6">2.5. 計算用の作業場所を作る</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id7">2.6. メモを作り、コピーと保存先を確かめる</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id8">2.7. 第1章の計算をファイルに保存して実行する</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id8">2.7. 第1章の計算をファイルに保存して実行する</a><ul class="visible nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#julia">2.7.1. Juliaの起動を確認する</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id9">2.7.2. テキストエディタでコードを保存する</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id10">2.7.3. 保存したファイルを指定して実行する</a></li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id11">2.8. 計算条件と結果をログに残す</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id11">2.8. 計算条件と結果をログに残す</a><ul class="visible nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id12">2.8.1. 上書きと追記</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id13">2.8.2. エラーメッセージも記録する</a></li>
 </ul>
@@ -981,7 +972,7 @@ cat<span class="w"> </span>logs/run_latest.log
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id14">2.9. 必要な記録を探して読む</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id15">2.10. うまくいかないときは、何を確認するか</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#clubsuit">2.11. <span class="math notranslate nohighlight">\(\clubsuit\)</span> 同じ手順をまとめて実行する</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id16">2.12. <span class="math notranslate nohighlight">\(\clubsuit\)</span> 出力の組み合わせと実行環境の確認</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id16">2.12. <span class="math notranslate nohighlight">\(\clubsuit\)</span> 出力の組み合わせと実行環境の確認</a><ul class="visible nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id17">2.12.1. パイプで出力を次のコマンドへ渡す</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#path">2.12.2. PATHはコマンドの探索先</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id18">2.12.3. 実行中のプログラムを確認する</a></li>
@@ -1028,8 +1019,8 @@ cat<span class="w"> </span>logs/run_latest.log
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+  <script defer src="../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf"></script>
 
   <footer class="bd-footer">
   </footer>
