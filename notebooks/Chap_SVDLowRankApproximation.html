@@ -27,34 +27,34 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=a3416100" />
-    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=8c577342" />
   
   <!-- So that users can add custom icons -->
-  <script src="../_static/scripts/fontawesome.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf" />
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
 
     <script src="../_static/documentation_options.js?v=1cf7f4d9"></script>
     <script src="../_static/doctools.js?v=9a2dae69"></script>
     <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../_static/copybutton.js?v=f281be69"></script>
-    <script src="../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
-    <script>let toggleHintShow = 'Click to show';</script>
-    <script>let toggleHintHide = 'Click to hide';</script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'クリックして表示';</script>
+    <script>let toggleHintHide = 'クリックして非表示';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="../_static/togglebutton.js?v=4a39c7ea"></script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
     <script src="../_static/translations.js?v=91613774"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script src="../_static/design-tabs.js?v=f930bc37"></script>
@@ -65,6 +65,7 @@
     <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'notebooks/Chap_SVDLowRankApproximation';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="索引" href="../genindex.html" />
     <link rel="search" title="検索" href="../search.html" />
     <link rel="next" title="13. Fourier解析とFourier回帰" href="Chap_FourierAnalysis.html" />
@@ -72,20 +73,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="ja"/>
   <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
   </head>
-  
-  
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
-
+  <body data-default-mode="">
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">本文へスキップ</a></div>
+
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
     <i class="fa-solid fa-arrow-up"></i>トップに戻る</button>
-
+  
+  
+  
   
   <dialog id="pst-search-dialog">
     
@@ -111,7 +118,7 @@
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
     </header>
   
 
@@ -289,7 +296,7 @@
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
   title="全画面モード"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -313,7 +320,7 @@
 <button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="検索" aria-label="検索" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
 </button>
-<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
 </button>
 </div></div>
@@ -335,14 +342,14 @@
                 <h2> 目次 </h2>
             </div>
             <nav aria-label="Page">
-                <ul class="visible nav section-nav flex-column">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id2">12.1. この章の目標</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id3">12.2. 特異値分解：入力と出力の方向を組にする</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id4">12.3. 階数と条件数を特異値から読む</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id5">12.4. 最良低ランク近似</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pca">12.5. PCA：データのばらつきをよく表す方向</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#clubsuit">12.6. <span class="math notranslate nohighlight">\(\clubsuit\)</span> 擬似逆と小さな特異値</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id6">12.7. <span class="math notranslate nohighlight">\(\clubsuit\)</span> 多次元配列への拡張</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id6">12.7. <span class="math notranslate nohighlight">\(\clubsuit\)</span> 多次元配列への拡張</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#tuckerhosvd">12.7.1. Tucker分解とHOSVD</a></li>
 </ul>
 </li>
@@ -391,7 +398,8 @@ A=U\Sigma V^T
 \]</div>
 <p>という <strong>特異値分解（SVD）</strong> になる。完全な分解では <span class="math notranslate nohighlight">\(U\)</span> は <span class="math notranslate nohighlight">\(m\times m\)</span>、<span class="math notranslate nohighlight">\(V\)</span> は <span class="math notranslate nohighlight">\(n\times n\)</span> の直交行列、<span class="math notranslate nohighlight">\(\Sigma\)</span> は <span class="math notranslate nohighlight">\(m\times n\)</span> の対角形の行列である。</p>
 <figure class="align-default" id="fig-learning-svd-action">
-<a class="reference internal image-reference" href="../_images/learning_svd_action.svg"><img alt="SVDの行列積を右から順に作用させる。入力をVの方向で表し、特異値で伸縮し、Uの方向で出力を組み立てる。" src="../_images/learning_svd_action.svg" style="width: 95%;" /></a>
+<a class="reference internal image-reference" href="../_images/learning_svd_action.svg"><img alt="SVDの行列積を右から順に作用させる。入力をVの方向で表し、特異値で伸縮し、Uの方向で出力を組み立てる。" src="../_images/learning_svd_action.svg" style="width: 95%;" />
+</a>
 <figcaption>
 <p><span class="caption-number">図 12.1 </span><span class="caption-text"><span class="math notranslate nohighlight">\(Ax=U\Sigma V^T x\)</span> を計算する順序を左から右に描いた。まず入力を <span class="math notranslate nohighlight">\(v_j\)</span> 方向の成分に分け、各成分を <span class="math notranslate nohighlight">\(\sigma_j\)</span> 倍して、<span class="math notranslate nohighlight">\(u_j\)</span> 方向に組み立てる。長方形行列では <span class="math notranslate nohighlight">\(\Sigma\)</span> が成分数も合わせる。最初の例では、第1入力方向は3倍、第2入力方向は1倍され、出力の第3成分は0になる。</span><a class="headerlink" href="#fig-learning-svd-action" title="Link to this image">#</a></p>
 </figcaption>
@@ -404,10 +412,10 @@ A=U\Sigma V^T
 
 <span class="n">A</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="mf">3.0</span><span class="w"> </span><span class="mf">0.0</span><span class="p">;</span><span class="w"> </span><span class="mf">0.0</span><span class="w"> </span><span class="mf">1.0</span><span class="p">;</span><span class="w"> </span><span class="mf">0.0</span><span class="w"> </span><span class="mf">0.0</span><span class="p">]</span>
 <span class="n">F</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">svd</span><span class="p">(</span><span class="n">A</span><span class="p">;</span><span class="w"> </span><span class="n">full</span><span class="o">=</span><span class="nb">false</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;因子の大きさ = &quot;</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="n">size</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">U</span><span class="p">),</span><span class="w"> </span><span class="n">length</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">S</span><span class="p">),</span><span class="w"> </span><span class="n">size</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">Vt</span><span class="p">)))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;特異値 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">F</span><span class="o">.</span><span class="n">S</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;再構成相対誤差 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">A</span><span class="o">-</span><span class="n">F</span><span class="o">.</span><span class="n">U</span><span class="o">*</span><span class="n">Diagonal</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">S</span><span class="p">)</span><span class="o">*</span><span class="n">F</span><span class="o">.</span><span class="n">Vt</span><span class="p">)</span><span class="o">/</span><span class="n">norm</span><span class="p">(</span><span class="n">A</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;U列の直交性 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">U</span><span class="o">&#39;</span><span class="n">F</span><span class="o">.</span><span class="n">U</span><span class="o">-</span><span class="n">I</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"因子の大きさ = "</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="n">size</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">U</span><span class="p">),</span><span class="w"> </span><span class="n">length</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">S</span><span class="p">),</span><span class="w"> </span><span class="n">size</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">Vt</span><span class="p">)))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"特異値 = "</span><span class="p">,</span><span class="w"> </span><span class="n">F</span><span class="o">.</span><span class="n">S</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"再構成相対誤差 = "</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">A</span><span class="o">-</span><span class="n">F</span><span class="o">.</span><span class="n">U</span><span class="o">*</span><span class="n">Diagonal</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">S</span><span class="p">)</span><span class="o">*</span><span class="n">F</span><span class="o">.</span><span class="n">Vt</span><span class="p">)</span><span class="o">/</span><span class="n">norm</span><span class="p">(</span><span class="n">A</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"U列の直交性 = "</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">U</span><span class="o">'</span><span class="n">F</span><span class="o">.</span><span class="n">U</span><span class="o">-</span><span class="n">I</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -443,10 +451,10 @@ U列の直交性 = 0.0
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="n">A</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Diagonal</span><span class="p">([</span><span class="mf">1.0</span><span class="p">,</span><span class="mf">1e-4</span><span class="p">,</span><span class="mf">1e-8</span><span class="p">])</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;特異値 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">svdvals</span><span class="p">(</span><span class="n">A</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;cond(A) = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">cond</span><span class="p">(</span><span class="n">A</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;rank(A) = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">rank</span><span class="p">(</span><span class="n">A</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;rank(A&#39;A) = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">rank</span><span class="p">(</span><span class="n">A</span><span class="o">&#39;</span><span class="n">A</span><span class="p">),</span><span class="w"> </span><span class="s">&quot;  # A&#39;Aでは小さい特異値が二乗される&quot;</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"特異値 = "</span><span class="p">,</span><span class="w"> </span><span class="n">svdvals</span><span class="p">(</span><span class="n">A</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"cond(A) = "</span><span class="p">,</span><span class="w"> </span><span class="n">cond</span><span class="p">(</span><span class="n">A</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"rank(A) = "</span><span class="p">,</span><span class="w"> </span><span class="n">rank</span><span class="p">(</span><span class="n">A</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"rank(A'A) = "</span><span class="p">,</span><span class="w"> </span><span class="n">rank</span><span class="p">(</span><span class="n">A</span><span class="o">'</span><span class="n">A</span><span class="p">),</span><span class="w"> </span><span class="s">"  # A'Aでは小さい特異値が二乗される"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -454,7 +462,7 @@ U列の直交性 = 0.0
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>特異値 = [1.0, 0.0001, 1.0e-8]
 cond(A) = 1.0e8
 rank(A) = 3
-rank(A&#39;A) = 2  # A&#39;Aでは小さい特異値が二乗される
+rank(A'A) = 2  # A'Aでは小さい特異値が二乗される
 </pre></div>
 </div>
 </div>
@@ -486,7 +494,7 @@ A=\sum_{j=1}^{p}\sigma_j u_jv_j^*.
 <span class="k">for</span><span class="w"> </span><span class="n">k</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">2</span><span class="p">,</span><span class="mi">3</span><span class="p">)</span>
 <span class="w">    </span><span class="n">Ak</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">F_rank</span><span class="o">.</span><span class="n">U</span><span class="p">[</span><span class="o">:</span><span class="p">,</span><span class="mi">1</span><span class="o">:</span><span class="n">k</span><span class="p">]</span><span class="o">*</span><span class="n">Diagonal</span><span class="p">(</span><span class="n">F_rank</span><span class="o">.</span><span class="n">S</span><span class="p">[</span><span class="mi">1</span><span class="o">:</span><span class="n">k</span><span class="p">])</span><span class="o">*</span><span class="n">F_rank</span><span class="o">.</span><span class="n">Vt</span><span class="p">[</span><span class="mi">1</span><span class="o">:</span><span class="n">k</span><span class="p">,</span><span class="o">:</span><span class="p">]</span>
 <span class="w">    </span><span class="n">predicted</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">sqrt</span><span class="p">(</span><span class="n">sum</span><span class="p">(</span><span class="n">abs2</span><span class="p">,</span><span class="n">F_rank</span><span class="o">.</span><span class="n">S</span><span class="p">[</span><span class="n">k</span><span class="o">+</span><span class="mi">1</span><span class="o">:</span><span class="k">end</span><span class="p">]))</span>
-<span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="s">&quot;残す項数=</span><span class="si">$k</span><span class="s">: 誤差=&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">A_rank</span><span class="o">-</span><span class="n">Ak</span><span class="p">),</span><span class="w"> </span><span class="s">&quot;, 捨てた特異値からの予測=&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">predicted</span><span class="p">)</span>
+<span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="s">"残す項数=</span><span class="si">$k</span><span class="s">: 誤差="</span><span class="p">,</span><span class="w"> </span><span class="n">norm</span><span class="p">(</span><span class="n">A_rank</span><span class="o">-</span><span class="n">Ak</span><span class="p">),</span><span class="w"> </span><span class="s">", 捨てた特異値からの予測="</span><span class="p">,</span><span class="w"> </span><span class="n">predicted</span><span class="p">)</span>
 <span class="k">end</span>
 </pre></div>
 </div>
@@ -500,17 +508,17 @@ A=\sum_{j=1}^{p}\sigma_j u_jv_j^*.
 </div>
 </div>
 <div class="cell tag_hide-input tag_understanding-plot docutils container">
-<details class="hide above-input">
+<details class="admonition hide above-input">
 <summary aria-label="Toggle hidden content">
-<span class="collapsed">Show code cell source</span>
-<span class="expanded">Hide code cell source</span>
+<p class="collapsed admonition-title">Show code cell source</p>
+<p class="expanded admonition-title">Hide code cell source</p>
 </summary>
 <div class="cell_input docutils container">
-<div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="c"># 初回のみ: import Pkg; Pkg.add(&quot;CairoMakie&quot;)</span>
+<div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="c"># 初回のみ: import Pkg; Pkg.add("CairoMakie")</span>
 <span class="k">using</span><span class="w"> </span><span class="n">CairoMakie</span>
-<span class="n">CairoMakie</span><span class="o">.</span><span class="n">activate!</span><span class="p">(</span><span class="n">type</span><span class="o">=</span><span class="s">&quot;svg&quot;</span><span class="p">)</span>
+<span class="n">CairoMakie</span><span class="o">.</span><span class="n">activate!</span><span class="p">(</span><span class="n">type</span><span class="o">=</span><span class="s">"svg"</span><span class="p">)</span>
 <span class="n">set_theme!</span><span class="p">(</span><span class="n">Theme</span><span class="p">(</span><span class="n">fontsize</span><span class="o">=</span><span class="mi">16</span><span class="p">,</span><span class="w"> </span><span class="n">linewidth</span><span class="o">=</span><span class="mf">2.5</span><span class="p">))</span>
-<span class="n">figure_dir</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">isdir</span><span class="p">(</span><span class="s">&quot;pic&quot;</span><span class="p">)</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="s">&quot;pic&quot;</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">joinpath</span><span class="p">(</span><span class="s">&quot;..&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;pic&quot;</span><span class="p">)</span>
+<span class="n">figure_dir</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">isdir</span><span class="p">(</span><span class="s">"pic"</span><span class="p">)</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="s">"pic"</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">joinpath</span><span class="p">(</span><span class="s">".."</span><span class="p">,</span><span class="w"> </span><span class="s">"pic"</span><span class="p">)</span>
 
 <span class="k">using</span><span class="w"> </span><span class="n">LinearAlgebra</span>
 
@@ -519,28 +527,28 @@ A=\sum_{j=1}^{p}\sigma_j u_jv_j^*.
 <span class="n">g2</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">exp</span><span class="o">.</span><span class="p">(</span><span class="o">-</span><span class="p">((</span><span class="n">x_svd</span><span class="w"> </span><span class="o">.-</span><span class="w"> </span><span class="mf">0.9</span><span class="p">)</span><span class="o">.^</span><span class="mi">2</span><span class="p">)</span><span class="w"> </span><span class="o">./</span><span class="w"> </span><span class="mf">0.20</span><span class="p">)</span>
 <span class="n">h1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">exp</span><span class="o">.</span><span class="p">(</span><span class="o">-</span><span class="p">((</span><span class="n">x_svd</span><span class="w"> </span><span class="o">.-</span><span class="w"> </span><span class="mf">0.5</span><span class="p">)</span><span class="o">.^</span><span class="mi">2</span><span class="p">)</span><span class="w"> </span><span class="o">./</span><span class="w"> </span><span class="mf">0.50</span><span class="p">)</span>
 <span class="n">h2</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">sin</span><span class="o">.</span><span class="p">(</span><span class="mi">2</span><span class="nb">π</span><span class="w"> </span><span class="o">.*</span><span class="w"> </span><span class="p">(</span><span class="n">x_svd</span><span class="w"> </span><span class="o">.+</span><span class="w"> </span><span class="mi">2</span><span class="p">)</span><span class="w"> </span><span class="o">./</span><span class="w"> </span><span class="mi">4</span><span class="p">)</span>
-<span class="n">M_svd</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">g1</span><span class="o">*</span><span class="n">g2</span><span class="o">&#39;</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mf">0.75</span><span class="o">*</span><span class="n">g2</span><span class="o">*</span><span class="n">h1</span><span class="o">&#39;</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mf">0.25</span><span class="o">*</span><span class="n">h2</span><span class="o">*</span><span class="n">h2</span><span class="o">&#39;</span>
+<span class="n">M_svd</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">g1</span><span class="o">*</span><span class="n">g2</span><span class="o">'</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mf">0.75</span><span class="o">*</span><span class="n">g2</span><span class="o">*</span><span class="n">h1</span><span class="o">'</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mf">0.25</span><span class="o">*</span><span class="n">h2</span><span class="o">*</span><span class="n">h2</span><span class="o">'</span>
 <span class="n">F_svd_plot</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">svd</span><span class="p">(</span><span class="n">M_svd</span><span class="p">)</span>
 <span class="n">color_limit_svd</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">maximum</span><span class="p">(</span><span class="n">abs</span><span class="p">,</span><span class="w"> </span><span class="n">M_svd</span><span class="p">)</span>
 
 <span class="k">function</span><span class="w"> </span><span class="n">rank_approximation</span><span class="p">(</span><span class="n">F</span><span class="p">,</span><span class="w"> </span><span class="n">r</span><span class="p">)</span>
-<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">F</span><span class="o">.</span><span class="n">U</span><span class="p">[</span><span class="o">:</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="o">:</span><span class="n">r</span><span class="p">]</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">Diagonal</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">S</span><span class="p">[</span><span class="mi">1</span><span class="o">:</span><span class="n">r</span><span class="p">])</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">F</span><span class="o">.</span><span class="n">V</span><span class="p">[</span><span class="o">:</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="o">:</span><span class="n">r</span><span class="p">]</span><span class="o">&#39;</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">F</span><span class="o">.</span><span class="n">U</span><span class="p">[</span><span class="o">:</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="o">:</span><span class="n">r</span><span class="p">]</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">Diagonal</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">S</span><span class="p">[</span><span class="mi">1</span><span class="o">:</span><span class="n">r</span><span class="p">])</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">F</span><span class="o">.</span><span class="n">V</span><span class="p">[</span><span class="o">:</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="o">:</span><span class="n">r</span><span class="p">]</span><span class="o">'</span>
 <span class="k">end</span>
 
 <span class="n">fig_svd</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Figure</span><span class="p">(</span><span class="n">size</span><span class="o">=</span><span class="p">(</span><span class="mi">980</span><span class="p">,</span><span class="w"> </span><span class="mi">760</span><span class="p">))</span>
 <span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="n">position</span><span class="p">,</span><span class="w"> </span><span class="n">matrix</span><span class="p">,</span><span class="w"> </span><span class="n">title</span><span class="p">)</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="p">(</span>
-<span class="w">    </span><span class="p">((</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">),</span><span class="w"> </span><span class="n">M_svd</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;original matrix&quot;</span><span class="p">),</span>
-<span class="w">    </span><span class="p">((</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">),</span><span class="w"> </span><span class="n">rank_approximation</span><span class="p">(</span><span class="n">F_svd_plot</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">),</span><span class="w"> </span><span class="s">&quot;rank 1&quot;</span><span class="p">),</span>
-<span class="w">    </span><span class="p">((</span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">),</span><span class="w"> </span><span class="n">rank_approximation</span><span class="p">(</span><span class="n">F_svd_plot</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">),</span><span class="w"> </span><span class="s">&quot;rank 2&quot;</span><span class="p">))</span>
+<span class="w">    </span><span class="p">((</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">),</span><span class="w"> </span><span class="n">M_svd</span><span class="p">,</span><span class="w"> </span><span class="s">"original matrix"</span><span class="p">),</span>
+<span class="w">    </span><span class="p">((</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">),</span><span class="w"> </span><span class="n">rank_approximation</span><span class="p">(</span><span class="n">F_svd_plot</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">),</span><span class="w"> </span><span class="s">"rank 1"</span><span class="p">),</span>
+<span class="w">    </span><span class="p">((</span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">),</span><span class="w"> </span><span class="n">rank_approximation</span><span class="p">(</span><span class="n">F_svd_plot</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">),</span><span class="w"> </span><span class="s">"rank 2"</span><span class="p">))</span>
 <span class="w">    </span><span class="n">ax</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Axis</span><span class="p">(</span><span class="n">fig_svd</span><span class="p">[</span><span class="n">position</span><span class="o">...</span><span class="p">];</span><span class="w"> </span><span class="n">title</span><span class="o">=</span><span class="n">title</span><span class="p">,</span><span class="w"> </span><span class="n">aspect</span><span class="o">=</span><span class="n">DataAspect</span><span class="p">())</span>
 <span class="w">    </span><span class="n">heatmap!</span><span class="p">(</span><span class="n">ax</span><span class="p">,</span><span class="w"> </span><span class="n">matrix</span><span class="p">;</span><span class="w"> </span><span class="n">colormap</span><span class="o">=</span><span class="ss">:vik</span><span class="p">,</span>
 <span class="w">        </span><span class="n">colorrange</span><span class="o">=</span><span class="p">(</span><span class="o">-</span><span class="n">color_limit_svd</span><span class="p">,</span><span class="w"> </span><span class="n">color_limit_svd</span><span class="p">),</span><span class="w"> </span><span class="n">rasterize</span><span class="o">=</span><span class="nb">true</span><span class="p">)</span>
 <span class="w">    </span><span class="n">hidedecorations!</span><span class="p">(</span><span class="n">ax</span><span class="p">)</span>
 <span class="k">end</span>
-<span class="n">ax_singular</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Axis</span><span class="p">(</span><span class="n">fig_svd</span><span class="p">[</span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">];</span><span class="w"> </span><span class="n">xlabel</span><span class="o">=</span><span class="s">&quot;index&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">ylabel</span><span class="o">=</span><span class="s">&quot;singular value&quot;</span><span class="p">,</span>
-<span class="w">    </span><span class="n">yscale</span><span class="o">=</span><span class="n">log10</span><span class="p">,</span><span class="w"> </span><span class="n">title</span><span class="o">=</span><span class="s">&quot;singular-value decay&quot;</span><span class="p">)</span>
+<span class="n">ax_singular</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Axis</span><span class="p">(</span><span class="n">fig_svd</span><span class="p">[</span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">];</span><span class="w"> </span><span class="n">xlabel</span><span class="o">=</span><span class="s">"index"</span><span class="p">,</span><span class="w"> </span><span class="n">ylabel</span><span class="o">=</span><span class="s">"singular value"</span><span class="p">,</span>
+<span class="w">    </span><span class="n">yscale</span><span class="o">=</span><span class="n">log10</span><span class="p">,</span><span class="w"> </span><span class="n">title</span><span class="o">=</span><span class="s">"singular-value decay"</span><span class="p">)</span>
 <span class="n">scatterlines!</span><span class="p">(</span><span class="n">ax_singular</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="o">:</span><span class="mi">12</span><span class="p">,</span><span class="w"> </span><span class="n">max</span><span class="o">.</span><span class="p">(</span><span class="n">F_svd_plot</span><span class="o">.</span><span class="n">S</span><span class="p">[</span><span class="mi">1</span><span class="o">:</span><span class="mi">12</span><span class="p">],</span><span class="w"> </span><span class="n">eps</span><span class="p">());</span><span class="w"> </span><span class="n">color</span><span class="o">=</span><span class="ss">:tomato</span><span class="p">)</span>
-<span class="n">save</span><span class="p">(</span><span class="n">joinpath</span><span class="p">(</span><span class="n">figure_dir</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;svd_low_rank_approximation.svg&quot;</span><span class="p">),</span><span class="w"> </span><span class="n">fig_svd</span><span class="p">)</span>
+<span class="n">save</span><span class="p">(</span><span class="n">joinpath</span><span class="p">(</span><span class="n">figure_dir</span><span class="p">,</span><span class="w"> </span><span class="s">"svd_low_rank_approximation.svg"</span><span class="p">),</span><span class="w"> </span><span class="n">fig_svd</span><span class="p">)</span>
 <span class="n">fig_svd</span>
 </pre></div>
 </div>
@@ -548,7 +556,8 @@ A=\sum_{j=1}^{p}\sigma_j u_jv_j^*.
 </details>
 </div>
 <figure class="align-default" id="fig-svd-low-rank-approximation">
-<a class="reference internal image-reference" href="../_images/svd_low_rank_approximation.svg"><img alt="行列の低ランク近似と特異値の減衰" src="../_images/svd_low_rank_approximation.svg" style="width: 85%;" /></a>
+<a class="reference internal image-reference" href="../_images/svd_low_rank_approximation.svg"><img alt="行列の低ランク近似と特異値の減衰" src="../_images/svd_low_rank_approximation.svg" style="width: 85%;" />
+</a>
 <figcaption>
 <p><span class="caption-number">図 12.2 </span><span class="caption-text">この図では空間パターンを見るために、3個の外積から作った別の <span class="math notranslate nohighlight">\(90\times90\)</span> 行列を使う。数学的な階数は高々3で、それ以降の微小な特異値は丸めの影響である。特異値が急速に減少する行列では、少数の外積だけでも主要な空間パターンを再現できる。ランクを増やすと細部が戻る一方、保存すべきベクトル数も増える。</span><a class="headerlink" href="#fig-svd-low-rank-approximation" title="Link to this image">#</a></p>
 </figcaption>
@@ -572,8 +581,8 @@ X_c=U\Sigma V^T
 <span class="n">Xc</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">X</span><span class="w"> </span><span class="o">.-</span><span class="w"> </span><span class="n">mean</span><span class="p">(</span><span class="n">X</span><span class="p">,</span><span class="n">dims</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 <span class="n">F</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">svd</span><span class="p">(</span><span class="n">Xc</span><span class="p">;</span><span class="w"> </span><span class="n">full</span><span class="o">=</span><span class="nb">false</span><span class="p">)</span>
 <span class="n">explained</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">F</span><span class="o">.</span><span class="n">S</span><span class="o">.^</span><span class="mi">2</span><span class="o">/</span><span class="n">sum</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">S</span><span class="o">.^</span><span class="mi">2</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;説明分散比 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="o">.</span><span class="p">(</span><span class="n">explained</span><span class="p">,</span><span class="n">digits</span><span class="o">=</span><span class="mi">4</span><span class="p">))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;第1主成分方向 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="o">.</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">V</span><span class="p">[</span><span class="o">:</span><span class="p">,</span><span class="mi">1</span><span class="p">],</span><span class="n">digits</span><span class="o">=</span><span class="mi">4</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"説明分散比 = "</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="o">.</span><span class="p">(</span><span class="n">explained</span><span class="p">,</span><span class="n">digits</span><span class="o">=</span><span class="mi">4</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"第1主成分方向 = "</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="o">.</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">V</span><span class="p">[</span><span class="o">:</span><span class="p">,</span><span class="mi">1</span><span class="p">],</span><span class="n">digits</span><span class="o">=</span><span class="mi">4</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -610,7 +619,7 @@ X_{(n)}\in\mathbb{R}^{I_n\times\prod_{j\ne n}I_j}
 
 <span class="n">X</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">reshape</span><span class="p">(</span><span class="n">collect</span><span class="p">(</span><span class="mf">1.0</span><span class="o">:</span><span class="mf">24.0</span><span class="p">),</span><span class="mi">2</span><span class="p">,</span><span class="mi">3</span><span class="p">,</span><span class="mi">4</span><span class="p">)</span>
 <span class="k">for</span><span class="w"> </span><span class="n">mode</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="mi">1</span><span class="o">:</span><span class="mi">3</span>
-<span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="s">&quot;mode-</span><span class="si">$mode</span><span class="s"> unfolding: &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">size</span><span class="p">(</span><span class="n">unfold</span><span class="p">(</span><span class="n">X</span><span class="p">,</span><span class="n">mode</span><span class="p">)))</span>
+<span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="s">"mode-</span><span class="si">$mode</span><span class="s"> unfolding: "</span><span class="p">,</span><span class="w"> </span><span class="n">size</span><span class="p">(</span><span class="n">unfold</span><span class="p">(</span><span class="n">X</span><span class="p">,</span><span class="n">mode</span><span class="p">)))</span>
 <span class="k">end</span>
 </pre></div>
 </div>
@@ -726,19 +735,20 @@ mode-3 unfolding: (4, 6)
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
-  <div class="sidebar-secondary-item">
-  <div class="page-toc tocsection onthispage">
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> 目次
   </div>
-  <nav class="bd-toc-nav page-toc">
-    <ul class="visible nav section-nav flex-column">
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id2">12.1. この章の目標</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id3">12.2. 特異値分解：入力と出力の方向を組にする</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id4">12.3. 階数と条件数を特異値から読む</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id5">12.4. 最良低ランク近似</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pca">12.5. PCA：データのばらつきをよく表す方向</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#clubsuit">12.6. <span class="math notranslate nohighlight">\(\clubsuit\)</span> 擬似逆と小さな特異値</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id6">12.7. <span class="math notranslate nohighlight">\(\clubsuit\)</span> 多次元配列への拡張</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id6">12.7. <span class="math notranslate nohighlight">\(\clubsuit\)</span> 多次元配列への拡張</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#tuckerhosvd">12.7.1. Tucker分解とHOSVD</a></li>
 </ul>
 </li>
@@ -782,8 +792,8 @@ mode-3 unfolding: (4, 6)
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
 
   <footer class="bd-footer">
   </footer>

@@ -27,34 +27,34 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=a3416100" />
-    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=8c577342" />
   
   <!-- So that users can add custom icons -->
-  <script src="../_static/scripts/fontawesome.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf" />
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
 
     <script src="../_static/documentation_options.js?v=1cf7f4d9"></script>
     <script src="../_static/doctools.js?v=9a2dae69"></script>
     <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../_static/copybutton.js?v=f281be69"></script>
-    <script src="../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
-    <script>let toggleHintShow = 'Click to show';</script>
-    <script>let toggleHintHide = 'Click to hide';</script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'クリックして表示';</script>
+    <script>let toggleHintHide = 'クリックして非表示';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="../_static/togglebutton.js?v=4a39c7ea"></script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
     <script src="../_static/translations.js?v=91613774"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script src="../_static/design-tabs.js?v=f930bc37"></script>
@@ -65,6 +65,7 @@
     <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'notebooks/Chap_IterativeLinearSystems';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="索引" href="../genindex.html" />
     <link rel="search" title="検索" href="../search.html" />
     <link rel="next" title="11. 固有値問題と反復法" href="Chap_EigenvalueProblems.html" />
@@ -72,20 +73,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="ja"/>
   <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
   </head>
-  
-  
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
-
+  <body data-default-mode="">
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">本文へスキップ</a></div>
+
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
     <i class="fa-solid fa-arrow-up"></i>トップに戻る</button>
-
+  
+  
+  
   
   <dialog id="pst-search-dialog">
     
@@ -111,7 +118,7 @@
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
     </header>
   
 
@@ -289,7 +296,7 @@
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
   title="全画面モード"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -313,7 +320,7 @@
 <button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="検索" aria-label="検索" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
 </button>
-<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
 </button>
 </div></div>
@@ -335,10 +342,10 @@
                 <h2> 目次 </h2>
             </div>
             <nav aria-label="Page">
-                <ul class="visible nav section-nav flex-column">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id2">10.1. この章の目標</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id3">10.2. 波及を1段ずつ足す：産業連関の反復計算</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id4">10.3. 残差で修正する：反復法の共通の形</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id4">10.3. 残差で修正する：反復法の共通の形</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id5">10.3.1. 2元の例を手で追う</a></li>
 </ul>
 </li>
@@ -420,14 +427,14 @@ x_3=d+Ad+A^2d,\qquad\ldots
 <span class="w">    </span><span class="n">x</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">zeros</span><span class="p">(</span><span class="n">length</span><span class="p">(</span><span class="n">d</span><span class="p">))</span>
 <span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="n">k</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="mi">1</span><span class="o">:</span><span class="n">nrounds</span>
 <span class="w">        </span><span class="n">x</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">d</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">A</span><span class="o">*</span><span class="n">x</span><span class="w">         </span><span class="c"># 波及をもう1段足す</span>
-<span class="w">        </span><span class="n">k</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="n">report</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">println</span><span class="p">(</span><span class="s">&quot;k=</span><span class="si">$k</span><span class="s">: x = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="o">.</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="n">digits</span><span class="o">=</span><span class="mi">2</span><span class="p">),</span><span class="w"> </span><span class="s">&quot;, 相対誤差 = &quot;</span><span class="p">,</span>
+<span class="w">        </span><span class="n">k</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="n">report</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">println</span><span class="p">(</span><span class="s">"k=</span><span class="si">$k</span><span class="s">: x = "</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="o">.</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="n">digits</span><span class="o">=</span><span class="mi">2</span><span class="p">),</span><span class="w"> </span><span class="s">", 相対誤差 = "</span><span class="p">,</span>
 <span class="w">                               </span><span class="n">round</span><span class="p">(</span><span class="n">norm</span><span class="p">(</span><span class="n">x</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">reference</span><span class="p">)</span><span class="o">/</span><span class="n">norm</span><span class="p">(</span><span class="n">reference</span><span class="p">),</span><span class="w"> </span><span class="n">sigdigits</span><span class="o">=</span><span class="mi">3</span><span class="p">))</span>
 <span class="w">    </span><span class="k">end</span>
 <span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">x</span>
 <span class="k">end</span>
 
 <span class="n">ripple_iteration</span><span class="p">(</span><span class="n">Ain</span><span class="p">,</span><span class="w"> </span><span class="n">d</span><span class="p">,</span><span class="w"> </span><span class="mi">30</span><span class="p">;</span><span class="w"> </span><span class="n">reference</span><span class="o">=</span><span class="n">x_direct</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;投入係数の列和の最大値 opnorm(Ain, 1) = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">opnorm</span><span class="p">(</span><span class="n">Ain</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"投入係数の列和の最大値 opnorm(Ain, 1) = "</span><span class="p">,</span><span class="w"> </span><span class="n">opnorm</span><span class="p">(</span><span class="n">Ain</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -554,14 +561,14 @@ x_i^{(k+1)}=\frac{1}{a_{ii}}\Bigl(b_i-\sum_{j\ne i}a_{ij}x_j^{(k)}\Bigr)
 <span class="w">    </span><span class="n">x</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">zeros</span><span class="p">(</span><span class="n">length</span><span class="p">(</span><span class="n">b</span><span class="p">))</span>
 <span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="n">k</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="mi">1</span><span class="o">:</span><span class="n">nsteps</span>
 <span class="w">        </span><span class="n">x</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">x</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">solve_M</span><span class="p">(</span><span class="n">b</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">A</span><span class="o">*</span><span class="n">x</span><span class="p">)</span>
-<span class="w">        </span><span class="n">println</span><span class="p">(</span><span class="s">&quot;  k=</span><span class="si">$k</span><span class="s">: x = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="o">.</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="n">digits</span><span class="o">=</span><span class="mi">4</span><span class="p">))</span>
+<span class="w">        </span><span class="n">println</span><span class="p">(</span><span class="s">"  k=</span><span class="si">$k</span><span class="s">: x = "</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="o">.</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="n">digits</span><span class="o">=</span><span class="mi">4</span><span class="p">))</span>
 <span class="w">    </span><span class="k">end</span>
 <span class="k">end</span>
 
 <span class="n">A_small</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="mf">4.0</span><span class="w"> </span><span class="mf">1.0</span><span class="p">;</span><span class="w"> </span><span class="mf">2.0</span><span class="w"> </span><span class="mf">5.0</span><span class="p">]</span>
 <span class="n">b_small</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="mf">9.0</span><span class="p">,</span><span class="w"> </span><span class="mf">9.0</span><span class="p">]</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;Jacobi法&quot;</span><span class="p">);</span><span class="w"> </span><span class="n">show_iterates</span><span class="p">(</span><span class="n">A_small</span><span class="p">,</span><span class="w"> </span><span class="n">b_small</span><span class="p">,</span><span class="w"> </span><span class="n">jacobi_solver</span><span class="p">,</span><span class="w"> </span><span class="mi">4</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;Gauss-Seidel法&quot;</span><span class="p">);</span><span class="w"> </span><span class="n">show_iterates</span><span class="p">(</span><span class="n">A_small</span><span class="p">,</span><span class="w"> </span><span class="n">b_small</span><span class="p">,</span><span class="w"> </span><span class="n">gauss_seidel_solver</span><span class="p">,</span><span class="w"> </span><span class="mi">4</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"Jacobi法"</span><span class="p">);</span><span class="w"> </span><span class="n">show_iterates</span><span class="p">(</span><span class="n">A_small</span><span class="p">,</span><span class="w"> </span><span class="n">b_small</span><span class="p">,</span><span class="w"> </span><span class="n">jacobi_solver</span><span class="p">,</span><span class="w"> </span><span class="mi">4</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"Gauss-Seidel法"</span><span class="p">);</span><span class="w"> </span><span class="n">show_iterates</span><span class="p">(</span><span class="n">A_small</span><span class="p">,</span><span class="w"> </span><span class="n">b_small</span><span class="p">,</span><span class="w"> </span><span class="n">gauss_seidel_solver</span><span class="p">,</span><span class="w"> </span><span class="mi">4</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -603,12 +610,12 @@ Gauss-Seidel法
 <div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="n">A_bad</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="mf">1.0</span><span class="w"> </span><span class="mf">2.0</span><span class="p">;</span><span class="w"> </span><span class="mf">3.0</span><span class="w"> </span><span class="mf">1.0</span><span class="p">]</span>
 <span class="n">b_bad</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="mf">3.0</span><span class="p">,</span><span class="w"> </span><span class="mf">4.0</span><span class="p">]</span><span class="w">                   </span><span class="c"># 解は (1, 1)</span>
 <span class="n">bad</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">stationary_iteration</span><span class="p">(</span><span class="n">A_bad</span><span class="p">,</span><span class="w"> </span><span class="n">b_bad</span><span class="p">,</span><span class="w"> </span><span class="n">jacobi_solver</span><span class="p">(</span><span class="n">A_bad</span><span class="p">);</span><span class="w"> </span><span class="n">maxiter</span><span class="o">=</span><span class="mi">8</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;相対残差の履歴 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="o">.</span><span class="p">(</span><span class="n">bad</span><span class="o">.</span><span class="n">history</span><span class="p">,</span><span class="w"> </span><span class="n">sigdigits</span><span class="o">=</span><span class="mi">3</span><span class="p">))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"相対残差の履歴 = "</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="o">.</span><span class="p">(</span><span class="n">bad</span><span class="o">.</span><span class="n">history</span><span class="p">,</span><span class="w"> </span><span class="n">sigdigits</span><span class="o">=</span><span class="mi">3</span><span class="p">))</span>
 
 <span class="n">A_swapped</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="mf">3.0</span><span class="w"> </span><span class="mf">1.0</span><span class="p">;</span><span class="w"> </span><span class="mf">1.0</span><span class="w"> </span><span class="mf">2.0</span><span class="p">]</span><span class="w">       </span><span class="c"># 2本の式の順番を入れ替えたもの</span>
 <span class="n">b_swapped</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="mf">4.0</span><span class="p">,</span><span class="w"> </span><span class="mf">3.0</span><span class="p">]</span>
 <span class="n">good</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">stationary_iteration</span><span class="p">(</span><span class="n">A_swapped</span><span class="p">,</span><span class="w"> </span><span class="n">b_swapped</span><span class="p">,</span><span class="w"> </span><span class="n">jacobi_solver</span><span class="p">(</span><span class="n">A_swapped</span><span class="p">);</span><span class="w"> </span><span class="n">rtol</span><span class="o">=</span><span class="mf">1e-10</span><span class="p">)</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;式を入れ替えた場合: 反復 &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">good</span><span class="o">.</span><span class="n">iterations</span><span class="p">,</span><span class="w"> </span><span class="s">&quot; 回, 解 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">good</span><span class="o">.</span><span class="n">x</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"式を入れ替えた場合: 反復 "</span><span class="p">,</span><span class="w"> </span><span class="n">good</span><span class="o">.</span><span class="n">iterations</span><span class="p">,</span><span class="w"> </span><span class="s">" 回, 解 = "</span><span class="p">,</span><span class="w"> </span><span class="n">good</span><span class="o">.</span><span class="n">x</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -639,15 +646,15 @@ Gauss-Seidel法
 <span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">kron</span><span class="p">(</span><span class="n">Im</span><span class="p">,</span><span class="w"> </span><span class="n">T</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">kron</span><span class="p">(</span><span class="n">T</span><span class="p">,</span><span class="w"> </span><span class="n">Im</span><span class="p">)</span><span class="w">     </span><span class="c"># 各行に 4 と -1 が並ぶ N×N 疎行列</span>
 <span class="k">end</span>
 
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;m=4 の行列の第6行の非零成分: &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">nonzeros</span><span class="p">(</span><span class="n">laplacian2d</span><span class="p">(</span><span class="mi">4</span><span class="p">)[</span><span class="mi">6</span><span class="p">,</span><span class="w"> </span><span class="o">:</span><span class="p">]))</span>
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;m | N | 非零成分数 | 条件数 | Jacobi | Gauss-Seidel&quot;</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"m=4 の行列の第6行の非零成分: "</span><span class="p">,</span><span class="w"> </span><span class="n">nonzeros</span><span class="p">(</span><span class="n">laplacian2d</span><span class="p">(</span><span class="mi">4</span><span class="p">)[</span><span class="mi">6</span><span class="p">,</span><span class="w"> </span><span class="o">:</span><span class="p">]))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"m | N | 非零成分数 | 条件数 | Jacobi | Gauss-Seidel"</span><span class="p">)</span>
 <span class="k">for</span><span class="w"> </span><span class="n">m</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="p">(</span><span class="mi">10</span><span class="p">,</span><span class="w"> </span><span class="mi">20</span><span class="p">,</span><span class="w"> </span><span class="mi">40</span><span class="p">)</span>
 <span class="w">    </span><span class="n">A_grid</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">laplacian2d</span><span class="p">(</span><span class="n">m</span><span class="p">)</span>
 <span class="w">    </span><span class="n">b_grid</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ones</span><span class="p">(</span><span class="n">m</span><span class="o">^</span><span class="mi">2</span><span class="p">)</span>
 <span class="w">    </span><span class="n">jac</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">stationary_iteration</span><span class="p">(</span><span class="n">A_grid</span><span class="p">,</span><span class="w"> </span><span class="n">b_grid</span><span class="p">,</span><span class="w"> </span><span class="n">jacobi_solver</span><span class="p">(</span><span class="n">A_grid</span><span class="p">);</span><span class="w"> </span><span class="n">rtol</span><span class="o">=</span><span class="mf">1e-6</span><span class="p">)</span>
 <span class="w">    </span><span class="n">gs</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">stationary_iteration</span><span class="p">(</span><span class="n">A_grid</span><span class="p">,</span><span class="w"> </span><span class="n">b_grid</span><span class="p">,</span><span class="w"> </span><span class="n">gauss_seidel_solver</span><span class="p">(</span><span class="n">A_grid</span><span class="p">);</span><span class="w"> </span><span class="n">rtol</span><span class="o">=</span><span class="mf">1e-6</span><span class="p">)</span>
-<span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="n">m</span><span class="p">,</span><span class="w"> </span><span class="s">&quot; | &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">m</span><span class="o">^</span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="s">&quot; | &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">nnz</span><span class="p">(</span><span class="n">A_grid</span><span class="p">),</span><span class="w"> </span><span class="s">&quot; | &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="p">(</span><span class="n">cond</span><span class="p">(</span><span class="kt">Matrix</span><span class="p">(</span><span class="n">A_grid</span><span class="p">)),</span><span class="w"> </span><span class="n">sigdigits</span><span class="o">=</span><span class="mi">3</span><span class="p">),</span>
-<span class="w">            </span><span class="s">&quot; | &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">jac</span><span class="o">.</span><span class="n">iterations</span><span class="p">,</span><span class="w"> </span><span class="s">&quot; | &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">gs</span><span class="o">.</span><span class="n">iterations</span><span class="p">)</span>
+<span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="n">m</span><span class="p">,</span><span class="w"> </span><span class="s">" | "</span><span class="p">,</span><span class="w"> </span><span class="n">m</span><span class="o">^</span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="s">" | "</span><span class="p">,</span><span class="w"> </span><span class="n">nnz</span><span class="p">(</span><span class="n">A_grid</span><span class="p">),</span><span class="w"> </span><span class="s">" | "</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="p">(</span><span class="n">cond</span><span class="p">(</span><span class="kt">Matrix</span><span class="p">(</span><span class="n">A_grid</span><span class="p">)),</span><span class="w"> </span><span class="n">sigdigits</span><span class="o">=</span><span class="mi">3</span><span class="p">),</span>
+<span class="w">            </span><span class="s">" | "</span><span class="p">,</span><span class="w"> </span><span class="n">jac</span><span class="o">.</span><span class="n">iterations</span><span class="p">,</span><span class="w"> </span><span class="s">" | "</span><span class="p">,</span><span class="w"> </span><span class="n">gs</span><span class="o">.</span><span class="n">iterations</span><span class="p">)</span>
 <span class="k">end</span>
 </pre></div>
 </div>
@@ -680,13 +687,13 @@ m | N | 非零成分数 | 条件数 | Jacobi | Gauss-Seidel
 <span class="w">    </span><span class="n">A_grid</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">laplacian2d</span><span class="p">(</span><span class="n">m</span><span class="p">)</span>
 <span class="w">    </span><span class="n">N</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">m</span><span class="o">^</span><span class="mi">2</span>
 <span class="w">    </span><span class="n">Random</span><span class="o">.</span><span class="n">seed!</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
-<span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="n">label</span><span class="p">,</span><span class="w"> </span><span class="n">x_true</span><span class="p">)</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="p">((</span><span class="s">&quot;滑らかな解&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">A_grid</span><span class="w"> </span><span class="o">\</span><span class="w"> </span><span class="n">ones</span><span class="p">(</span><span class="n">N</span><span class="p">)),</span><span class="w"> </span><span class="p">(</span><span class="s">&quot;ばらつく解&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">randn</span><span class="p">(</span><span class="n">N</span><span class="p">)))</span>
+<span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="n">label</span><span class="p">,</span><span class="w"> </span><span class="n">x_true</span><span class="p">)</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="p">((</span><span class="s">"滑らかな解"</span><span class="p">,</span><span class="w"> </span><span class="n">A_grid</span><span class="w"> </span><span class="o">\</span><span class="w"> </span><span class="n">ones</span><span class="p">(</span><span class="n">N</span><span class="p">)),</span><span class="w"> </span><span class="p">(</span><span class="s">"ばらつく解"</span><span class="p">,</span><span class="w"> </span><span class="n">randn</span><span class="p">(</span><span class="n">N</span><span class="p">)))</span>
 <span class="w">        </span><span class="n">b_grid</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">A_grid</span><span class="o">*</span><span class="n">x_true</span>
 <span class="w">        </span><span class="n">gs</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">stationary_iteration</span><span class="p">(</span><span class="n">A_grid</span><span class="p">,</span><span class="w"> </span><span class="n">b_grid</span><span class="p">,</span><span class="w"> </span><span class="n">gauss_seidel_solver</span><span class="p">(</span><span class="n">A_grid</span><span class="p">);</span><span class="w"> </span><span class="n">rtol</span><span class="o">=</span><span class="n">rtol</span><span class="p">)</span>
-<span class="w">        </span><span class="n">println</span><span class="p">(</span><span class="n">label</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;: 反復 &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">gs</span><span class="o">.</span><span class="n">iterations</span><span class="p">,</span><span class="w"> </span><span class="s">&quot; 回, 相対残差 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="p">(</span><span class="n">gs</span><span class="o">.</span><span class="n">history</span><span class="p">[</span><span class="k">end</span><span class="p">],</span><span class="w"> </span><span class="n">sigdigits</span><span class="o">=</span><span class="mi">3</span><span class="p">),</span>
-<span class="w">                </span><span class="s">&quot;, 相対誤差 = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="p">(</span><span class="n">norm</span><span class="p">(</span><span class="n">gs</span><span class="o">.</span><span class="n">x</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">x_true</span><span class="p">)</span><span class="o">/</span><span class="n">norm</span><span class="p">(</span><span class="n">x_true</span><span class="p">),</span><span class="w"> </span><span class="n">sigdigits</span><span class="o">=</span><span class="mi">3</span><span class="p">))</span>
+<span class="w">        </span><span class="n">println</span><span class="p">(</span><span class="n">label</span><span class="p">,</span><span class="w"> </span><span class="s">": 反復 "</span><span class="p">,</span><span class="w"> </span><span class="n">gs</span><span class="o">.</span><span class="n">iterations</span><span class="p">,</span><span class="w"> </span><span class="s">" 回, 相対残差 = "</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="p">(</span><span class="n">gs</span><span class="o">.</span><span class="n">history</span><span class="p">[</span><span class="k">end</span><span class="p">],</span><span class="w"> </span><span class="n">sigdigits</span><span class="o">=</span><span class="mi">3</span><span class="p">),</span>
+<span class="w">                </span><span class="s">", 相対誤差 = "</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="p">(</span><span class="n">norm</span><span class="p">(</span><span class="n">gs</span><span class="o">.</span><span class="n">x</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">x_true</span><span class="p">)</span><span class="o">/</span><span class="n">norm</span><span class="p">(</span><span class="n">x_true</span><span class="p">),</span><span class="w"> </span><span class="n">sigdigits</span><span class="o">=</span><span class="mi">3</span><span class="p">))</span>
 <span class="w">    </span><span class="k">end</span>
-<span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="s">&quot;条件数 × rtol = &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="p">(</span><span class="n">cond</span><span class="p">(</span><span class="kt">Matrix</span><span class="p">(</span><span class="n">A_grid</span><span class="p">))</span><span class="o">*</span><span class="n">rtol</span><span class="p">,</span><span class="w"> </span><span class="n">sigdigits</span><span class="o">=</span><span class="mi">3</span><span class="p">))</span>
+<span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="s">"条件数 × rtol = "</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="p">(</span><span class="n">cond</span><span class="p">(</span><span class="kt">Matrix</span><span class="p">(</span><span class="n">A_grid</span><span class="p">))</span><span class="o">*</span><span class="n">rtol</span><span class="p">,</span><span class="w"> </span><span class="n">sigdigits</span><span class="o">=</span><span class="mi">3</span><span class="p">))</span>
 <span class="k">end</span>
 <span class="n">compare_forward_errors</span><span class="p">(</span><span class="mi">40</span><span class="p">)</span>
 </pre></div>
@@ -720,16 +727,16 @@ m | N | 非零成分数 | 条件数 | Jacobi | Gauss-Seidel
 <span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">kron</span><span class="p">(</span><span class="n">Im</span><span class="p">,</span><span class="w"> </span><span class="n">Im</span><span class="p">,</span><span class="w"> </span><span class="n">T</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">kron</span><span class="p">(</span><span class="n">Im</span><span class="p">,</span><span class="w"> </span><span class="n">T</span><span class="p">,</span><span class="w"> </span><span class="n">Im</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">kron</span><span class="p">(</span><span class="n">T</span><span class="p">,</span><span class="w"> </span><span class="n">Im</span><span class="p">,</span><span class="w"> </span><span class="n">Im</span><span class="p">)</span>
 <span class="k">end</span>
 
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;次元 | m | 未知数N | nnz(A) | nnz(L)+nnz(U) | 倍率 | 密行列の成分数N^2&quot;</span><span class="p">)</span>
-<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="n">dimension</span><span class="p">,</span><span class="w"> </span><span class="n">builder</span><span class="p">,</span><span class="w"> </span><span class="n">sizes</span><span class="p">)</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="p">((</span><span class="s">&quot;2次元&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">laplacian2d</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="mi">50</span><span class="p">,</span><span class="w"> </span><span class="mi">100</span><span class="p">,</span><span class="w"> </span><span class="mi">200</span><span class="p">)),</span>
-<span class="w">                                    </span><span class="p">(</span><span class="s">&quot;3次元&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">laplacian3d</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="mi">10</span><span class="p">,</span><span class="w"> </span><span class="mi">20</span><span class="p">,</span><span class="w"> </span><span class="mi">30</span><span class="p">)))</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"次元 | m | 未知数N | nnz(A) | nnz(L)+nnz(U) | 倍率 | 密行列の成分数N^2"</span><span class="p">)</span>
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="n">dimension</span><span class="p">,</span><span class="w"> </span><span class="n">builder</span><span class="p">,</span><span class="w"> </span><span class="n">sizes</span><span class="p">)</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="p">((</span><span class="s">"2次元"</span><span class="p">,</span><span class="w"> </span><span class="n">laplacian2d</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="mi">50</span><span class="p">,</span><span class="w"> </span><span class="mi">100</span><span class="p">,</span><span class="w"> </span><span class="mi">200</span><span class="p">)),</span>
+<span class="w">                                    </span><span class="p">(</span><span class="s">"3次元"</span><span class="p">,</span><span class="w"> </span><span class="n">laplacian3d</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="mi">10</span><span class="p">,</span><span class="w"> </span><span class="mi">20</span><span class="p">,</span><span class="w"> </span><span class="mi">30</span><span class="p">)))</span>
 <span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="n">m</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="n">sizes</span>
 <span class="w">        </span><span class="n">A_grid</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">builder</span><span class="p">(</span><span class="n">m</span><span class="p">)</span>
 <span class="w">        </span><span class="n">F_grid</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">lu</span><span class="p">(</span><span class="n">A_grid</span><span class="p">)</span><span class="w">                     </span><span class="c"># 疎行列用のLU分解</span>
 <span class="w">        </span><span class="n">nnz_factor</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">nnz</span><span class="p">(</span><span class="n">F_grid</span><span class="o">.</span><span class="n">L</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">nnz</span><span class="p">(</span><span class="n">F_grid</span><span class="o">.</span><span class="n">U</span><span class="p">)</span>
 <span class="w">        </span><span class="n">N</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">size</span><span class="p">(</span><span class="n">A_grid</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">)</span>
-<span class="w">        </span><span class="n">println</span><span class="p">(</span><span class="n">dimension</span><span class="p">,</span><span class="w"> </span><span class="s">&quot; | &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">m</span><span class="p">,</span><span class="w"> </span><span class="s">&quot; | &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">N</span><span class="p">,</span><span class="w"> </span><span class="s">&quot; | &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">nnz</span><span class="p">(</span><span class="n">A_grid</span><span class="p">),</span><span class="w"> </span><span class="s">&quot; | &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">nnz_factor</span><span class="p">,</span><span class="w"> </span><span class="s">&quot; | &quot;</span><span class="p">,</span>
-<span class="w">                </span><span class="n">round</span><span class="p">(</span><span class="n">nnz_factor</span><span class="o">/</span><span class="n">nnz</span><span class="p">(</span><span class="n">A_grid</span><span class="p">),</span><span class="w"> </span><span class="n">digits</span><span class="o">=</span><span class="mi">1</span><span class="p">),</span><span class="w"> </span><span class="s">&quot; | &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">N</span><span class="o">^</span><span class="mi">2</span><span class="p">)</span>
+<span class="w">        </span><span class="n">println</span><span class="p">(</span><span class="n">dimension</span><span class="p">,</span><span class="w"> </span><span class="s">" | "</span><span class="p">,</span><span class="w"> </span><span class="n">m</span><span class="p">,</span><span class="w"> </span><span class="s">" | "</span><span class="p">,</span><span class="w"> </span><span class="n">N</span><span class="p">,</span><span class="w"> </span><span class="s">" | "</span><span class="p">,</span><span class="w"> </span><span class="n">nnz</span><span class="p">(</span><span class="n">A_grid</span><span class="p">),</span><span class="w"> </span><span class="s">" | "</span><span class="p">,</span><span class="w"> </span><span class="n">nnz_factor</span><span class="p">,</span><span class="w"> </span><span class="s">" | "</span><span class="p">,</span>
+<span class="w">                </span><span class="n">round</span><span class="p">(</span><span class="n">nnz_factor</span><span class="o">/</span><span class="n">nnz</span><span class="p">(</span><span class="n">A_grid</span><span class="p">),</span><span class="w"> </span><span class="n">digits</span><span class="o">=</span><span class="mi">1</span><span class="p">),</span><span class="w"> </span><span class="s">" | "</span><span class="p">,</span><span class="w"> </span><span class="n">N</span><span class="o">^</span><span class="mi">2</span><span class="p">)</span>
 <span class="w">    </span><span class="k">end</span>
 <span class="k">end</span>
 </pre></div>
@@ -823,15 +830,15 @@ m | N | 非零成分数 | 条件数 | Jacobi | Gauss-Seidel
 <span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="p">(</span><span class="n">x</span><span class="o">=</span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="n">iterations</span><span class="o">=</span><span class="n">maxiter</span><span class="p">,</span><span class="w"> </span><span class="n">converged</span><span class="o">=</span><span class="nb">false</span><span class="p">,</span><span class="w"> </span><span class="n">history</span><span class="o">=</span><span class="n">history</span><span class="p">)</span>
 <span class="k">end</span>
 
-<span class="n">println</span><span class="p">(</span><span class="s">&quot;m | Jacobi | Gauss-Seidel | 共役勾配法&quot;</span><span class="p">)</span>
+<span class="n">println</span><span class="p">(</span><span class="s">"m | Jacobi | Gauss-Seidel | 共役勾配法"</span><span class="p">)</span>
 <span class="k">for</span><span class="w"> </span><span class="n">m</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="p">(</span><span class="mi">10</span><span class="p">,</span><span class="w"> </span><span class="mi">20</span><span class="p">,</span><span class="w"> </span><span class="mi">40</span><span class="p">)</span>
 <span class="w">    </span><span class="n">A_grid</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">laplacian2d</span><span class="p">(</span><span class="n">m</span><span class="p">)</span>
 <span class="w">    </span><span class="n">b_grid</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ones</span><span class="p">(</span><span class="n">m</span><span class="o">^</span><span class="mi">2</span><span class="p">)</span>
 <span class="w">    </span><span class="n">jac</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">stationary_iteration</span><span class="p">(</span><span class="n">A_grid</span><span class="p">,</span><span class="w"> </span><span class="n">b_grid</span><span class="p">,</span><span class="w"> </span><span class="n">jacobi_solver</span><span class="p">(</span><span class="n">A_grid</span><span class="p">);</span><span class="w"> </span><span class="n">rtol</span><span class="o">=</span><span class="mf">1e-6</span><span class="p">)</span>
 <span class="w">    </span><span class="n">gs</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">stationary_iteration</span><span class="p">(</span><span class="n">A_grid</span><span class="p">,</span><span class="w"> </span><span class="n">b_grid</span><span class="p">,</span><span class="w"> </span><span class="n">gauss_seidel_solver</span><span class="p">(</span><span class="n">A_grid</span><span class="p">);</span><span class="w"> </span><span class="n">rtol</span><span class="o">=</span><span class="mf">1e-6</span><span class="p">)</span>
 <span class="w">    </span><span class="n">cg</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">conjugate_gradient</span><span class="p">(</span><span class="n">A_grid</span><span class="p">,</span><span class="w"> </span><span class="n">b_grid</span><span class="p">;</span><span class="w"> </span><span class="n">rtol</span><span class="o">=</span><span class="mf">1e-6</span><span class="p">)</span>
-<span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="n">m</span><span class="p">,</span><span class="w"> </span><span class="s">&quot; | &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">jac</span><span class="o">.</span><span class="n">iterations</span><span class="p">,</span><span class="w"> </span><span class="s">&quot; | &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">gs</span><span class="o">.</span><span class="n">iterations</span><span class="p">,</span><span class="w"> </span><span class="s">&quot; | &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">cg</span><span class="o">.</span><span class="n">iterations</span><span class="p">,</span>
-<span class="w">            </span><span class="s">&quot;（解の相対差 &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="p">(</span><span class="n">norm</span><span class="p">(</span><span class="n">cg</span><span class="o">.</span><span class="n">x</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">A_grid</span><span class="o">\</span><span class="n">b_grid</span><span class="p">)</span><span class="o">/</span><span class="n">norm</span><span class="p">(</span><span class="n">A_grid</span><span class="o">\</span><span class="n">b_grid</span><span class="p">),</span><span class="w"> </span><span class="n">sigdigits</span><span class="o">=</span><span class="mi">2</span><span class="p">),</span><span class="w"> </span><span class="s">&quot;）&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="n">m</span><span class="p">,</span><span class="w"> </span><span class="s">" | "</span><span class="p">,</span><span class="w"> </span><span class="n">jac</span><span class="o">.</span><span class="n">iterations</span><span class="p">,</span><span class="w"> </span><span class="s">" | "</span><span class="p">,</span><span class="w"> </span><span class="n">gs</span><span class="o">.</span><span class="n">iterations</span><span class="p">,</span><span class="w"> </span><span class="s">" | "</span><span class="p">,</span><span class="w"> </span><span class="n">cg</span><span class="o">.</span><span class="n">iterations</span><span class="p">,</span>
+<span class="w">            </span><span class="s">"（解の相対差 "</span><span class="p">,</span><span class="w"> </span><span class="n">round</span><span class="p">(</span><span class="n">norm</span><span class="p">(</span><span class="n">cg</span><span class="o">.</span><span class="n">x</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">A_grid</span><span class="o">\</span><span class="n">b_grid</span><span class="p">)</span><span class="o">/</span><span class="n">norm</span><span class="p">(</span><span class="n">A_grid</span><span class="o">\</span><span class="n">b_grid</span><span class="p">),</span><span class="w"> </span><span class="n">sigdigits</span><span class="o">=</span><span class="mi">2</span><span class="p">),</span><span class="w"> </span><span class="s">"）"</span><span class="p">)</span>
 <span class="k">end</span>
 </pre></div>
 </div>
@@ -846,30 +853,30 @@ m | N | 非零成分数 | 条件数 | Jacobi | Gauss-Seidel
 </div>
 </div>
 <div class="cell tag_hide-input tag_understanding-plot docutils container">
-<details class="hide above-input">
+<details class="admonition hide above-input">
 <summary aria-label="Toggle hidden content">
-<span class="collapsed">Show code cell source</span>
-<span class="expanded">Hide code cell source</span>
+<p class="collapsed admonition-title">Show code cell source</p>
+<p class="expanded admonition-title">Hide code cell source</p>
 </summary>
 <div class="cell_input docutils container">
 <div class="highlight-julia notranslate"><div class="highlight"><pre><span></span><span class="c"># 図を再作成する場合のみ実行する。</span>
-<span class="c"># 未導入なら一度だけ: import Pkg; Pkg.add(&quot;CairoMakie&quot;)</span>
+<span class="c"># 未導入なら一度だけ: import Pkg; Pkg.add("CairoMakie")</span>
 <span class="k">using</span><span class="w"> </span><span class="n">CairoMakie</span>
-<span class="n">CairoMakie</span><span class="o">.</span><span class="n">activate!</span><span class="p">(</span><span class="n">type</span><span class="o">=</span><span class="s">&quot;svg&quot;</span><span class="p">)</span>
+<span class="n">CairoMakie</span><span class="o">.</span><span class="n">activate!</span><span class="p">(</span><span class="n">type</span><span class="o">=</span><span class="s">"svg"</span><span class="p">)</span>
 <span class="n">set_theme!</span><span class="p">(</span><span class="n">Theme</span><span class="p">(</span><span class="n">fontsize</span><span class="o">=</span><span class="mi">16</span><span class="p">,</span><span class="w"> </span><span class="n">linewidth</span><span class="o">=</span><span class="mf">2.5</span><span class="p">))</span>
-<span class="n">figure_dir</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">isdir</span><span class="p">(</span><span class="s">&quot;pic&quot;</span><span class="p">)</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="s">&quot;pic&quot;</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">joinpath</span><span class="p">(</span><span class="s">&quot;..&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;pic&quot;</span><span class="p">)</span>
+<span class="n">figure_dir</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">isdir</span><span class="p">(</span><span class="s">"pic"</span><span class="p">)</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="s">"pic"</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">joinpath</span><span class="p">(</span><span class="s">".."</span><span class="p">,</span><span class="w"> </span><span class="s">"pic"</span><span class="p">)</span>
 
 <span class="k">let</span><span class="w"> </span><span class="n">m</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">20</span>
 <span class="w">    </span><span class="n">A_grid</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">laplacian2d</span><span class="p">(</span><span class="n">m</span><span class="p">)</span>
 <span class="w">    </span><span class="n">b_grid</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ones</span><span class="p">(</span><span class="n">m</span><span class="o">^</span><span class="mi">2</span><span class="p">)</span>
-<span class="w">    </span><span class="n">results</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">((</span><span class="s">&quot;Jacobi&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">stationary_iteration</span><span class="p">(</span><span class="n">A_grid</span><span class="p">,</span><span class="w"> </span><span class="n">b_grid</span><span class="p">,</span><span class="w"> </span><span class="n">jacobi_solver</span><span class="p">(</span><span class="n">A_grid</span><span class="p">);</span><span class="w"> </span><span class="n">rtol</span><span class="o">=</span><span class="mf">1e-10</span><span class="p">),</span><span class="w"> </span><span class="ss">:orange</span><span class="p">),</span>
-<span class="w">               </span><span class="p">(</span><span class="s">&quot;Gauss-Seidel&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">stationary_iteration</span><span class="p">(</span><span class="n">A_grid</span><span class="p">,</span><span class="w"> </span><span class="n">b_grid</span><span class="p">,</span><span class="w"> </span><span class="n">gauss_seidel_solver</span><span class="p">(</span><span class="n">A_grid</span><span class="p">);</span><span class="w"> </span><span class="n">rtol</span><span class="o">=</span><span class="mf">1e-10</span><span class="p">),</span><span class="w"> </span><span class="ss">:seagreen</span><span class="p">),</span>
-<span class="w">               </span><span class="p">(</span><span class="s">&quot;conjugate gradient&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">conjugate_gradient</span><span class="p">(</span><span class="n">A_grid</span><span class="p">,</span><span class="w"> </span><span class="n">b_grid</span><span class="p">;</span><span class="w"> </span><span class="n">rtol</span><span class="o">=</span><span class="mf">1e-10</span><span class="p">),</span><span class="w"> </span><span class="ss">:dodgerblue</span><span class="p">))</span>
+<span class="w">    </span><span class="n">results</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">((</span><span class="s">"Jacobi"</span><span class="p">,</span><span class="w"> </span><span class="n">stationary_iteration</span><span class="p">(</span><span class="n">A_grid</span><span class="p">,</span><span class="w"> </span><span class="n">b_grid</span><span class="p">,</span><span class="w"> </span><span class="n">jacobi_solver</span><span class="p">(</span><span class="n">A_grid</span><span class="p">);</span><span class="w"> </span><span class="n">rtol</span><span class="o">=</span><span class="mf">1e-10</span><span class="p">),</span><span class="w"> </span><span class="ss">:orange</span><span class="p">),</span>
+<span class="w">               </span><span class="p">(</span><span class="s">"Gauss-Seidel"</span><span class="p">,</span><span class="w"> </span><span class="n">stationary_iteration</span><span class="p">(</span><span class="n">A_grid</span><span class="p">,</span><span class="w"> </span><span class="n">b_grid</span><span class="p">,</span><span class="w"> </span><span class="n">gauss_seidel_solver</span><span class="p">(</span><span class="n">A_grid</span><span class="p">);</span><span class="w"> </span><span class="n">rtol</span><span class="o">=</span><span class="mf">1e-10</span><span class="p">),</span><span class="w"> </span><span class="ss">:seagreen</span><span class="p">),</span>
+<span class="w">               </span><span class="p">(</span><span class="s">"conjugate gradient"</span><span class="p">,</span><span class="w"> </span><span class="n">conjugate_gradient</span><span class="p">(</span><span class="n">A_grid</span><span class="p">,</span><span class="w"> </span><span class="n">b_grid</span><span class="p">;</span><span class="w"> </span><span class="n">rtol</span><span class="o">=</span><span class="mf">1e-10</span><span class="p">),</span><span class="w"> </span><span class="ss">:dodgerblue</span><span class="p">))</span>
 <span class="w">    </span><span class="n">fig</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Figure</span><span class="p">(</span><span class="n">size</span><span class="o">=</span><span class="p">(</span><span class="mi">1050</span><span class="p">,</span><span class="w"> </span><span class="mi">460</span><span class="p">))</span>
-<span class="w">    </span><span class="n">ax_all</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Axis</span><span class="p">(</span><span class="n">fig</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">];</span><span class="w"> </span><span class="n">xlabel</span><span class="o">=</span><span class="s">&quot;iteration k&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">ylabel</span><span class="o">=</span><span class="s">&quot;relative residual&quot;</span><span class="p">,</span>
-<span class="w">        </span><span class="n">yscale</span><span class="o">=</span><span class="n">log10</span><span class="p">,</span><span class="w"> </span><span class="n">title</span><span class="o">=</span><span class="s">&quot;All iterations (20×20 grid, N = 400)&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">ax_zoom</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Axis</span><span class="p">(</span><span class="n">fig</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">];</span><span class="w"> </span><span class="n">xlabel</span><span class="o">=</span><span class="s">&quot;iteration k&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">ylabel</span><span class="o">=</span><span class="s">&quot;relative residual&quot;</span><span class="p">,</span>
-<span class="w">        </span><span class="n">yscale</span><span class="o">=</span><span class="n">log10</span><span class="p">,</span><span class="w"> </span><span class="n">title</span><span class="o">=</span><span class="s">&quot;First 60 iterations&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">ax_all</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Axis</span><span class="p">(</span><span class="n">fig</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">];</span><span class="w"> </span><span class="n">xlabel</span><span class="o">=</span><span class="s">"iteration k"</span><span class="p">,</span><span class="w"> </span><span class="n">ylabel</span><span class="o">=</span><span class="s">"relative residual"</span><span class="p">,</span>
+<span class="w">        </span><span class="n">yscale</span><span class="o">=</span><span class="n">log10</span><span class="p">,</span><span class="w"> </span><span class="n">title</span><span class="o">=</span><span class="s">"All iterations (20×20 grid, N = 400)"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">ax_zoom</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Axis</span><span class="p">(</span><span class="n">fig</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">];</span><span class="w"> </span><span class="n">xlabel</span><span class="o">=</span><span class="s">"iteration k"</span><span class="p">,</span><span class="w"> </span><span class="n">ylabel</span><span class="o">=</span><span class="s">"relative residual"</span><span class="p">,</span>
+<span class="w">        </span><span class="n">yscale</span><span class="o">=</span><span class="n">log10</span><span class="p">,</span><span class="w"> </span><span class="n">title</span><span class="o">=</span><span class="s">"First 60 iterations"</span><span class="p">)</span>
 <span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="n">label</span><span class="p">,</span><span class="w"> </span><span class="n">result</span><span class="p">,</span><span class="w"> </span><span class="n">color</span><span class="p">)</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="n">results</span>
 <span class="w">        </span><span class="n">k</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="o">:</span><span class="n">length</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">history</span><span class="p">)</span><span class="o">-</span><span class="mi">1</span>
 <span class="w">        </span><span class="n">lines!</span><span class="p">(</span><span class="n">ax_all</span><span class="p">,</span><span class="w"> </span><span class="n">k</span><span class="p">,</span><span class="w"> </span><span class="n">result</span><span class="o">.</span><span class="n">history</span><span class="p">;</span><span class="w"> </span><span class="n">color</span><span class="o">=</span><span class="n">color</span><span class="p">,</span><span class="w"> </span><span class="n">label</span><span class="o">=</span><span class="n">label</span><span class="p">)</span>
@@ -881,7 +888,7 @@ m | N | 非零成分数 | 条件数 | Jacobi | Gauss-Seidel
 <span class="w">    </span><span class="k">end</span>
 <span class="w">    </span><span class="n">ylims!</span><span class="p">(</span><span class="n">ax_zoom</span><span class="p">,</span><span class="w"> </span><span class="mf">1e-11</span><span class="p">,</span><span class="w"> </span><span class="mf">3.0</span><span class="p">)</span>
 <span class="w">    </span><span class="n">axislegend</span><span class="p">(</span><span class="n">ax_all</span><span class="p">;</span><span class="w"> </span><span class="n">position</span><span class="o">=</span><span class="ss">:rt</span><span class="p">)</span>
-<span class="w">    </span><span class="n">save</span><span class="p">(</span><span class="n">joinpath</span><span class="p">(</span><span class="n">figure_dir</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;iterative_convergence.svg&quot;</span><span class="p">),</span><span class="w"> </span><span class="n">fig</span><span class="p">)</span>
+<span class="w">    </span><span class="n">save</span><span class="p">(</span><span class="n">joinpath</span><span class="p">(</span><span class="n">figure_dir</span><span class="p">,</span><span class="w"> </span><span class="s">"iterative_convergence.svg"</span><span class="p">),</span><span class="w"> </span><span class="n">fig</span><span class="p">)</span>
 <span class="k">end</span>
 </pre></div>
 </div>
@@ -889,7 +896,8 @@ m | N | 非零成分数 | 条件数 | Jacobi | Gauss-Seidel
 </details>
 </div>
 <figure class="align-default" id="fig-iterative-convergence">
-<a class="reference internal image-reference" href="../_images/iterative_convergence.svg"><img alt="20×20格子の問題に対するJacobi法、Gauss-Seidel法、共役勾配法の相対残差の履歴。左は全反復、右は最初の60回の拡大。共役勾配法は約40回で10のマイナス10乗に達するが、Jacobi法とGauss-Seidel法は千回以上かかる。" src="../_images/iterative_convergence.svg" style="width: 90%;" /></a>
+<a class="reference internal image-reference" href="../_images/iterative_convergence.svg"><img alt="20×20格子の問題に対するJacobi法、Gauss-Seidel法、共役勾配法の相対残差の履歴。左は全反復、右は最初の60回の拡大。共役勾配法は約40回で10のマイナス10乗に達するが、Jacobi法とGauss-Seidel法は千回以上かかる。" src="../_images/iterative_convergence.svg" style="width: 90%;" />
+</a>
 <figcaption>
 <p><span class="caption-number">図 10.1 </span><span class="caption-text">相対残差の履歴（縦軸は対数目盛）。左は全体、右は最初の60回の拡大。Jacobi法とGauss-Seidel法はほぼ一定の割合で残差が減るので直線に見える。共役勾配法は、反復が進むほど減り方が速くなり、約40回で <span class="math notranslate nohighlight">\(10^{-10}\)</span> に達する。破線は本文の停止条件 <span class="math notranslate nohighlight">\(10^{-6}\)</span>。</span><a class="headerlink" href="#fig-iterative-convergence" title="Link to this image">#</a></p>
 </figcaption>
@@ -987,15 +995,16 @@ m | N | 非零成分数 | 条件数 | Jacobi | Gauss-Seidel
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
-  <div class="sidebar-secondary-item">
-  <div class="page-toc tocsection onthispage">
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> 目次
   </div>
-  <nav class="bd-toc-nav page-toc">
-    <ul class="visible nav section-nav flex-column">
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id2">10.1. この章の目標</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id3">10.2. 波及を1段ずつ足す：産業連関の反復計算</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id4">10.3. 残差で修正する：反復法の共通の形</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id4">10.3. 残差で修正する：反復法の共通の形</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id5">10.3.1. 2元の例を手で追う</a></li>
 </ul>
 </li>
@@ -1044,8 +1053,8 @@ m | N | 非零成分数 | 条件数 | Jacobi | Gauss-Seidel
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
 
   <footer class="bd-footer">
   </footer>
